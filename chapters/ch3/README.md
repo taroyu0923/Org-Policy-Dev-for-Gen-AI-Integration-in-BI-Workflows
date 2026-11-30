@@ -5,12 +5,38 @@ Budget: 3,000 words (±10%: 2,700–3,300). Writing order: 3.1 → 3.4 → 3.5 �
 
 ## Settled in the plans (Albert, Oct 1, 2026)
 
-- **Case labels:** Depth A = the Taiwan office of a large multinational digital platform company (4 participants; operational, tactical, senior tactical). Depth B = a mid-sized software company, Finland (3; operational, tactical). Breadth 1–7, labelled by sector group and jurisdiction only, numbered independently of participant numbers: Breadth 1 manufacturing, Taiwan · Breadth 2 digital platform, Taiwan · Breadth 3 financial services, US · Breadth 4 software, EU · Breadth 5 digital platform, US · Breadth 6 digital platform, Japan · Breadth 7 financial services, Finland. Depth A reported by tier only, no persistent pseudonyms.
+- **Superseded Nov 18, 2026 (strata dropped; see "Case design after fieldwork" below). Case labels:** Depth A = the Taiwan office of a large multinational digital platform company (4 participants; operational, tactical, senior tactical). Depth B = a mid-sized software company, Finland (3; operational, tactical). Breadth 1–7, labelled by sector group and jurisdiction only, numbered independently of participant numbers: Breadth 1 manufacturing, Taiwan · Breadth 2 digital platform, Taiwan · Breadth 3 financial services, US · Breadth 4 software, EU · Breadth 5 digital platform, US · Breadth 6 digital platform, Japan · Breadth 7 financial services, Finland. Depth A reported by tier only, no persistent pseudonyms.
 - **Voice:** "I" for researcher decisions; "this study" otherwise.
 - **Positionality (3.5):** participants described as personal contacts, several former colleagues, without naming which case; Albert's shared BI/analytics background stated.
 - **AI disclosure (3.7):** Claude described as "planning, drafting support and verification" (Albert's wording); tally numbers left to 2.6, 3.7 gives the method only.
 - **Jurisdictions (3.2):** nine organisations are in **five** countries, not six as in sampling_frame / Pipeline_State / outline; 3.2 says "five countries, three of them outside the EU" and does not list them, so the EU breadth case stays unnamed. Table 3.1 shows tiers per case, no titles or experience bands.
-- **AI rule (3.6):** Teams' built-in transcription stated as the one exception; otherwise no AI on interview content.
+- **AI rule (3.6):** superseded Oct 6, 2026: AI tools may process de-identified interview material only (3.6 v1.3; consent form v1.1). The earlier "Teams transcription the one exception, otherwise no AI" rule no longer applies.
+
+## Case design after fieldwork (Nov 18, 2026) — supersedes the Status table, the open-marker list and the running total below
+
+Applied from `planning/ch1_ch3_case_design_plan_2026-11-18.md` (approved by Albert Nov 18). Fieldwork: 7 interviews, October to 5 November 2026; 7 organisations, one participant each (4 EU, 3 Asia); all operational; all 7 consents in. **Depth/breadth strata dropped on the supervisor's advice**; each organisation is one case (Case 1–7, numbered independently of participant numbers; never write the participant-to-case mapping in the repo).
+
+| § | Version | Change | Prose words (Oct 22 → Nov 18) |
+|---|---|---|---|
+| 3.1 | v1.2 | multiple-case design; two new quotes `baxter2008casestudy` p. 550 (PDF-checked Nov 18); revision after fieldwork stated | 466 → 407 |
+| 3.2 | v1.3 | sample, Table 3.1 rebuilt, departure from the plan, information power ending (CHECK), all joined before GenAI rules | 512 → 510 |
+| 3.3 | v1.2 | period, languages, pilot participant later interviewed separately, Depth A procedure removed | 756 → 753 |
+| 3.4 | v1.4 | ATLAS.ti 26; threshold paragraph → outcome of the pre-set rule for every case | 871 → 774 |
+| 3.5 | v1.2 | language counts; full draft AI translation as a reading aid | 473 → 481 |
+| 3.6 | v1.4 | consent markers closed; ATLAS.ti backups; reporting by sector, location, size band | 746 → 757 |
+| 3.7 | v1.3 | S1 option (b) | 326 → 346 |
+| | | **Total** | **4,150 → 4,028 + Table 3.1** (same counting method) |
+
+**Nov 30, 2026 (planning/atlas_mcp_plan_2026-11-30.md, approved by Albert):** 3.4 v1.5 (¶4 ATLAS.ti MCP server for set-up tasks only; new markers `[FILL: version, 26.1 or later]`, `[FILL: Claude client and model]`); 3.6 v1.5 (¶5 two sentences on MCP set-up use). Prose ≈ +75 words.
+
+**Open markers now (Nov 18):**
+- 3.1: `[PENDING: analysis after fieldwork]`
+- 3.2: `[PENDING: adequacy appraised during fieldwork]` + `[CHECK: Albert's own judgement …]` (close both once Albert writes the sentence)
+- 3.3: none
+- 3.4: 11 analysis PENDING markers (coding, both checks, memos, inductive codes, attributes, memo analysis, pre-interview memos, contact summaries and memos, codebook change log, cross-case analysis)
+- 3.5: `[PENDING: change log, summaries and memos …]`, 4 × `[FILL: n]`, `[FILL: interval]`, `[PENDING: both checks]`, `[PENDING: member checking]`, `[PENDING: translation of quoted passages]`, `[PENDING: pre-interview memos]`
+- 3.6: `[PENDING: de-identified copies moved to OneDrive]` (close after Albert moves the folder), `[PENDING: deletion]`, `[PENDING: AI use log kept during analysis]`
+- 3.7: none
 
 ## Status
 
@@ -79,7 +105,7 @@ Running total drafted (recounted Oct 22, all sections, same method): 3.1 466 · 
 
 - 3.1 → 3.2 (professional-network recruitment, inclusion criterion), 3.3 (incident menu), 3.4 (strata analysed separately).
 - 3.1 states that breadth cases function as holistic single-informant cases; keep 3.2 and 3.4 consistent with this.
-- 3.4 → 3.5 (re-coding and supervisor review described there as consistency checks; "what I knew beforehand" memo), 3.6 (no AI on interview content), 3.3 (three phases, incident menu).
+- 3.4 → 3.5 (re-coding and supervisor review described there as consistency checks; "what I knew beforehand" memo), 3.6 (AI on de-identified material only), 3.3 (three phases, incident menu).
 - 3.5/3.6 → 3.3 (bilingual delivery, wording card, member-check offer G3 described there too; avoid duplication).
 - 3.7 resolves 2.6 ¶2 `Section [3.X]` — **done Oct 1**: 2.6 now reads "(Section 3.7)"; `chapters/ch2/README.md` updated. If 3.7 is renumbered, update 2.6.
 - 3.7 cites `literature/search_log.md` S1–S5; the S5 entry was added retrospectively on Oct 1.

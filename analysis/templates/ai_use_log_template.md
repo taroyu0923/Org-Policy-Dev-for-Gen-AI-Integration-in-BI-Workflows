@@ -24,9 +24,9 @@ Tick on the copy you are about to use. If any box cannot be ticked, do not use t
 | 1 | | P__ / P__\_deid\_ | | transcription check · draft translation · analysis support · other | | | yes · no · partly | against recording · against transcript · re-coded by hand | |
 | 2 | | | | | | | | | |
 
-**Purpose values** (as in the consent form): *transcription check* (compare the Teams transcript with the de-identified text), *draft translation* (Mandarin → English, every quoted passage then checked by the researcher), *analysis support* (e.g. summarising, suggesting code candidates; never the coding decision itself), *other* (say what).
+**Purpose values** (as in the consent form): *transcription check* (compare the Teams transcript with the de-identified text), *draft translation* (Mandarin → English, every quoted passage then checked by the researcher), *analysis support* (e.g. summarising, suggesting code candidates; never the coding decision itself), *project set-up (MCP)* (added Nov 30, 2026: an AI client connected to the ATLAS.ti project through its local MCP server for set-up tasks only — import codebook, groups, attributes, export count tables; no coding; rules in `planning/atlas_mcp_plan_2026-11-30.md` §0), *other* (say what).
 
-**How checked values:** *against recording* (listened to the passage again), *against transcript* (compared with the identifiable transcript in OneDrive), *re-coded by hand*, *not used* (output discarded).
+**How checked values:** *project structure checked in ATLAS.ti* (for MCP set-up), *against recording* (listened to the passage again), *against transcript* (compared with the identifiable transcript in OneDrive), *re-coded by hand*, *not used* (output discarded).
 
 ## For Chapter 3 (count at the end of fieldwork)
 

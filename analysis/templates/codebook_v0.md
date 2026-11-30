@@ -14,10 +14,11 @@
 
 | Attribute | Values | From |
 |---|---|---|
-| Case | Depth A · Depth B · Breadth | sampling frame |
+| Case | Case 1–7 (one participant each; numbered independently of participant numbers) | Table 3.1 (Nov 18) |
 | Tier | operational · tactical · senior tactical | sampling frame |
-| Sector | platform · manufacturing · finance · other | sampling frame |
-| Jurisdiction | EU · US · TW · JP | sampling frame |
+| Sector | IT services · software · internet infrastructure · logistics · supply chain · e-commerce platform | Table 3.1 (Nov 18) |
+| Location | BE · FI · TW · TW+SG | Table 3.1 (Nov 18) |
+| Size (staff) | under 100 · 100–500 · over 500 | Table 3.1 (Nov 18) |
 | Language | EN · zh-TW | — |
 | Tenure relative to rules | arrived before rules · arrived after rules | A3, C1 |
 | Document-anchored | yes · no | Section F |
@@ -85,3 +86,4 @@ Claims to hold the data against (from the claims map): K1 tier cascade · K2 for
 |---|---|---|
 | 2026-09-29 | v0 created | Before pilot |
 | 2026-10-02 | §E: sensemaking named as a sensitising lens; no codes added | S6 sources; supervisor's suggestion (Oct 2); matches Chapter 3.4 |
+| 2026-11-18 | §A: Case → Case 1–7; Sector and Location values from Table 3.1; Size added (all participants operational) | Strata dropped after fieldwork (supervisor); Ch3 3.2 v1.3 |

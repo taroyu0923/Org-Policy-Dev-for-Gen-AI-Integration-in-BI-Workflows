@@ -1,9 +1,47 @@
 # Thesis Pipeline — Session Handoff State
 
 **Canonical location:** `planning/Pipeline_State.md` in the repo. The Claude-project copy is a mirror.
-**Last updated:** Oct 14, 2026 — **pilot done (testing only, not data); interview protocol v1.0 (45–60 min)** after the supervisor's comments of Oct 12; Oct 9: TENK p. 9 checked against the PDF (M12 ✅), fieldwork kit (consent email, preparation note, pilot runbook, AI use log template). Earlier: Oct 6 supervisor meeting (see below); Oct 2, 2026 — **S6 sensemaking add-reference pass compiled (G4–G10; Cluster G 3 → 10)**; earlier: Oct 1, 2026 — **Chapter 1 drafted (v1, 1,977 words) + supervisor sheet**; **§11 tally final under R1: 28–29 of 36 (78–81%)**; S3 spot-check + phase 2 done; page fixes in 14 notes; 8 bib-key headers fixed; S1 partly reconstructed. Earlier Oct 1: **D6 recoded to documented absence; §11 tally now 23–25 of 36 (64–69%)**; S3 §11 spot-check briefed. Earlier Oct 1: 2.5 drafted (v1); §2.5 writing brief (`planning/ch2_2.5_writing_prompt.md`) with a PDF pre-check of its sources: **C10 checked**, **D6 champion content not in the PDF**, several note pages corrected; 25,000-word budget restored again. Earlier: Oct 1 — Chapter 3 drafted except 3.3 and reviewed (`planning/ch3_review_2026-10-01.md`). Sep 30 — S4 methods foundation (Cluster M). Sep 29 — S5 add-reference pass (B9, E5, E6, G1, G2, G3; all PDF-verified). Sep 11 — S3 gap-fill; cluster-numbered filenames; §11 harvest; template v2.4.
+**Last updated:** Nov 18, 2026 — **fieldwork done: 7 interviews in 7 organisations, one participant each (4 EU, 3 APEC); depth/breadth strata dropped on the supervisor's advice; new title accepted; ATLAS.ti 26.** See "Nov 18, 2026 — state after fieldwork" below; it supersedes older lines in this file where they disagree. Earlier: Oct 14, 2026 — **pilot done (testing only, not data); interview protocol v1.0 (45–60 min)** after the supervisor's comments of Oct 12; Oct 9: TENK p. 9 checked against the PDF (M12 ✅), fieldwork kit (consent email, preparation note, pilot runbook, AI use log template). Earlier: Oct 6 supervisor meeting (see below); Oct 2, 2026 — **S6 sensemaking add-reference pass compiled (G4–G10; Cluster G 3 → 10)**; earlier: Oct 1, 2026 — **Chapter 1 drafted (v1, 1,977 words) + supervisor sheet**; **§11 tally final under R1: 28–29 of 36 (78–81%)**; S3 spot-check + phase 2 done; page fixes in 14 notes; 8 bib-key headers fixed; S1 partly reconstructed. Earlier Oct 1: **D6 recoded to documented absence; §11 tally now 23–25 of 36 (64–69%)**; S3 §11 spot-check briefed. Earlier Oct 1: 2.5 drafted (v1); §2.5 writing brief (`planning/ch2_2.5_writing_prompt.md`) with a PDF pre-check of its sources: **C10 checked**, **D6 champion content not in the PDF**, several note pages corrected; 25,000-word budget restored again. Earlier: Oct 1 — Chapter 3 drafted except 3.3 and reviewed (`planning/ch3_review_2026-10-01.md`). Sep 30 — S4 methods foundation (Cluster M). Sep 29 — S5 add-reference pass (B9, E5, E6, G1, G2, G3; all PDF-verified). Sep 11 — S3 gap-fill; cluster-numbered filenames; §11 harvest; template v2.4.
 
 **Read before continuing:** this file → `planning/query_template_v2.4.md` → `planning/LitReview_Process_v2.md` → `research-design/` → `literature/search_log.md`.
+
+---
+
+## Nov 18, 2026 — state after fieldwork (orchestration session)
+
+**This section supersedes older lines in this file where they disagree** (especially "Sampling — embedded multiple-case", the Depth A threshold, the 14-participant sample and "Interviews Oct 5–19").
+
+**Fieldwork and design**
+- **Fieldwork done:** 7 interviews (Albert, Nov 18; an earlier "8" was a slip). 7 organisations, one participant each: 4 in the EU, 3 in APEC economies. All 7 consents are in (signed form or email reply). The pilot is not data. Breadth 6 (digital platform, Japan) was not interviewed.
+- **Design change (Albert, Nov 18; recommended by the supervisor):** the depth/breadth strata are dropped. Each organisation is one case with one participant. Analysis goes case by case, then across cases. With no depth case, the **Depth A change threshold no longer applies**. This replaces the "Settled" items on the strata and the threshold in the Oct 6, Oct 14 and Nov 18 handoffs.
+- **Sample size:** at the seminar the discussant asked about the number of interviews; the supervisor confirmed that 6 interviews are enough.
+- **Title accepted by the supervisor:** "Governance Seen from Below: How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI". Albert changes the registered title at Aalto. Chapter files and Google Docs still carry the old title.
+- **Seminar (Nov 4):** research plan presented (`Claude outputs/Research_Plan_Presentation.pptx`; research plan in the Claude project, `claude/research-design/research_plan_seminar_2026-10-28.md`).
+
+**Analysis set-up**
+- **Transcripts:** `planning/transcript_processing_prompt.md` v2 (sub-agent: clean-up, then a full draft English translation as a reading aid; Albert checks against the Teams recording; coding stays in Mandarin). P01 processed; transcription and analysis of the others in progress (Albert).
+- **Coding tool:** ATLAS.ti **26** desktop, Aalto licence, AI coding features off, project backups to OneDrive.
+- **Backup of the interview kit to Drive:** probably not run (Albert, Nov 18). Albert to run it.
+
+**Decisions for the chapters — APPLIED Nov 18** (`planning/ch1_ch3_case_design_plan_2026-11-18.md`, approved by Albert): 1.5 v1.4, 1.6 v1.4, 3.1 v1.2, 3.2 v1.3, 3.3 v1.2, 3.4 v1.4, 3.5 v1.2, 3.6 v1.4, 3.7 v1.3; Ch3 4,150 → 4,028 prose words + Table 3.1; codebook §A, root README title and both chapter READMEs updated. Remaining Ch3 markers: `chapters/ch3/README.md`. Original list:
+- 3.4 `[FILL: coding software]` → ATLAS.ti 26 under Aalto University's licence; half a sentence in 3.6 on the desktop project and OneDrive backups.
+- 3.6 `[PENDING: form sent before each interview]` and `[PENDING: consent obtained]` can close (all 7 consents in).
+- 3.7 S1: **option (b)**: state that the S1 search record is partial (planned sources only).
+- 1.5 ¶1 `[PENDING: interviews Oct 5–19]`: replace with final text in the Ch1 paragraph plan.
+- 3.2 Breadth 6 `[FILL: tier]`: goes away (not interviewed; Table 3.1 is rebuilt for 7 single-participant cases).
+- Text affected by the design change: 1.5 (maybe 1.6), 3.1, 3.2 + Table 3.1, 3.3 (Depth A safeguards, G2), 3.4 (strata, threshold), 3.5, 3.6 (reporting by tier); check 2.6 (carrier/recipient sampling argument); `analysis/templates/codebook_v0.md` "Case" attribute.
+- `chapters/ch3/README.md` still says "no AI on interview content" and "Teams transcription the one exception" (both before the Oct 6 rule change). Update with the Ch3 edits.
+
+**Open problems**
+1. **Data location (privacy):** de-identified transcripts are in the repo folder on D: (`interviews/transcripts/de-id transcripts/`, git-ignored), but the consent form, 3.6 and `analysis/README.md` say Aalto OneDrive. Recommended: move the folder to OneDrive. Confirm that raw Teams transcripts (with names) are on OneDrive only. **Fix accepted (Nov 18):** identifiable data are on OneDrive; Albert moves the de-identified folder into his OneDrive sync folder; then update the folder path in `planning/transcript_processing_prompt.md` and close 3.6 `[PENDING: de-identified copies moved to OneDrive]`.
+2. **Translation wording:** 3.5 ("only quoted passages translated"), 3.6 ("of Mandarin passages") and the wording card §9 sentence do not match the full draft translation. **Resolved Nov 18** (3.5 ¶4, 3.6 ¶5). The wording card §9 model sentence still says only quotations were translated; it is not used in the chapter.
+3. **Pace:** full draft end of November; hard deadline Dec 15. Analysis, 2.2–2.4 and Ch4–6 still ahead.
+
+**Next steps (orchestration):** (1) ~~paragraph plan for the Ch1/Ch3 case-design, marker and translation edits~~ done Nov 18; (2) ATLAS.ti 26 set-up kit (codebook import sheet, checklist; case attributes for 7 single-participant cases); (3) analysis plan and Ch4 outline; (4) briefs for 2.2–2.4; (5) Google Docs update (incl. new title); (6) three `[CHECK: page]` items in the supervisor design doc.
+
+**Nov 30, 2026:** 6 of 7 transcripts done. ATLAS.ti MCP server (26.1+) to be used for set-up tasks only, never in the orchestration session (planning/atlas_mcp_plan_2026-11-30.md, approved by Albert); 3.4 v1.5, 3.6 v1.5, AI use log template updated. Prompts written: `planning/atlas_kit_ch4_outline_prompt.md` (ATLAS.ti kit, analysis plan, case-summary template, Ch4 outline), `planning/ch2_2.2-2.4_writing_prompt.md`, `planning/ch4_writing_prompt.md`. Full draft now due after Nov 30; Albert to agree a new date with the supervisor.
+
+**Git:** `main` = ff0a7fe (PR #22, `handoff-nov18`; the Nov 18 handoff is committed).
 
 ---
 
@@ -16,7 +54,7 @@
 | `references.bib` | **84 entries** after S6 (`grep -c '^@'` gave 77 before S6, so the 64 in the S5 text below predates the S4 and interview-design additions; S6 added 7); the six S5 entries are now PDF-verified and no longer `TODO-verify` (G3's DOI is from the publisher page, tagged `doi-not-in-pdf`). **17 still `TODO-verify` and formally uncitable**, 13 of them the interview-design cluster |
 | §11 working-tier harvest | **DONE (Sep 4)** — see the finding below |
 | §12 protocol-craft harvest | **Specified, not run** — `planning/section12_protocol_craft_prompt.md` |
-| Interview design | Protocol **v1.0** (Oct 14, after the pilot; 45–60 min; A4, C3, D1, D4, E4, E5 cut; documents in an optional separate call; wording card v1.3 adds E3a); v0.98 superseded; sample 14 participants / 9 orgs / **5 countries** (corrected Oct 1; was "6 jurisdictions") |
+| Interview design | **Nov 18: fieldwork done, 7 interviews / 7 organisations / one participant each; strata dropped (see the Nov 18 section).** Protocol **v1.0** (Oct 14, after the pilot; 45–60 min; A4, C3, D1, D4, E4, E5 cut; documents in an optional separate call; wording card v1.3 adds E3a); v0.98 superseded; sample 14 participants / 9 orgs / **5 countries** (corrected Oct 1; was "6 jurisdictions") |
 | Ethics | **Done Oct 6:** no ethical review or prior approval needed (`ethics_determination_note.md` §5, template location filled Oct 9). Consent form v1.1 on the supervisor's template, sent with `consent_email_v1.1.md`; old consent pack superseded |
 | Chapter drafting | **Ch1 (Oct 1):** all six sections drafted v1 (1,977 excl. citations / 2,000), outline + supervisor sheet `planning/ch1_outline_draft_2026-10-01.md` approved; 1 PENDING marker. **Ch2:** 2.1 v1.1 (1,085), 2.6 v1.3 (669) drafted; 2.5 v1.1 (1,211 excl. citations), reviewed by Albert; 2.2–2.4 after the Shopee interviews. **Ch3:** 3.1, 3.2, 3.4–3.7 drafted and reviewed (~2,607 + Table 3.1); 3.3 after the pilot. See `chapters/ch1/README.md`, `chapters/ch2/README.md`, `chapters/ch3/README.md` |
 
@@ -137,7 +175,7 @@ Log: `planning/s3_section11_spotcheck_2026-10-01.md`. The 12 remaining S3 notes 
 
 **Reframed to the working tier.** No participant authored a GenAI policy, so the study is an account of how policy is *encountered, interpreted and adapted* by people producing analytical outputs, and whether that adaptation feeds back upward. Phase 3's upward-feedback items become the central test. Interview Phase 1 renamed **Policy Encounter & Interpretation**.
 
-**Sampling — embedded multiple-case**, two strata never pooled. Depth: Shopee TW (n=4, three levels, zh-TW, likeliest document source, highest confidentiality risk) and Smartly FI (n=3). Breadth: Toyota TW, Delivery Hero TW, JPMorgan US, Twipe BE, Roku US, Amazon JP, Nordea FI. Evidence tiers: 1–2 document-anchored cases used to *assess recall quality* in the interview-only cases.
+**Sampling — superseded Nov 18, 2026: strata dropped; 7 single-participant cases (see the Nov 18 section). Original text kept for the record:** **Sampling — embedded multiple-case**, two strata never pooled. Depth: Shopee TW (n=4, three levels, zh-TW, likeliest document source, highest confidentiality risk) and Smartly FI (n=3). Breadth: Toyota TW, Delivery Hero TW, JPMorgan US, Twipe BE, Roku US, Amazon JP, Nordea FI. Evidence tiers: 1–2 document-anchored cases used to *assess recall quality* in the interview-only cases.
 
 **BI-forcing:** critical-incident anchor, bounded three-type menu, each process-traced with the same four questions. Warranted by Nahar's revealed-preference method (§6.1.5, p.18); the risk it avoids is named by Ackerman (§2.3, p.4).
 
@@ -194,7 +232,7 @@ Log: `planning/s3_section11_spotcheck_2026-10-01.md`. The 12 remaining S3 notes 
 
 ## Standing constraints
 
-Full draft end-Nov; **hard deadline Dec 15**. **Word budget revised Sep 30, 2026 (Albert): target 25,000 words** (≈62 body pages at ~400 words/page, TNR 12, 1.5 spacing, + ~7 pages references ≈ 70; Aalto general guideline 60–100 pages — confirm with supervisor whether references/appendices count). Split: intro 8% (2,000) · lit review 25% (6,250) · method 12% (3,000) · findings 32% (8,000) · discussion 17% (4,250) · conclusion 6% (1,500). **Oct 1:** Chapter 3 allowed to run to ~3,350 (Albert); the ~350 over is taken from findings and discussion. *(Restored Oct 1: this revision had been lost when the file was overwritten from an older copy during the S4 pass. **Lost again and restored a second time Oct 1 (orchestration session, §2.5 brief):** the repo copy on disk still had the 18–24k line although the Claude-project mirror had the restore. Before editing this file, check this paragraph is present.)* Markdown + pandoc `[@key]` now, LaTeX in Nov. Interviews Oct 5–19.
+Full draft end-Nov; **hard deadline Dec 15**. **Word budget revised Sep 30, 2026 (Albert): target 25,000 words** (≈62 body pages at ~400 words/page, TNR 12, 1.5 spacing, + ~7 pages references ≈ 70; Aalto general guideline 60–100 pages — confirm with supervisor whether references/appendices count). Split: intro 8% (2,000) · lit review 25% (6,250) · method 12% (3,000) · findings 32% (8,000) · discussion 17% (4,250) · conclusion 6% (1,500). **Oct 1:** Chapter 3 allowed to run to ~3,350 (Albert); the ~350 over is taken from findings and discussion. *(Restored Oct 1: this revision had been lost when the file was overwritten from an older copy during the S4 pass. **Lost again and restored a second time Oct 1 (orchestration session, §2.5 brief):** the repo copy on disk still had the 18–24k line although the Claude-project mirror had the restore. Before editing this file, check this paragraph is present.)* Markdown + pandoc `[@key]` now, LaTeX in Nov. Interviews Oct 5–19 (done by Nov 18: 7 interviews).
 
 **Model assignment:** Fable = orchestration/QA; Opus = synthesis, drafting, method, review; Sonnet = search, citation-check, mechanical loops; Haiku = filing; NotebookLM = reading. Escalate one tier after two failed QA passes.
 

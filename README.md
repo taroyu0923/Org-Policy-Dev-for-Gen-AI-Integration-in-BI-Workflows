@@ -1,5 +1,5 @@
 # Organizational Policy Development for Generative AI Integration in BI Workflows
-**A Qualitative Analysis of Governance Framework Evolution** *(registered title; proposed replacement for discussion with the supervisor: **Governance Seen from Below: How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI**; see `planning/ch1_outline_draft_2026-10-01.md`)*
+**Governance Seen from Below: How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI** *(title accepted by the supervisor, Nov 2026; change of the registered title at Aalto pending. Registered title: Organizational Policy Development for Generative AI Integration in Business Intelligence Workflows: A Qualitative Analysis of Governance Framework Evolution)*
 
 MSc Business Analytics thesis — Liu Yu-Shu (Albert), Aalto University.
 
