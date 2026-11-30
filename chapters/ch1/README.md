@@ -46,7 +46,7 @@ Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = *
 
 ## Open markers
 
-- **1.5 ¶1** `[PENDING: interviews Oct 5–19]` — remove after fieldwork; also check that "traced through the same questions" and "bounded menu" still match 3.3 after the pilot (protocol v1.0).
+- **Closed Nov 18, 2026 (1.5 v1.4):** ~~**1.5 ¶1** `[PENDING: interviews Oct 5–19]`~~ — remove after fieldwork; also check that "traced through the same questions" and "bounded menu" still match 3.3 after the pilot (protocol v1.0).
 
 ## Dependencies
 
@@ -65,6 +65,8 @@ Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = *
 As `chapters/ch2/README.md`: pandoc keys from `literature/references.bib`; narrative `@key [p. N]`, parenthetical `[@key, p. N]`; pages are printed pages; word counts "excl. citations" count narrative author names as words and drop bracketed citations.
 
 ## Change log
+
+- **Case design after fieldwork (Nov 18, 2026)** — from `planning/ch1_ch3_case_design_plan_2026-11-18.md`, approved by Albert. 1.5 v1.4: ¶1 marker removed; sample and design sentences rewritten (seven organisations, one participant each; four EU, three Asia; multiple-case design; strata dropped on the supervisor's advice). 1.6 v1.4: Chapter 4 sentence no longer mentions strata. Words: 1.5 347 → 357, 1.6 225 → 219. No quote, key or page changed.
 
 - **Orchestration review (Oct 1, 2026).**
   - **Checks:** 21/21 direct quotes found on the cited printed pages (E5, E6, B1, D1 by pdftotext; G1 p. 469 and B9 p. 11 by OCR). 6 keys, all in the bib. 0 em dashes; no organisation names; RQ v2.1 and the BI practitioner definition verbatim; tally consistent with 2.6 v1.3.

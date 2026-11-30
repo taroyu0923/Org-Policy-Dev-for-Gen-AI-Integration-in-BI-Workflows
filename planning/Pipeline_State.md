@@ -23,7 +23,7 @@
 - **Coding tool:** ATLAS.ti **26** desktop, Aalto licence, AI coding features off, project backups to OneDrive.
 - **Backup of the interview kit to Drive:** probably not run (Albert, Nov 18). Albert to run it.
 
-**Decisions for the chapters (to apply through paragraph plans; nothing edited yet)**
+**Decisions for the chapters — APPLIED Nov 18** (`planning/ch1_ch3_case_design_plan_2026-11-18.md`, approved by Albert): 1.5 v1.4, 1.6 v1.4, 3.1 v1.2, 3.2 v1.3, 3.3 v1.2, 3.4 v1.4, 3.5 v1.2, 3.6 v1.4, 3.7 v1.3; Ch3 4,150 → 4,028 prose words + Table 3.1; codebook §A, root README title and both chapter READMEs updated. Remaining Ch3 markers: `chapters/ch3/README.md`. Original list:
 - 3.4 `[FILL: coding software]` → ATLAS.ti 26 under Aalto University's licence; half a sentence in 3.6 on the desktop project and OneDrive backups.
 - 3.6 `[PENDING: form sent before each interview]` and `[PENDING: consent obtained]` can close (all 7 consents in).
 - 3.7 S1: **option (b)**: state that the S1 search record is partial (planned sources only).
@@ -33,11 +33,13 @@
 - `chapters/ch3/README.md` still says "no AI on interview content" and "Teams transcription the one exception" (both before the Oct 6 rule change). Update with the Ch3 edits.
 
 **Open problems**
-1. **Data location (privacy):** de-identified transcripts are in the repo folder on D: (`interviews/transcripts/de-id transcripts/`, git-ignored), but the consent form, 3.6 and `analysis/README.md` say Aalto OneDrive. Recommended: move the folder to OneDrive. Confirm that raw Teams transcripts (with names) are on OneDrive only.
-2. **Translation wording:** 3.5 ("only quoted passages translated"), 3.6 ("of Mandarin passages") and the wording card §9 sentence do not match the full draft translation. Paragraph plan needed.
+1. **Data location (privacy):** de-identified transcripts are in the repo folder on D: (`interviews/transcripts/de-id transcripts/`, git-ignored), but the consent form, 3.6 and `analysis/README.md` say Aalto OneDrive. Recommended: move the folder to OneDrive. Confirm that raw Teams transcripts (with names) are on OneDrive only. **Fix accepted (Nov 18):** identifiable data are on OneDrive; Albert moves the de-identified folder into his OneDrive sync folder; then update the folder path in `planning/transcript_processing_prompt.md` and close 3.6 `[PENDING: de-identified copies moved to OneDrive]`.
+2. **Translation wording:** 3.5 ("only quoted passages translated"), 3.6 ("of Mandarin passages") and the wording card §9 sentence do not match the full draft translation. **Resolved Nov 18** (3.5 ¶4, 3.6 ¶5). The wording card §9 model sentence still says only quotations were translated; it is not used in the chapter.
 3. **Pace:** full draft end of November; hard deadline Dec 15. Analysis, 2.2–2.4 and Ch4–6 still ahead.
 
-**Next steps (orchestration):** (1) one paragraph plan for the Ch1/Ch3 case-design, marker and translation edits; (2) ATLAS.ti 26 set-up kit (codebook import sheet, checklist; case attributes for 7 single-participant cases); (3) analysis plan and Ch4 outline; (4) briefs for 2.2–2.4; (5) Google Docs update (incl. new title); (6) three `[CHECK: page]` items in the supervisor design doc.
+**Next steps (orchestration):** (1) ~~paragraph plan for the Ch1/Ch3 case-design, marker and translation edits~~ done Nov 18; (2) ATLAS.ti 26 set-up kit (codebook import sheet, checklist; case attributes for 7 single-participant cases); (3) analysis plan and Ch4 outline; (4) briefs for 2.2–2.4; (5) Google Docs update (incl. new title); (6) three `[CHECK: page]` items in the supervisor design doc.
+
+**Nov 30, 2026:** 6 of 7 transcripts done. ATLAS.ti MCP server (26.1+) to be used for set-up tasks only, never in the orchestration session (planning/atlas_mcp_plan_2026-11-30.md, approved by Albert); 3.4 v1.5, 3.6 v1.5, AI use log template updated. Prompts written: `planning/atlas_kit_ch4_outline_prompt.md` (ATLAS.ti kit, analysis plan, case-summary template, Ch4 outline), `planning/ch2_2.2-2.4_writing_prompt.md`, `planning/ch4_writing_prompt.md`. Full draft now due after Nov 30; Albert to agree a new date with the supervisor.
 
 **Git:** `main` = ff0a7fe (PR #22, `handoff-nov18`; the Nov 18 handoff is committed).
 
