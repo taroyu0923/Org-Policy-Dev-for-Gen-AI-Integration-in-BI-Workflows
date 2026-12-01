@@ -5,7 +5,7 @@
 
 ## Set-up (once)
 
-1. **Install.** Download ATLAS.ti 26 for Windows from download.aalto.fi. In Help/About, write down the version. MCP (optional block below) needs **26.1 or later** (https://atlasti.com/mcp-release).
+1. **Install.** Download ATLAS.ti 26 for Windows from download.aalto.fi. In Help/About, write down the version. MCP needs 26.1 or later; installed version 26.2.0 (Albert, Dec 1).
 2. **Sign in** with the @aalto.fi account to activate the Aalto licence. `[CHECK: ATLAS.ti 26: licence activation steps not checked]`
 3. **Create the project.** Name without participant or organisation names (e.g. `thesis_genai_bi`). The project holds de-identified transcripts only.
 4. **Turn off the AI features.** `[CHECK: ATLAS.ti 26: exact location not found in the manual.]` Look in File > Options (application preferences) for the AI switch (the vendor calls it "AI Privacy Mode", https://atlasti.com/intentional-ai-coding; the MCP plan §0 calls it "Disable AI"). Turn it on, then confirm that AI Coding, Intentional AI Coding, Conversational AI and AI Summaries cannot start. Never use them. This switch does not turn off the MCP server (MCP plan §0, rule 5).
@@ -22,18 +22,18 @@
 9. **Back up.** File > Export > Project Bundle > save to Aalto OneDrive with the default name (project, user, date) (https://manuals.atlasti.com/Win/en/manual/Project/ProjectManagementBackup.html). File extension: `[CHECK: ATLAS.ti 26]`.
 10. **Log codebook changes.** Every new, merged, split or redefined code gets one line in `codebook_v0.md` §H (date, change, reason) and, for inductive codes, a row in §F (definition, include/exclude, anonymised paraphrase only). Put the same definition in the code comment in ATLAS.ti.
 
-## MCP set-up (optional; from `planning/atlas_mcp_plan_2026-11-30.md` §0)
+## MCP use (from `planning/atlas_mcp_plan_2026-11-30.md` v2, approved Dec 1, 2026)
 
-Manual: https://manuals.atlasti.com/Win/en/manual/MCP/MCPSettingUp.html · help: https://atlastihelp.helpscoutdocs.com/article/777-using-the-mcp-server-in-atlas-ti
+Manual: https://manuals.atlasti.com/Win/en/manual/MCP/MCPSettingUp.html · help: https://atlastihelp.helpscoutdocs.com/article/777-using-the-mcp-server-in-atlas-ti · Session guide: `planning/atlas_mcp_claude_code_guide.md`
 
-- a. Check the version: **26.1 or later**.
-- b. Enable the server **only for a set-up session**: File > Options > ATLAS.ti > MCP Server > Enable MCP Server (off by default).
-- c. Connect **Claude Desktop** (same page: Add to Claude Desktop… > save the `.mcpb` bundle; in Claude: Settings > Extensions > Advanced Settings > Install Extension) **or Claude Code** (Copy Configuration; HTTP on 127.0.0.1 with a bearer token; add it as an MCP server).
-- d. **Allowed tasks only:** import the codebook and code groups; create document groups and attributes; export the Code-Document Table and other counts; check the project structure.
+- a. Version: **26.2.0** (Albert, Dec 1) — MCP is available.
+- b. Enable the server **only for a session**: File > Options > ATLAS.ti > MCP Server > Enable MCP Server. Untick it after the session.
+- c. Client: **Claude Code**, started in an empty working folder, with the deny list (session guide §2). The access token stays on your computer: never in chat, repo or project files. If it leaks: Renew access token.
+- d. **Allowed:** set-up (codebook, code groups, document groups, attributes); retrieval (read coded quotations, counts, displays, unused codes, uncoded segments); proposals (candidate codes, segments that may fit a code, first drafts of case summaries) **written to an `AI – <date> – <task>` memo only**.
 - e. **Transcripts by hand**, never through MCP (step 6).
-- f. **Never** apply, merge or rename codes on data; never ask for or accept code or theme suggestions; no summaries or translations through MCP.
-- g. **Turn the server off** after the session (untick Enable MCP Server; the manual does not describe this step `[CHECK: ATLAS.ti 26]`).
-- h. **One AI-use-log row** per session (purpose "project set-up (MCP)"; how checked "project structure checked in ATLAS.ti"), in the OneDrive log.
+- f. **Never** apply, remove, rename or delete codes, quotations, documents or groups through MCP after set-up; no translation; no chapter prose.
+- g. **Back up before** each session (step 9); the AI writes a session-summary memo at the end.
+- h. **One AI-use-log row** per session (purpose: project set-up / retrieval / proposals in memos (MCP)).
 
 ## Coding pass plan
 
