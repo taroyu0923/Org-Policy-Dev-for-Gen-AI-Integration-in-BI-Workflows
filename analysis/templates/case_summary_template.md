@@ -25,7 +25,7 @@ Branch: ask / act now / lateral (`INC_FORK_*`). What the participant did next, i
 
 ## 5. Working rule and its source
 
-Source: document / ruling / colleague / tool block / own judgement (`INC_SOURCE_*`). Answer shape: rule-shaped / case-shaped / mixed. Next time: ask again / already know (`INC_STANDING_*`).
+Source: document / ruling / colleague / announcement / tool block / own judgement (`INC_SOURCE_*`). Answer shape: rule-shaped / case-shaped / mixed. Next time: ask again / already know (`INC_STANDING_*`).
 
 ## 6. Anything up?
 

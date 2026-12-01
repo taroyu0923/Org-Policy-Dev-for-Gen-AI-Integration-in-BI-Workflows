@@ -30,14 +30,14 @@
 |---|---|---|
 | Incident type | (i) refused / restricted · (ii) output not usable as it was · (iii) use approved | Section B menu |
 | Dating confidence (each date) | high · approximate · cannot say | confidence probes |
-| Pre-rule practice | used before rules: stopped · changed · kept doing · n/a | C1a |
-| Source of working rule | document · ruling · colleague · tool block · own judgement | B2, D2a |
+| Pre-rule practice | used before rules: stopped · changed · kept doing · n/a (first rules only; before a rule update → PH_ADA + §G, C2) | C1a |
+| Source of working rule | document · ruling · colleague · announcement (informal written notice from a function, C1) · tool block (real block or control only, C3) · own judgement | B2, D2a |
 | Answer shape | rule-shaped (categories, definitions) · case-shaped (examples, "last time…") · mixed | D2a |
 | Branch at the fork | ask · act now · lateral (peers only) | B1–B4 |
 | One-off → standing rule | ask again · already know | B3a |
 | Route upward known | yes · no · unsure — corroborated by another informant in the same org? | E3 |
-| Distance travelled | none · peer · manager · specialist function (BI, data, IT, security, legal, compliance, regional or central team) · rule owner | B4, escalation probe |
-| What came back | yes/no · explanation · rule · nothing · n/a | escalation probe |
+| Distance travelled | none · peer · manager · specialist function (BI, data, IT, security, legal, compliance, regional or central team) · rule owner — actual route in an incident only (C7) | B4, escalation probe |
+| What came back | yes/no · explanation · rule · nothing · n/a — only when distance is manager or higher (C4) | escalation probe |
 | Reason nothing went up | no route known · wouldn't change anything (efficacy) · felt risky (safety) · no time · not needed · other | E3a (G2 Morrison) |
 
 ## C. Spine — governance practices (a priori)
@@ -47,8 +47,8 @@ Working definitions adapted from D1 Papagiannidis et al. (2025) pp.10–13, A12 
 | Code | Working definition (as the practitioner encounters it) | Include | Exclude |
 |---|---|---|---|
 | **STR — structural** | Who holds decision rights over GenAI use: roles, committees, owners, approval points | "Regional decides", named approvers, a governance team | How the decision was made (→ PRO) |
-| **PRO — procedural** | Written or built-in ways the rules operate: policies, approval processes, approved-tool lists, blocks, data restrictions, review before publishing | Policy documents, blocked sites, request forms | Informal "we just know" (→ REL) |
-| **REL — relational** | How rules move between people: communication, training, asking colleagues, escalation, informal norms, who you ask when unsure | Peer advice, local BI screening, training sessions, shared norms | The formal existence of a process (→ PRO) |
+| **PRO — procedural** | Written or built-in ways the rules operate: policies, approval processes, approved-tool lists, blocks, data restrictions, review before publishing | Policy documents, blocked sites, request forms | Informal "we just know" (→ REL). C6: PRO = a required or written step exists; code both only if both are present |
+| **REL — relational** | How rules move between people: communication, training, asking colleagues, escalation, informal norms, who you ask when unsure | Peer advice, local BI screening, training sessions, shared norms | The formal existence of a process (→ PRO). C6: REL = the rule travels through talk, announcements, asking or norms |
 
 ## D. Secondary seed codes (a priori, optional dimension)
 
@@ -89,5 +89,6 @@ Claims to hold the data against (from the claims map): K1 tier cascade · K2 for
 | 2026-10-02 | §E: sensemaking named as a sensitising lens; no codes added | S6 sources; supervisor's suggestion (Oct 2); matches Chapter 3.4 |
 | 2026-11-18 | §A: Case → Case 1–7; Sector and Location values from Table 3.1; Size added (all participants operational) | Strata dropped after fieldwork (supervisor); Ch3 3.2 v1.3 |
 | 2026-11-30 | ATLAS.ti 26 import file `analysis/templates/atlas_codebook_import_v1.xlsx`: §C, §D and seven §B items as 39 prefixed codes (STR_, PRO_, REL_, PH_, OBJ_, INC_, SQ2_) in 5 code groups + empty INDUCTIVE group; other §B items stay attributes (`case_attributes_v1.xlsx`); no definition changed | Set-up kit (`analysis/templates/atlas_setup_checklist.md`) |
+| 2026-12-02 | Codebook review after Case 1 (C1–C7, approved by Albert): C1 new code INC_SOURCE_announcement; C2 INC_PRERULE first rules only; C3 tool-block real blocks only; C4 SQ2_BACK only for distance manager or higher; C5 no INC_/SQ2_ codes on second-hand incidents (comment 'second-hand'); C6 PRO vs REL rule; C7 SQ2_DIST actual route only. Import file 35 codes; comment texts in `atlas_comment_updates_2026-12-02.md` | Case 1 S1b review items (proposal memo, no interview text here) |
 | 2026-12-01 | §D governed object (OBJ_DATA, OBJ_MODEL, OBJ_CONTENT, OBJ_ETHICS) removed; §B distance travelled → none · peer · manager · specialist function · rule owner; INC_PRERULE_* in new group MAIN_ENCOUNTER. Import file now 34 codes in 5 groups (+ INDUCTIVE by hand) | Albert, Dec 1: Luna et al.'s constituents describe the AI-system lifecycle (pp. 4–5, PDF-checked), outside the scope in 1.5 and unused in 3.4; the local BI / regional levels came from the dropped depth case |
 | 2026-12-01 | §A: Sector "internet infrastructure" → "networking and telecommunications"; Location adds BE+NL; Language → Language variety + Interview language mix | Albert's participant list (Dec 1); Table 3.1 v1.4; `planning/ch3_table31_corrections_plan_2026-12-01.md` |

@@ -30,7 +30,7 @@
 | C1a — before rules → stopped / changed / kept doing | | |
 | B3a — ask again / already know | | |
 | D2a — answer shape | rule-shaped / case-shaped / mixed | |
-| Source of working rule | document / ruling / colleague / tool block / own judgement | |
+| Source of working rule | document / ruling / colleague / announcement / tool block / own judgement | |
 | Escalation probe — what came back | yes/no · explanation · rule · nothing · n/a | |
 | Distance travelled | peer → manager → specialist function → rule owner | |
 | E3a — reason nothing went up | no route known / wouldn't change anything / felt risky / no time / not needed / other: | |

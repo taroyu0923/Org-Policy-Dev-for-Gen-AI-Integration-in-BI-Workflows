@@ -94,7 +94,7 @@ what you read (quotation IDs), what you proposed, and which memos you created.
 ```
 Check the structure of the open ATLAS.ti project and report: number of documents and
 their document groups (Case, Sector, Location, Size, Tier, Language variety, Interview
-language mix); number of codes per code group (expected 34 codes in 5 groups plus an
+language mix); number of codes per code group (expected 35 codes in 5 groups plus an
 empty INDUCTIVE group); codes with an empty comment; memo types. Do not change
 anything. Write the report into a memo "AI – <date> – set-up check".
 ```
@@ -112,6 +112,22 @@ Build three tables from the coded data and write them into one memo
 Also list: codes never used; codes used in only one case; long uncoded passages
 (document and position only). No interpretation; counts and IDs only.
 ```
+
+### S1b — Segment proposals for one case (Level 2), before you code that case
+Added Dec 1, 2026 (Albert: "middle way"). Within plan v2 Level 2 ("segments that may fit an existing code"). **You apply every code yourself.**
+**Order, to limit anchoring:** write your own `Case n – familiarisation` memo first; open the S1b memo only after that.
+```
+Read the document of Case <n> and the codebook (codes and their comments). Propose
+segments for coding pass 1. Write them into ONE memo "AI – <date> – segment proposals
+Case <n>" as a table, in document order:
+| Start [hh:mm:ss] | End [hh:mm:ss] | Speaker | Suggested code(s) | Why (one line, English paraphrase) | Confidence (high / medium / low) |
+Rules: use only existing codes; never create, apply or remove a code or a quotation;
+no direct quotes (timestamps and paraphrase only); no identifiers; mark passages that
+fit no code as "CANDIDATE: <short label>" for pass 2; mark disagreement-prone passages
+with [CHECK]. At the end, list codes you did not propose anywhere in this case.
+Then stop.
+```
+After the run: in ATLAS.ti, go to each timestamp, decide yourself, and apply, change or reject the codes by hand. Note rejected or changed proposals briefly in your familiarisation memo (this is the audit trail that 3.4 describes). AI-use-log purpose: *proposals in memos (MCP)*.
 
 ### S2 — First draft of one case summary (Level 2), one case per run
 ```
