@@ -32,7 +32,7 @@ Global filter by document group in the Co-Occurrence Table is documented (link a
 
 ## 4. Where sensemaking enters
 
-Sensemaking is a sensitising lens (codebook §E, 3.4 ¶2). It adds no codes and no themes. It enters through the memos only: memo type **sensemaking** in ATLAS.ti, linked to the quotations it refers to, with the prompts **cue** (what made the participant stop and interpret), **plausible reading** (which reading they acted on and why it seemed plausible), **talked over with** (peer / manager / local BI / nobody; prompted or not) and **sensegiving** (did they try to change how someone else read the rule). The case summary carries a short "sensemaking notes" block. Where the data breaks the lens, record it as a candidate finding.
+Sensemaking is a sensitising lens (codebook §E, 3.4 ¶2). It adds no codes and no themes. It enters through the memos only: memo type **sensemaking** in ATLAS.ti, linked to the quotations it refers to, with the prompts **cue** (what made the participant stop and interpret), **plausible reading** (which reading they acted on and why it seemed plausible), **talked over with** (peer / manager / specialist function / nobody; prompted or not) and **sensegiving** (did they try to change how someone else read the rule). The case summary carries a short "sensemaking notes" block. Where the data breaks the lens, record it as a candidate finding.
 
 ## 5. Change over time
 

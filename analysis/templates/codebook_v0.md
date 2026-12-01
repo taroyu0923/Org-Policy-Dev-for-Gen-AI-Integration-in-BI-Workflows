@@ -36,7 +36,7 @@
 | Branch at the fork | ask · act now · lateral (peers only) | B1–B4 |
 | One-off → standing rule | ask again · already know | B3a |
 | Route upward known | yes · no · unsure — corroborated by another informant in the same org? | E3 |
-| Distance travelled | none · peer · manager · local BI · regional · rule owner | B4, escalation probe |
+| Distance travelled | none · peer · manager · specialist function (BI, data, IT, security, legal, compliance, regional or central team) · rule owner | B4, escalation probe |
 | What came back | yes/no · explanation · rule · nothing · n/a | escalation probe |
 | Reason nothing went up | no route known · wouldn't change anything (efficacy) · felt risky (safety) · no time · not needed · other | E3a (G2 Morrison) |
 
@@ -55,7 +55,7 @@ Working definitions adapted from D1 Papagiannidis et al. (2025) pp.10–13, A12 
 | Dimension | Codes | Source |
 |---|---|---|
 | Phase | ENC encounter & interpretation · IMP implementation & change · ADA adaptation | protocol three phases |
-| Governed object | DATA · MODEL · CONTENT generation · ETHICS | B3 Luna et al. (2024) pp.4–5 |
+| ~~Governed object~~ | ~~DATA · MODEL · CONTENT generation · ETHICS~~ — **removed Dec 1, 2026** (see §H) | ~~B3 Luna et al. (2024) pp.4–5~~ |
 
 ## E. Sensitising lens — not codes
 
@@ -89,4 +89,5 @@ Claims to hold the data against (from the claims map): K1 tier cascade · K2 for
 | 2026-10-02 | §E: sensemaking named as a sensitising lens; no codes added | S6 sources; supervisor's suggestion (Oct 2); matches Chapter 3.4 |
 | 2026-11-18 | §A: Case → Case 1–7; Sector and Location values from Table 3.1; Size added (all participants operational) | Strata dropped after fieldwork (supervisor); Ch3 3.2 v1.3 |
 | 2026-11-30 | ATLAS.ti 26 import file `analysis/templates/atlas_codebook_import_v1.xlsx`: §C, §D and seven §B items as 39 prefixed codes (STR_, PRO_, REL_, PH_, OBJ_, INC_, SQ2_) in 5 code groups + empty INDUCTIVE group; other §B items stay attributes (`case_attributes_v1.xlsx`); no definition changed | Set-up kit (`analysis/templates/atlas_setup_checklist.md`) |
+| 2026-12-01 | §D governed object (OBJ_DATA, OBJ_MODEL, OBJ_CONTENT, OBJ_ETHICS) removed; §B distance travelled → none · peer · manager · specialist function · rule owner; INC_PRERULE_* in new group MAIN_ENCOUNTER. Import file now 34 codes in 5 groups (+ INDUCTIVE by hand) | Albert, Dec 1: Luna et al.'s constituents describe the AI-system lifecycle (pp. 4–5, PDF-checked), outside the scope in 1.5 and unused in 3.4; the local BI / regional levels came from the dropped depth case |
 | 2026-12-01 | §A: Sector "internet infrastructure" → "networking and telecommunications"; Location adds BE+NL; Language → Language variety + Interview language mix | Albert's participant list (Dec 1); Table 3.1 v1.4; `planning/ch3_table31_corrections_plan_2026-12-01.md` |

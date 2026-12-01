@@ -30,7 +30,7 @@ Source: document / ruling / colleague / tool block / own judgement (`INC_SOURCE_
 ## 6. Anything up?
 
 - Route upward known: yes / no / unsure
-- Distance travelled (furthest): none / peer / manager / local BI / regional / rule owner
+- Distance travelled (furthest): none / peer / manager / specialist function / rule owner
 - What came back: yes/no · explanation · rule · nothing · n/a
 - If nothing went up, the participant's own reason: no route known / efficacy / safety / no time / not needed / other:
 

@@ -9,7 +9,7 @@
 2. **Sign in** with the @aalto.fi account to activate the Aalto licence. `[CHECK: ATLAS.ti 26: licence activation steps not checked]`
 3. **Create the project.** Name without participant or organisation names (e.g. `thesis_genai_bi`). The project holds de-identified transcripts only.
 4. **Turn off the AI features.** `[CHECK: ATLAS.ti 26: exact location not found in the manual.]` Look in File > Options (application preferences) for the AI switch (the vendor calls it "AI Privacy Mode", https://atlasti.com/intentional-ai-coding; the MCP plan §0 calls it "Disable AI"). Turn it on, then confirm that AI Coding, Intentional AI Coding, Conversational AI and AI Summaries cannot start. Never use them. This switch does not turn off the MCP server (MCP plan §0, rule 5).
-5. **Import the codebook.** Import & Export tab > Codebook > Import from Excel > `atlas_codebook_import_v1.xlsx` > turn on "My data contains headers" > Import (https://manuals.atlasti.com/Win/en/manual/Codes/CodeImportExportCodeList.html). Expect **39 codes** and **5 code groups**. Then:
+5. **Import the codebook.** Import & Export tab > Codebook > Import from Excel > `atlas_codebook_import_v1.xlsx` > turn on "My data contains headers" > Import (https://manuals.atlasti.com/Win/en/manual/Codes/CodeImportExportCodeList.html). Expect **34 codes** and **5 code groups** (SPINE_STR_PRO_REL, PHASES, SQ1_DOWNWARD, SQ2_UPWARD, MAIN_ENCOUNTER; updated Dec 1). Then:
    - check that the codes are flat (no category codes made from the prefixes) `[CHECK: ATLAS.ti 26]`;
    - if the import fails because of the second worksheet, import a copy without it `[CHECK: ATLAS.ti 26]`;
    - create the **empty code group `INDUCTIVE`** by hand in the Code Manager (an import cannot make an empty group).
@@ -37,6 +37,6 @@ Manual: https://manuals.atlasti.com/Win/en/manual/MCP/MCPSettingUp.html · help:
 
 ## Coding pass plan
 
-- **Pass 1 (a priori):** spine (STR/PRO/REL), phases, governed object, SQ1 and SQ2 codes (INC_, SQ2_). Write a familiarisation or case memo per transcript; note code candidates in codebook §G.
+- **Pass 1 (a priori):** spine (STR/PRO/REL), phases, SQ1 and SQ2 codes (INC_, SQ2_). Write a familiarisation or case memo per transcript; note code candidates in codebook §G.
 - **Pass 2 (inductive):** everything BI-specific and every place where the data departs from the spine or the loop; add codes to the INDUCTIVE group and log them in §F/§H. No a priori code may be the answer to the research question (protocol §10).
 - **Consistency check (3.5):** re-code [FILL: n] transcripts after [FILL: interval] and compare; supervisor reviews [FILL: n] anonymised coded excerpts. These are consistency checks, not reliability measures.

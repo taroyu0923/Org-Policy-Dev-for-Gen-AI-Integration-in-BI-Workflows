@@ -94,7 +94,7 @@ what you read (quotation IDs), what you proposed, and which memos you created.
 ```
 Check the structure of the open ATLAS.ti project and report: number of documents and
 their document groups (Case, Sector, Location, Size, Tier, Language variety, Interview
-language mix); number of codes per code group (expected 39 codes in 5 groups plus an
+language mix); number of codes per code group (expected 34 codes in 5 groups plus an
 empty INDUCTIVE group); codes with an empty comment; memo types. Do not change
 anything. Write the report into a memo "AI – <date> – set-up check".
 ```
