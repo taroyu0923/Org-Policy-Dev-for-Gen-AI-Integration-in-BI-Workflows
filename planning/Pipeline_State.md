@@ -41,6 +41,8 @@
 
 **Nov 30, 2026:** 6 of 7 transcripts done. ATLAS.ti MCP server (26.1+) to be used for set-up tasks only, never in the orchestration session (planning/atlas_mcp_plan_2026-11-30.md, approved by Albert); 3.4 v1.5, 3.6 v1.5, AI use log template updated. Prompts written: `planning/atlas_kit_ch4_outline_prompt.md` (ATLAS.ti kit, analysis plan, case-summary template, Ch4 outline), `planning/ch2_2.2-2.4_writing_prompt.md`, `planning/ch4_writing_prompt.md`. Full draft now due after Nov 30; Albert to agree a new date with the supervisor.
 
+**Dec 1, 2026:** ATLAS.ti set-up kit, analysis plan, case-summary template and Ch4 outline (draft, 6,900 words, Option A) written (Nov 30; files in `analysis/templates/` and `planning/`). Participant list corrected by Albert: Case 2 = Belgium and the Netherlands, Mandarin as used in mainland China; Case 3 = networking and telecommunications; applied to 3.2 v1.4 (Table 3.1), 3.3 v1.3, 3.5 v1.3, codebook §A, contact summary template, `case_attributes_v1.xlsx` (`planning/ch3_table31_corrections_plan_2026-12-01.md`, approved). Open: Case 4 language variety. Case 3 developer role meets the 3.2 ¶1 criterion (Albert, Dec 1).
+
 **Git:** `main` = ff0a7fe (PR #22, `handoff-nov18`; the Nov 18 handoff is committed).
 
 ---
