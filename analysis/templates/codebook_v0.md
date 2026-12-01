@@ -16,10 +16,11 @@
 |---|---|---|
 | Case | Case 1–7 (one participant each; numbered independently of participant numbers) | Table 3.1 (Nov 18) |
 | Tier | operational · tactical · senior tactical | sampling frame |
-| Sector | IT services · software · internet infrastructure · logistics · supply chain · e-commerce platform | Table 3.1 (Nov 18) |
-| Location | BE · FI · TW · TW+SG | Table 3.1 (Nov 18) |
+| Sector | IT services · software · networking and telecommunications · logistics · supply chain · e-commerce platform | Table 3.1 (Dec 1) |
+| Location | BE · BE+NL · FI · TW · TW+SG | Table 3.1 (Dec 1) |
 | Size (staff) | under 100 · 100–500 · over 500 | Table 3.1 (Nov 18) |
-| Language | EN · zh-TW | — |
+| Language variety | Taiwanese Mandarin · Mandarin (mainland China) | Table 3.1 (Dec 1) |
+| Interview language mix | Mandarin · Mandarin and English | Table 3.1 (Dec 1) |
 | Tenure relative to rules | arrived before rules · arrived after rules | A3, C1 |
 | Document-anchored | yes · no | Section F |
 
@@ -87,3 +88,5 @@ Claims to hold the data against (from the claims map): K1 tier cascade · K2 for
 | 2026-09-29 | v0 created | Before pilot |
 | 2026-10-02 | §E: sensemaking named as a sensitising lens; no codes added | S6 sources; supervisor's suggestion (Oct 2); matches Chapter 3.4 |
 | 2026-11-18 | §A: Case → Case 1–7; Sector and Location values from Table 3.1; Size added (all participants operational) | Strata dropped after fieldwork (supervisor); Ch3 3.2 v1.3 |
+| 2026-11-30 | ATLAS.ti 26 import file `analysis/templates/atlas_codebook_import_v1.xlsx`: §C, §D and seven §B items as 39 prefixed codes (STR_, PRO_, REL_, PH_, OBJ_, INC_, SQ2_) in 5 code groups + empty INDUCTIVE group; other §B items stay attributes (`case_attributes_v1.xlsx`); no definition changed | Set-up kit (`analysis/templates/atlas_setup_checklist.md`) |
+| 2026-12-01 | §A: Sector "internet infrastructure" → "networking and telecommunications"; Location adds BE+NL; Language → Language variety + Interview language mix | Albert's participant list (Dec 1); Table 3.1 v1.4; `planning/ch3_table31_corrections_plan_2026-12-01.md` |

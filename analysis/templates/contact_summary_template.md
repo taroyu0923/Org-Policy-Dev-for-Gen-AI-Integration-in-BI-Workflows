@@ -6,7 +6,8 @@
 |---|---|
 | Participant no. | P__ |
 | Date / duration | |
-| Language | EN / zh-TW |
+| Language variety | Taiwanese Mandarin / Mandarin (mainland China) |
+| Interview language mix | Mandarin / Mandarin and English |
 | Case | Depth A / Depth B / Breadth |
 | Tier (case attribute) | operational / tactical / senior tactical |
 | Tenure relative to rules | arrived before rules / arrived after rules |
