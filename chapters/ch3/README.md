@@ -31,6 +31,8 @@ Applied from `planning/ch1_ch3_case_design_plan_2026-11-18.md` (approved by Albe
 
 **Dec 1, 2026 (planning/ch3_table31_corrections_plan_2026-12-01.md, approved by Albert Dec 1; source: Albert's participant list):** 3.2 v1.4 (Table 3.1: Case 2 "Belgium and the Netherlands", Case 3 "Networking and telecommunications", Language column = variety and mix; ¶2 locations, sectors, language sentence; new marker `[CHECK: Case 4 variety]` in ¶2 and Table 3.1); 3.3 v1.3 (¶1 "Mandarin", pointer to 3.2); 3.5 v1.3 (¶4 short language sentence with pointer). Prose words (delta, script count incl. markers): 3.2 +25 (≈ +21 without the marker), 3.3 ±0, 3.5 −3; chapter ≈ +22. **Resolved Dec 1:** Case 3 participant describes the role as a developer; Albert confirmed that the role meets the 3.2 ¶1 inclusion criterion. No text change.
 
+**Dec 1, 2026 (planning/atlas_mcp_plan_2026-11-30.md v2, approved):** 3.4 v1.6 (MCP: set-up, retrieval, proposals in memos; version 26.2 filled; `[FILL: Claude client and model]` remains), 3.5 v1.4 (+1 sentence), 3.6 v1.6 (MCP sentence).
+
 **Open markers now (Nov 18):**
 - 3.1: `[PENDING: analysis after fieldwork]`
 - 3.2: `[PENDING: adequacy appraised during fieldwork]` + `[CHECK: Albert's own judgement …]` (close both once Albert writes the sentence)

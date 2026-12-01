@@ -43,6 +43,8 @@
 
 **Dec 1, 2026:** ATLAS.ti set-up kit, analysis plan, case-summary template and Ch4 outline (draft, 6,900 words, Option A) written (Nov 30; files in `analysis/templates/` and `planning/`). Participant list corrected by Albert: Case 2 = Belgium and the Netherlands, Mandarin as used in mainland China; Case 3 = networking and telecommunications; applied to 3.2 v1.4 (Table 3.1), 3.3 v1.3, 3.5 v1.3, codebook §A, contact summary template, `case_attributes_v1.xlsx` (`planning/ch3_table31_corrections_plan_2026-12-01.md`, approved). Open: Case 4 language variety. Case 3 developer role meets the 3.2 ¶1 criterion (Albert, Dec 1).
 
+**Dec 1, 2026 (later):** MCP scope widened to Levels 0+1+2 (set-up, retrieval, proposals in memos; AI may draft case summaries, Albert checks and rewrites) — planning/atlas_mcp_plan_2026-11-30.md v2, approved; ATLAS.ti 26.2.0; client Claude Code with deny list. 3.4 v1.6, 3.5 v1.4, 3.6 v1.6, checklist, AI use log and case-summary templates updated. Session guide: `planning/atlas_mcp_claude_code_guide.md`.
+
 **Git:** `main` = ff0a7fe (PR #22, `handoff-nov18`; the Nov 18 handoff is committed).
 
 ---

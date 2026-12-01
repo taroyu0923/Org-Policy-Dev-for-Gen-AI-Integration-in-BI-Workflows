@@ -1,6 +1,7 @@
 # Case summary — Case __
 
 > **De-identified. Anonymised paraphrase only. No direct quotes.** No names, organisations, teams, products, places below country level or exact dates; no participant number anywhere in this file. Store filled copies on Aalto OneDrive, never in the repo. Length: ½–1 page. Same headings for every case. Refer to the transcript by timestamp only.
+> **Draft origin (Dec 1, 2026, MCP plan v2):** first draft AI-proposed from the coded data: yes / no; memo name: `AI – <date> – <task>`; checked against the coded transcript and rewritten by the researcher on <date>.
 > Written after coding passes 1 and 2 of this case, before any cross-case comparison (`planning/analysis_plan_2026-11-30.md` §1).
 
 ## 1. Case attributes (from Table 3.1)
