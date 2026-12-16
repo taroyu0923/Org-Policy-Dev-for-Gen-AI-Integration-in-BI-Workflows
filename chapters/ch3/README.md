@@ -33,6 +33,8 @@ Applied from `planning/ch1_ch3_case_design_plan_2026-11-18.md` (approved by Albe
 
 **Dec 1, 2026 (planning/atlas_mcp_plan_2026-11-30.md v2, approved):** 3.4 v1.6 (MCP: set-up, retrieval, proposals in memos; version 26.2 filled; `[FILL: Claude client and model]` remains), 3.5 v1.4 (+1 sentence), 3.6 v1.6 (MCP sentence).
 
+**Dec 1, 2026:** 3.2 v1.5: `[CHECK: Case 4 variety]` closed (Albert: Case 4 = Taiwanese Mandarin and English).
+
 **Open markers now (Nov 18):**
 - 3.1: `[PENDING: analysis after fieldwork]`
 - 3.2: `[PENDING: adequacy appraised during fieldwork]` + `[CHECK: Albert's own judgement …]` (close both once Albert writes the sentence)

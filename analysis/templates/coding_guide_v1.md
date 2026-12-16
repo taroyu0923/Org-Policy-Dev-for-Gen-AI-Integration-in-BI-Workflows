@@ -7,6 +7,50 @@ Rules C1–C7 from the Case 1 codebook review were approved by Albert on Dec 2 (
 
 ---
 
+## 0. Interview questions → likely codes (protocol v1.0)
+
+**Use this as a hint, not a rule.** Code a passage by **what it says**, not by which question it answers: answers often come under another question, and reporting interview sections as themes is a known pitfall (Braun & Clarke 2006, p. 94; 3.4). "Fixed" = read as written (wording card v1.3). ~~Struck~~ = cut in v1.0, not asked.
+
+| Q | Question (short) | Likely codes | Also record |
+|---|---|---|---|
+| Opening 1–5 | Introduction, purpose (fixed), consent, recording, "no right answers" (fixed) | none | — |
+| A1 | Your role and a typical week | none (context) | attributes: tier, sector |
+| A2 | Where does GenAI touch your work? Which tools, which tasks? | PH_IMP (if it describes use under the rules); otherwise none | candidate if BI-specific |
+| A3 | When did GenAI first appear in your team's work? Formal or informal at first? | PH_ENC; context for INC_PRERULE | date + dating confidence |
+| ~~A4~~ | ~~Who "owns" the rules?~~ | — | cut |
+| B menu (fixed) | Pick one situation: (i) refused / restricted use · (ii) output not usable as it was · (iii) use that got approved | none | attribute: incident type |
+| B1 (fixed) | What happened? Walk me through it from the beginning | INC_FORK_*; PH_IMP | deadline pressure (memo) |
+| B2 (fixed) | What rule existed at the time? Written down? Did people know? How did you find out what was allowed? | INC_SOURCE_*; PRO; REL; PH_ENC | answer shape |
+| B3 (fixed) | What changed afterwards? Way of working, written, announced, built into a tool, or did it just settle? | PH_ADA; PRO (written / tool); REL (announced / settled) | — |
+| B3a (fixed) | If this came up again, would you ask again or already know? | INC_STANDING_* | — |
+| B4 (fixed) | Who made the call? Who else had to agree? Did it go above / below your level? | STR; INC_FORK_ask; SQ2_DIST_* | — |
+| Escalation probe (fixed, 6a) | When you passed it up, what came back: yes/no, explanation, new rule, nothing? | SQ2_BACK_* (only own incident, DIST 2–4); general answer → PRO/STR + comment 'general escalation answer' (H4) | — |
+| Confidence probes (fixed, §7) | Roughly when? Written down somewhere, or people just know? | PRO (written) or REL (people know) | attribute: dating confidence |
+| C1 | When did rules first reach you, how did you find out, where did they come from? | PH_ENC; REL or PRO; INC_SOURCE_* (incl. announcement); STR (where from) | date + confidence |
+| C1a (fixed, 6b) | Before any rules, how were you using it? When rules arrived, what did you stop, change or keep doing? | INC_PRERULE_* | dates of both |
+| C2 | Who wrote the rules? Was anyone who builds or uses reports involved, were you asked? | STR; PH_ENC | consulted y/n (memo) |
+| ~~C3~~ | ~~What were the rules trying to prevent?~~ | — | cut |
+| C4 | Anything specific to analytics or reporting work? | PRO; PH_ENC (what is left undefined) | candidate if BI-specific |
+| C tier branch (operational) | How did you first learn what was allowed: training, document, colleague, trial and error? | INC_SOURCE_*; REL; PH_ENC | — |
+| ~~D1~~ | ~~How did the rules reach people?~~ | — | cut |
+| D2 | Technical controls, or guidance people are trusted to follow? | PRO; INC_SOURCE_tool-block; PH_IMP | — |
+| D2a (fixed, 6c) | What do you do with data before it goes into an AI tool? How do you decide? How did you learn that? | PH_IMP; INC_SOURCE_* only if it is about an incident (H2), otherwise PRO/REL + comment | answer shape (rule- / case-shaped) |
+| D3 | Gap between what the policy says and what people do under deadline? | PH_IMP; REL (norms); INC_FORK_act-now (if a concrete case) | — |
+| ~~D4~~ | ~~Following the rule made the work impossible?~~ | — | cut |
+| D tier branch (operational) | When unsure whether something is allowed, what do you actually do? | INC_FORK_*; REL | — |
+| E1 (only if there before the rules) | How have the rules changed since the first version? | PH_ADA | what they could / could not see |
+| E2 (same) | What triggers a change? | PH_ADA | candidate (trigger type) |
+| E3 | Is there a route to say "this rule doesn't make sense"? Ever used? | STR (route); SQ2_DIST_* (if used in an incident); SQ2_BACK_* | attribute: route upward known |
+| E3a (fixed, 6d) | If it didn't go above you, what made that the better choice? | SQ2_WHY_*; INC_FORK_lateral (peer-only talk) | own words only |
+| ~~E4, E5~~ | ~~Work itself changed; where rules go next~~ | — | cut |
+| E tier branch (operational) | Has anything you or a colleague raised ever changed a rule? | SQ2_DIST_*; SQ2_BACK_rule; PH_ADA | — |
+| F1–F4 (optional call) | Look at the document together; versions; what prompted each change; anything never applied | PRO; PH_ADA | attribute: document-anchored; versions + dates only |
+| G1 | Anything I should have asked? | any code; often candidates | — |
+| G2 | Anyone here who sees it differently? (planned for depth cases) | STR / REL if answered | not used in the final design |
+| G3 (fixed) | Willing to check a short summary? | none | member check (3.5) |
+
+---
+
 ## 1. Spine — governance practices (group SPINE_STR_PRO_REL)
 
 | Code | Use when the passage says… | Not when (use instead) | Invented example | Interview source |
@@ -100,7 +144,7 @@ Reading the rule document is consulting, not going up. A general route ("I could
 | **SQ2_WHY_other** | any other reason — write it in the quotation comment |
 
 Peer-only talk is lateral voice, not "nothing" (→ INC_FORK_lateral, SQ2_DIST_1_peer).
-Second-hand incidents (another person's case) → no INC_/SQ2_ codes; STR/PRO/REL + comment "second-hand".
+Second-hand incidents (another person's case) → no INC_/SQ2_ codes; STR/PRO/REL and PH_ codes allowed (H5) + comment "second-hand".
 
 ## 5. Familiarisation memo — questions with invented example answers
 
@@ -119,3 +163,20 @@ Second-hand incidents (another person's case) → no INC_/SQ2_ codes; STR/PRO/RE
 ## 6. Codebook decisions (Case 1 review, approved Dec 2)
 
 C1 new code INC_SOURCE_announcement · C2 INC_PRERULE first rules only · C3 tool-block stays narrow · C4 SQ2_BACK only for DIST 2–4 · C5 no incident codes for second-hand incidents · C6 PRO vs REL rule · C7 SQ2_DIST actual route only. Approved by Albert on Dec 2; logged in `codebook_v0.md` §H; comment texts in `atlas_comment_updates_2026-12-02.md`.
+
+## 7. Rules after Case 1 coding (H1–H12, Dec 9)
+
+| # | Rule |
+|---|---|
+| H1 | Practice before a rule **update** → PH_ADA_adaptation + quotation comment (candidate IND_RULEUPDATE_practice, §G) |
+| H2 | INC_SOURCE only for the source used **in an incident**. A D2a answer outside an incident → PRO/REL + comment |
+| H3 | An enablement read as permission (connector, network route, admin-set permission) → **IND_ENABLE_signal**, not INC_SOURCE_tool-block |
+| H4 | General answer to the escalation probe → PRO/STR + comment "general escalation answer". SQ2_BACK only for an own incident at manager or higher |
+| H5 | PH_ codes are allowed on second-hand passages; C5 restricts INC_/SQ2_ only; comment "second-hand" stays |
+| H6 | INC_SOURCE once per incident by default; two passages allowed when one gives the content and the other the route; comment both |
+| H7 | SQ2_DIST_0_none only when the participant says it stayed with them. Not addressed → no SQ2_DIST code; "not addressed" in the case summary |
+| H8 | Announced rule update: PH_ENC = how it reached the participant; PH_ADA = why or how the rule changed; both only if both are in the passage |
+| H9 | Answer to an **ad-hoc** either/or question from the researcher → comment "prompted"; claims resting on it get [CHECK]. Not for the fixed menus (incident menu, escalation probe), which offer options by design (confirmed Dec 9) |
+| H10 | Protocol items not asked (e.g. C1a, E3a) → recorded per case as "not asked" (case summary, method memo); never coded as absence. B1 was asked in every interview but is not labelled in the transcripts |
+| H11 | Workaround chosen without asking at an unclear case → INC_FORK_act-now |
+| H12 | Inductive codes (group INDUCTIVE, §F, provisional until checked in Cases 2–7): IND_AGENT_data-access, IND_ENABLE_signal, IND_CERT_driver |
