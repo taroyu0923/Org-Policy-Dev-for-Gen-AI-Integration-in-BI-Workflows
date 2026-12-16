@@ -46,9 +46,9 @@
 \textsf{\textbf{Author}}\enspace \thesisauthor\\ \midrule
 \textsf{\textbf{Title of thesis}}\enspace \thesistitle: \thesissubtitle\\ \midrule
 \textsf{\textbf{Programme}}\enspace \thesisprogramme\\ \midrule
-\textsf{\textbf{Major}}\enspace \thesismajor\\ \midrule
+\thesismajorrow
 \textsf{\textbf{Thesis supervisor}}\enspace \thesissupervisor\\ \midrule
-\textsf{\textbf{Thesis advisor(s)}}\enspace \thesisadvisor\\ \midrule
+\thesisadvisorrow
 \end{tabularx}
 \noindent\begin{tabularx}{\textwidth}{@{}XXX@{}}
 \textsf{\textbf{Date}}\enspace \thesisdate &
@@ -58,8 +58,7 @@
 
 \vspace{0.6cm}
 \noindent\textsf{\textbf{Abstract}}\par
-\noindent [FILL: abstract, at most one page. State what was studied and how, the main findings,
-and what they mean. Leave an empty line between paragraphs.]\par
+\input{fm_abstract}\par
 
 \vspace{0.8cm}
 \noindent\rule{\textwidth}{0.6pt}\par
@@ -75,19 +74,15 @@ and what they mean. Leave an empty line between paragraphs.]\par
 
 % ---------------------------------------------------------------- preface
 \unnumberedchapter{Preface and acknowledgements}
-[FILL: preface and acknowledgements (optional)]
+\input{fm_preface}
 
 \vspace{1.5cm}
-\noindent [FILL: place], [FILL: date]\\
+\noindent \thesisplacedate\\
 \thesisauthor
 
 % ---------------------------------------------------------------- AI statement
 \unnumberedchapter{Statement on the use of artificial intelligence}
-\noindent [FILL: statement on the use of AI. Following the Aalto examples, list every AI tool
-with its version and period of use (from the AI use log), what each tool was used for,
-including drafting and editing of thesis text, how outputs were checked, what data were
-entered (de-identified material only), and that the use was agreed with the supervisor.
-Keep it consistent with Sections 3.4, 3.6 and 3.7.]
+\input{fm_ai_statement}
 
 % ---------------------------------------------------------------- abbreviations
 \unnumberedchapter{Abbreviations}

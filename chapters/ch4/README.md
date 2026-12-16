@@ -30,6 +30,8 @@
 
 ## Change log
 
+- Dec 17, 2026: Table 4.3 column widths set in the pipe-table separator (theme column about 30%, cases and n about 10% each) so the theme names do not wrap in the LaTeX build (approved by Albert). No text change.
+- Dec 16, 2026: 4.6 v1.2, ¶1 "Where a written rule existed, it was narrow (5 of 6 cases)" (approved by Albert; matches Figure 4.2, 5.1, 6.1). +6 words.
 - Dec 16, 2026: **Figure 4.1** (4.5, after the Case 2 quote; `chapters/figures/fig4_1_upward_route.png`) and **Figure 4.2** (4.6, after the SQ2 paragraph, with one pointer sentence; `fig4_2_findings_path.png`), both made by `chapters/figures/make_fig4.py` from Ch4 counts only (`planning/figures_plan_2026-12-16.md`, approved by Albert). Words: 4.5 1,129, 4.6 204 (prose; captions not counted).
 - Dec 16, 2026: Draft v1.1 after the orchestration review (fixes approved by Albert): 4.1 ¶3 square-bracket convention widened; 4.2.6 incident A has no working rule; 4.3 lead-in to quote #5, Table 4.1 Case 5 B "colleague (data team)"; 4.4 "dashboard feature was still available", harm limits no longer attributed to participants, "the two cases" removed; 4.5 both double-counted items named (Case 2 i-a, Case 5 B); 4.6 Table 4.3 Theme 2b Case 6 "yes (general route only)" + note line. No quote, count or claim strength changed.
 - Dec 16, 2026: Draft v1 of 4.1–4.6 and Tables 4.1–4.3 (Claude Opus 5.5, Claude Code desktop; plan approved by Albert).

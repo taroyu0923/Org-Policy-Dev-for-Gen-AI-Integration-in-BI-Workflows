@@ -3,18 +3,9 @@
 % On Overleaf: Menu > Compiler: XeLaTeX.
 \documentclass[12pt,a4paper,oneside,openany]{report}
 
-% ---------------------------------------------------------------- thesis details: fill in
-\newcommand{\thesistitle}{Governance Seen from Below}
-\newcommand{\thesissubtitle}{How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI}
-\newcommand{\thesisauthor}{[FILL: First name Last name]}
-\newcommand{\thesisprogramme}{Master's Programme in [FILL: programme name]}
-\newcommand{\thesismajor}{[FILL: name of your major, or delete this row]}
-\newcommand{\thesissupervisor}{[FILL: Prof. first name last name]}
-\newcommand{\thesisadvisor}{[FILL: title and name, or delete this row]}
-\newcommand{\thesisdate}{[FILL: dd.mm.yyyy]}
-\newcommand{\thesispages}{[FILL: number of pages]}
-\newcommand{\thesisyear}{2026}
-\newcommand{\thesiskeywords}{[CHECK: proposed keywords] generative AI, AI governance, business intelligence, sensemaking, intermediaries, qualitative multiple-case study}
+% ---------------------------------------------------------------- thesis details
+% Generated from chapters/frontmatter/details.json (title, author, programme, date, keywords).
+\input{details}
 
 \usepackage[british]{babel}
 \usepackage{csquotes}
@@ -22,6 +13,9 @@
 \usepackage{graphicx}
 \setkeys{Gin}{keepaspectratio}   % pandoc gives width and height: keep the proportions
 \usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage{newunicodechar}
+\newunicodechar{☐}{\ensuremath{\square}}
 \addto\captionsbritish{\renewcommand{\contentsname}{Table of contents}}
 
 % ---------------------------------------------------------------- references: APA 7
@@ -58,5 +52,7 @@
 \appendix
 \renewcommand{\thechapter}{\Alph{chapter}}
 \titleformat{\chapter}[hang]{\sffamily\bfseries\fontsize{16}{19}\selectfont}{\thechapter.}{0.5em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt}
 \input{appendices}
 \end{document}

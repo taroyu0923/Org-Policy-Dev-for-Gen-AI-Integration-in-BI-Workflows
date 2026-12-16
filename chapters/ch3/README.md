@@ -158,3 +158,7 @@ E7 of `planning/sensemaking_edit_prompt.md`; plan approved by Albert Oct 2. **Al
 - The rule "no a priori code could be the answer to the research question" is unchanged and not contradicted.
 - Words: 737 → ≈ 790. **Running total ≈ 2,792 + Table 3.1**, plus 3.3 (650) to come ≈ 3,440, above the accepted ~3,350.
 - **Follow-up (not done; outside this session's scope):** the familiarisation memo template (`analysis/templates/familiarisation_memo_template.md`) does not yet prompt for cues, plausibility and who it was talked over with. Add these with protocol v1.0 after the pilot. The codebook file was not touched.
+
+- Dec 16, 2026: 3.3 v1.5 "(Appendix A)" and 3.6 v1.8 "(Appendix B)" (approved by Albert); appendix sources in `chapters/appendices/`.
+
+- Dec 17, 2026: Albert checked the interview data and edited the Word file; carried over to the sources: 3.2 v1.7 (all seven interviews in a mix of English and Mandarin; Table 3.1 language column "English and Mandarin" for all; Case 2 location "Belgium and the Netherlands", which supersedes "Belgium only" of Dec 16), 3.3 v1.6 and 3.5 v1.7 (same language wording; "native speaker of Mandarin"). Grammar of the Word edits tidied ("a mix of", "the Netherlands"). Not carried over: the change in Appendix B (the consent form is reproduced as sent).

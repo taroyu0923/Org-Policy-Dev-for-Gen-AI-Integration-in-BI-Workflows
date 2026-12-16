@@ -37,6 +37,7 @@ Words: prose only (no headings, tables, table notes or comments); "excl. citatio
 
 ## Change log
 
+- Dec 17, 2026: 5.6 v1.2 (requested by Albert): the AI tool drafted the case summaries, memos and theme descriptions from Albert's own notes, memo structure and readings, so the framing was his; the remaining limit is the first wording.
 - Dec 16, 2026: **Table 5.2** (5.5, after ¶4, with one pointer sentence): what the two lenses made visible, from 5.5 ¶2–¶3 only (`planning/figures_plan_2026-12-16.md`, approved by Albert). 5.5 534 words (prose; table not counted).
 - Dec 16, 2026: 5.1 v1.2 (fix C from the Ch6 review, approved by Albert): ¶2 narrow written rule "in five of the six cases" (Section 4.3), as 5.2 ¶2.
 - Dec 16, 2026: Draft v1.1 after the orchestration review (fixes approved by Albert): A 5.5 ¶2 structural practice (who decides visible, how decisions were made not; 1.6 point 3 partly supported; summary aligned); B 5.4 ¶3 "no new rule came back", "two items", summary aligned; C 5.4 ¶4 all three cascade cells rest on one passage or an uncertain reading; D 5.2 ¶3 stopping not a coded branch; E 5.1 ¶5 "a loop that does not close at the top"; F 5.3 ¶5 "Three points"; G 5.6 ¶4 "for several participants". Page citations spot-checked against the PDFs (40 of them, incl. OCR for Dutton p. 410, Gremler p. 67, Papagiannidis p. 132): all found on the printed page.

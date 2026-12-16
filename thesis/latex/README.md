@@ -21,7 +21,8 @@ The Word version, built on the official Aalto template, is in `thesis/word/`.
 
 - `main.tex`, top block: author, programme, major, supervisor, advisor, date, number of pages, keywords (marked `[FILL]` / `[CHECK]`).
 - `frontmatter.tex`: abstract, preface, statement on the use of AI.
-- `appendices.tex`: interview protocol, consent form.
+- `appendices.tex`: interview protocol, consent form (generated from `chapters/appendices/*.md`).
+- `details.tex`, `fm_abstract.tex`, `fm_preface.tex`, `fm_ai_statement.tex`: generated from `chapters/frontmatter/` (details.json, abstract.md, preface.md, ai_statement.md). Edit those sources, not the generated files.
 
 ## Files
 
@@ -31,7 +32,7 @@ The Word version, built on the official Aalto template, is in `thesis/word/`.
 | `aaltostyle.sty` | page layout and typography from the Word template |
 | `frontmatter.tex` | cover, copyright, abstract, TOC, preface, AI statement, abbreviations |
 | `chapters/ch*.tex` | chapters, generated from the Markdown by pandoc (do not edit by hand) |
-| `appendices.tex` | appendix placeholders |
+| `appendices.tex` | Appendix A (interview protocol v1.0) and Appendix B (consent form v1.1), generated |
 | `references.bib` | copy of `literature/references.bib` (with `{vom Brocke}` fixed); biber ignores the internal `note` and `keywords` fields |
 | `divstyles.lua` | pandoc filter for table captions, table notes and the research-question list |
 | `figures/aalto-logo.png` | logo from the Word template header |
