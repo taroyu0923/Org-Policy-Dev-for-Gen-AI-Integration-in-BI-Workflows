@@ -3,6 +3,27 @@
 Outline: `planning/ch3_outline_draft_2026-10-01.md` (adopted Oct 1, 2026). Brief: `planning/ch3_writing_session_prompt.md`.
 Budget: 3,000 words (±10%: 2,700–3,300). Writing order: 3.1 → 3.4 → 3.5 → 3.6 → 3.7 → 3.2; 3.3 after the pilot; `[FILL]` completed after fieldwork (Oct 5–19).
 
+## State after Dec 16, 2026 (supersedes all status, marker and word-count sections below)
+
+Sources: `planning/ch3_closing_plan_2026-12-16.md` v2 (applied Dec 16) and `planning/ch1_ch3_post_ch4_plan_2026-12-16.md` v2 (applied Dec 16). Six analysed cases (Cases 1, 2, 3, 5, 6, 7); Case 4 excluded (3.2 ¶1); Case 2 = Belgium only.
+
+| § | Version | Prose words | Open markers |
+|---|---|---|---|
+| 3.1 | v1.3 | 418 | none |
+| 3.2 | v1.6 | 605 + Table 3.1 (86) | none |
+| 3.3 | v1.4 | 813 | none |
+| 3.4 | v1.7 | 886 | none |
+| 3.5 | v1.6 | 506 | none |
+| 3.6 | v1.7 | 815 | none |
+| 3.7 | v1.3 | 346 | none |
+| | | **4,389 + Table 3.1** | |
+
+Counting method (Dec 16): prose words, excluding headings, HTML comments, table rows, bracketed citations and `[PENDING]`/`[FILL]`/`[CHECK]` markers (script; reproduces the earlier counts for 3.7 = 346). Before this pass: 3.1 400, 3.5 506.
+
+**Dec 16, 2026 (post-Ch4 pass, approved by Albert):** 3.1 v1.3: ¶3 "the cases differ in sector, size and location (Section 3.2), but variation across them is reported by incident type only"; `[PENDING: analysis after fieldwork]` removed; revision sentence states seven interviewed, six analysed. 3.5 v1.6: ¶4 translation marker removed (every quote in Ch4 final). No quote, key or page changed.
+
+The sections below are kept as history. Their marker lists, word counts, Depth/Breadth labels and "supervisor" checks are superseded.
+
 ## Settled in the plans (Albert, Oct 1, 2026)
 
 - **Superseded Nov 18, 2026 (strata dropped; see "Case design after fieldwork" below). Case labels:** Depth A = the Taiwan office of a large multinational digital platform company (4 participants; operational, tactical, senior tactical). Depth B = a mid-sized software company, Finland (3; operational, tactical). Breadth 1–7, labelled by sector group and jurisdiction only, numbered independently of participant numbers: Breadth 1 manufacturing, Taiwan · Breadth 2 digital platform, Taiwan · Breadth 3 financial services, US · Breadth 4 software, EU · Breadth 5 digital platform, US · Breadth 6 digital platform, Japan · Breadth 7 financial services, Finland. Depth A reported by tier only, no persistent pseudonyms.
@@ -29,7 +50,7 @@ Applied from `planning/ch1_ch3_case_design_plan_2026-11-18.md` (approved by Albe
 
 **Nov 30, 2026 (planning/atlas_mcp_plan_2026-11-30.md, approved by Albert):** 3.4 v1.5 (¶4 ATLAS.ti MCP server for set-up tasks only; new markers `[FILL: version, 26.1 or later]`, `[FILL: Claude client and model]`); 3.6 v1.5 (¶5 two sentences on MCP set-up use). Prose ≈ +75 words.
 
-**Dec 1, 2026 (planning/ch3_table31_corrections_plan_2026-12-01.md, approved by Albert Dec 1; source: Albert's participant list):** 3.2 v1.4 (Table 3.1: Case 2 "Belgium and the Netherlands", Case 3 "Networking and telecommunications", Language column = variety and mix; ¶2 locations, sectors, language sentence; new marker `[CHECK: Case 4 variety]` in ¶2 and Table 3.1); 3.3 v1.3 (¶1 "Mandarin", pointer to 3.2); 3.5 v1.3 (¶4 short language sentence with pointer). Prose words (delta, script count incl. markers): 3.2 +25 (≈ +21 without the marker), 3.3 ±0, 3.5 −3; chapter ≈ +22. **Resolved Dec 1:** Case 3 participant describes the role as a developer; Albert confirmed that the role meets the 3.2 ¶1 inclusion criterion. No text change.
+**Dec 1, 2026 (planning/ch3_table31_corrections_plan_2026-12-01.md, approved by Albert Dec 1; source: Albert's participant list):** 3.2 v1.4 (Table 3.1: Case 2 "Belgium and the Netherlands" (corrected Dec 16: Belgium only), Case 3 "Networking and telecommunications", Language column = variety and mix; ¶2 locations, sectors, language sentence; new marker `[CHECK: Case 4 variety]` in ¶2 and Table 3.1); 3.3 v1.3 (¶1 "Mandarin", pointer to 3.2); 3.5 v1.3 (¶4 short language sentence with pointer). Prose words (delta, script count incl. markers): 3.2 +25 (≈ +21 without the marker), 3.3 ±0, 3.5 −3; chapter ≈ +22. **Resolved Dec 1:** Case 3 participant describes the role as a developer; Albert confirmed that the role meets the 3.2 ¶1 inclusion criterion. No text change.
 
 **Dec 1, 2026 (planning/atlas_mcp_plan_2026-11-30.md v2, approved):** 3.4 v1.6 (MCP: set-up, retrieval, proposals in memos; version 26.2 filled; `[FILL: Claude client and model]` remains), 3.5 v1.4 (+1 sentence), 3.6 v1.6 (MCP sentence).
 
@@ -111,7 +132,7 @@ Running total drafted (recounted Oct 22, all sections, same method): 3.1 466 · 
 
 - 3.1 → 3.2 (professional-network recruitment, inclusion criterion), 3.3 (incident menu), 3.4 (strata analysed separately).
 - 3.1 states that breadth cases function as holistic single-informant cases; keep 3.2 and 3.4 consistent with this.
-- 3.4 → 3.5 (re-coding and supervisor review described there as consistency checks; "what I knew beforehand" memo), 3.6 (AI on de-identified material only), 3.3 (three phases, incident menu).
+- 3.4 → 3.5 (re-coding described there as the one consistency check, no second reader; "what I knew beforehand" memo), 3.6 (AI on de-identified material only), 3.3 (three phases, incident menu).
 - 3.5/3.6 → 3.3 (bilingual delivery, wording card, member-check offer G3 described there too; avoid duplication).
 - 3.7 resolves 2.6 ¶2 `Section [3.X]` — **done Oct 1**: 2.6 now reads "(Section 3.7)"; `chapters/ch2/README.md` updated. If 3.7 is renumbered, update 2.6.
 - 3.7 cites `literature/search_log.md` S1–S5; the S5 entry was added retrospectively on Oct 1.

@@ -1,7 +1,7 @@
 # Chapter 1 — Introduction (drafts)
 
 Outline: `planning/ch1_outline_draft_2026-10-01.md` (**approved by Albert, Oct 1, 2026**). Brief: `planning/ch1_writing_session_prompt.md`.
-Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = **2,000 words** (±10%: 1,800–2,200). Each section: paragraph plan approved by Albert before drafting.
+Status (Dec 16, 2026): **1.1–1.3 v1.2 · 1.4 v1.3 · 1.5 v1.6 · 1.6 v1.5.** Prose words (Dec 16 method: excl. headings, HTML comments, bracketed citations and markers): 1.1 537 · 1.2 354 · 1.3 300 · 1.4 330 · 1.5 375 · 1.6 231 = **2,127**. The Status table below is history (Oct 1 counts). Budget: 8% of 25,000 = **2,000 words** (±10%: 1,800–2,200). Each section: paragraph plan approved by Albert before drafting.
 
 ## Decisions (Albert, Oct 1, 2026)
 
@@ -30,7 +30,7 @@ Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = *
 
 **1.3** — one citation, no quotes: `mantymaki2022definingaigov` (pp. 604–605, paraphrase; added Oct 1 after review). Cross-references: 2.1 (cascade, prescription), 2.6 (tally as count only, "28 or 29 of 36"; percentage stays in 2.6; carriers vs recipients), 1.2 (executive-reported bypass).
 
-**1.4** — no citations. RQ v2.1 verbatim (structure discussion log); BI practitioner definition verbatim, identical to 3.2 ¶1 (repeat kept, Albert Oct 1). Cross-references: 2.1 (rule), 3.2 (definition clauses), 3.4 (threshold, not stated).
+**1.4** — no citations. RQ v2.1 verbatim (structure discussion log); BI practitioner definition verbatim, identical to 3.2 ¶1 (repeat kept, Albert Oct 1). Cross-references: 2.1 (rule), 3.2 (definition clauses; all participants joined before the rules), 3.4 (change reported as what each participant could and could not see).
 
 **1.5** — `ain2019bisuccess` (no page; whole-work reference back to 1.1, Albert Oct 1). Otherwise cross-references: 3.1, 3.2, 3.3, 3.4, 2.1 (lifecycle models), 2.6 (lens), 1.1, 1.2.
 
@@ -46,11 +46,12 @@ Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = *
 
 ## Open markers
 
-- **Closed Nov 18, 2026 (1.5 v1.4):** ~~**1.5 ¶1** `[PENDING: interviews Oct 5–19]`~~ — remove after fieldwork; also check that "traced through the same questions" and "bounded menu" still match 3.3 after the pilot (protocol v1.0).
+None (Dec 16, 2026).
 
 ## Dependencies
 
-- 1.5 ¶1 refers to **Section 3.3** (not yet drafted; after the pilot) for the incident menu and trace questions.
+- 1.5 ¶1 refers to **Section 3.3** (drafted, v1.4) for the incident menu and trace questions.
+- 1.6 ¶2: "implications for organisations" stays in the Chapter 6 sentence until the Ch5 plan settles where 5.6 goes (Albert Dec 16: Ch5 or Ch6). Re-check 1.6 ¶2 then.
 
 - **1.4 ¶4 and 3.2 ¶1 carry the BI practitioner definition word for word.** Any change to the wording must be made in both (and in `README.md` at the repo root).
 
@@ -65,6 +66,12 @@ Status: **all six sections drafted (v1), Oct 1, 2026.** Budget: 8% of 25,000 = *
 As `chapters/ch2/README.md`: pandoc keys from `literature/references.bib`; narrative `@key [p. N]`, parenthetical `[@key, p. N]`; pages are printed pages; word counts "excl. citations" count narrative author names as words and drop bracketed citations.
 
 ## Change log
+
+- **Closing pass after Ch4 (Dec 16, 2026)** — from `planning/ch1_ch3_post_ch4_plan_2026-12-16.md` v2, approved by Albert Dec 16. 1.4 v1.3: ¶5 all participants joined before the rules (3.2); depth-case sentence replaced by the could/could-not-see rule (3.4 last ¶). 1.5 v1.6: "Seven BI practitioners" → "Seven practitioners". 1.6 v1.5: ¶2 Chapter 4 sentence (case portraits, three themes, short answers in 4.6); Chapter 6 no longer "answers the research questions". ¶1 not touched (checked after Ch5). Words (Dec 16 method): 1.4 327 → 330, 1.5 376 → 375, 1.6 219 → 231. RQ v2.1 and the BI practitioner definition unchanged. No quote, key or page changed.
+
+- **Ch3 closing pass (Dec 16, 2026)** — `planning/ch3_closing_plan_2026-12-16.md` v2, approved by Albert. 1.5 v1.5: ¶1 six analysed cases, pointer for the excluded case (Section 3.2).
+
+- **Open marker closed (Nov 18, 2026, 1.5 v1.4):** the 1.5 ¶1 interviews marker (Oct 5–19) was removed after fieldwork; "traced through the same questions" and "bounded menu" checked against 3.3.
 
 - **Case design after fieldwork (Nov 18, 2026)** — from `planning/ch1_ch3_case_design_plan_2026-11-18.md`, approved by Albert. 1.5 v1.4: ¶1 marker removed; sample and design sentences rewritten (seven organisations, one participant each; four EU, three Asia; multiple-case design; strata dropped on the supervisor's advice). 1.6 v1.4: Chapter 4 sentence no longer mentions strata. Words: 1.5 347 → 357, 1.6 225 → 219. No quote, key or page changed.
 
