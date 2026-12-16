@@ -32,7 +32,7 @@ Added Oct 2, 2026 (Chapter 2.6 second lens; Chapter 3.4). Note what the account 
 
 - **Cue:** what made them stop and interpret (an unclear case, a refusal, an output that looked wrong, a colleague's remark)?
 - **Plausible reading:** which readings of the rule did they consider, which one did they act on, and why did it seem plausible to them?
-- **Talked over with:** who, if anyone, did they talk the rule over with before acting (peer, manager, local BI, nobody)? Did this come up unprompted?
+- **Talked over with:** who, if anyone, did they talk the rule over with before acting (peer, manager, specialist function, nobody)? Did this come up unprompted?
 
 ## 4. SQ2 — upward: what travelled, how far, what came back?
 
