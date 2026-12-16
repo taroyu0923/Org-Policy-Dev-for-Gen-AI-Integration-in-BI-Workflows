@@ -1,19 +1,22 @@
 # Chapter 2 — Literature review (drafts)
 
 Structure: outline v2 (loop structure), **adopted** Sep 29, 2026 — `planning/ch2_outline_draft_2026-09-29.md`. Claims: `planning/ch2_claims_map_2026-09-29.md`. Session brief: `planning/ch2_writing_session_prompt.md`.
-Writing order: 2.1 → 2.6 → 2.5 → (after the Shopee interviews) 2.2 → 2.3 → 2.4.
+Writing order: 2.1 → 2.6 → 2.5 → (after fieldwork) 2.2 → 2.3 → 2.4. All six sections drafted as of Dec 2, 2026.
 
 | § | File | Heading | Status | Words (target ±10%) | Last updated |
 |---|---|---|---|---|---|
 | 2.1 | `2.1_how_rules_arrive.md` | How does the literature assume rules arrive? | **Draft v1.1** (edit pass E1–E5) — awaiting Albert's review | 1,085 excl. citations / 1,134 incl. (1,100) | Sep 30, 2026 |
-| 2.2 | — | When practice comes first, and when rules are unclear | Not started (after Shopee interviews) | — (1,100) | — |
-| 2.3 | — | Asking or acting: explanations of bypass | Not started (after Shopee interviews) | — (1,100) | — |
-| 2.4 | — | Rulings and the people in between | Not started (after Shopee interviews) | — (1,000) | — |
+| 2.2 | `2.2_practice_first_unclear_rules.md` | When practice comes first, and when rules are unclear | **Draft v1** — approved by Albert Dec 2 | 1,047 excl. citations / 1,062 incl. (1,100) | Dec 2, 2026 |
+| 2.3 | `2.3_asking_or_acting.md` | Asking or acting: explanations of bypass | **Draft v1.1** — approved by Albert Dec 2 (¶4 recommendation clause removed) | 1,006 excl. citations / 1,010 incl. (1,100) | Dec 2, 2026 |
+| 2.4 | `2.4_rulings_and_intermediaries.md` | Rulings and the people in between | **Draft v1** — approved by Albert Dec 2 | 948 excl. citations / 958 incl. (1,000) | Dec 2, 2026 |
 | 2.5 | `2.5_does_anything_go_up.md` | Does anything go up? | **Draft v1.1** — reviewed by Albert (Oct 1); orchestration recheck: 32/32 quotes verified, 3 paraphrases tightened | 1,204 excl. citations / 1,256 incl. (1,250) | Oct 1, 2026 |
 | 2.6 | `2.6_lens_and_gap.md` | What lens does the literature offer, and what does it leave unstudied? | **Draft v1.1** (edit pass E1–E2) — awaiting Albert's review | 669 excl. citations / 687 incl. (700) | Sep 30, 2026 |
-| | | | **Total** | **2,958 / 6,250** (budget revised Sep 30: 25,000-word thesis) | |
+| | | | **Total** | **≈ 6,575 / 6,250** (2.1 + 2.5 + 2.6 ≈ 3,574 after the Oct 2 sensemaking pass, + 2.2–2.4 3,001; option A chosen Dec 2, overrun ≈ 325 accepted under Albert's Oct 2 "no trims" decision) | |
 
 ## Dependencies
+
+- **2.2–2.4 (Dec 2, 2026):** brief `planning/ch2_2.2-2.4_writing_prompt.md`; Gate 1 pre-check and approved paragraph plan in `planning/ch2_2.2-2.4_precheck_plan_2026-12-02.md` (option A). **2.3 ¶4 raises the before-any-rule / around-a-rule question as open**, as 2.6 ¶4 requires ("the distinction 2.3 left open"); if 2.3 ¶4 changes, re-read 2.6 ¶4. **2.4 defines *ruling*, *working rule* and *intermediary*** as this study's terms (not attributed to any author); later chapters use these definitions. 2.2 refers back to 1.2 (shadow IT definition), 2.6 (drift zone, sensemaking cue, the non-champion preprint); 2.4 refers back to 2.5 (escalation, Abraham p. 430) and 2.6 (sensegiving). No recommendations in Chapter 2 (Albert, Dec 2: they belong to Chapter 5).
+- **Page corrections found in the Dec 2 pre-check (planning notes, not drafts):** A10 analytics translators p. 156 (not 155); E2 over-governance p. 434 (not 435); D4 client deadlines p. 7 (not 8); D7 time pressure sec. 4.3, p. 7:13 (not sec. 4.4); B9 survey means all on p. 8. B4 Joshi has **no** causal over-control → bypass claim (K5): cite only as naming Shadow AI as a risk and prescribing sandboxes plus restrictive usage policies.
 
 - **Chapter 1 (Oct 1, 2026):** 1.2 quotes the shadow IT definition verbatim (`haag2017shadowit`, p. 469). **2.2 refers back to Section 1.2 for it and does not quote it again** (Albert). 1.1 carries the BI-work context (E5, E6); 2.2–2.4 should not restate it. 1.3 ¶2 restates the 2.6 tally as a count ("28 or 29 of 36"); if the tally changes, update 1.3 too.
 
@@ -38,10 +41,29 @@ Writing order: 2.1 → 2.6 → 2.5 → (after the Shopee interviews) 2.2 → 2.3
 
 ## Change log
 
+- **2.2 v1, 2.3 v1.1, 2.4 v1 (Dec 2, 2026)** — drafted from the approved plan (option A). Gate 4 recheck: 35/35 direct quotes found on the cited printed pages (B9, G1, A9 by OCR; two-column pages split by column); 0 quotes shared with 1.2, 2.1, 2.5 or 2.6; all keys in the bib, none TODO-verify; 0 em dashes; first-person stance 2 per section; no style-list hits; no markers open. 3,001 words excl. citations.
+
 - **2.5 v1.1 (Oct 1, 2026)** — recheck: 32/32 direct quotes found on the cited printed pages (G3 and B9 by OCR); 14 keys all in the bib; 1,211 words excl. citations; 0 em dashes; no style-list hits. Three paraphrases tightened (C10 p. 273, D7 p. 7:11, D4 p. 3). Consistent with the R1 tally (D1 used only as naming the gap; B4 flagged as a preprint and as prescription).
 - **v1.3 (Oct 1, 2026)** — 2.6 ¶2 tally → 28–29 (78–81%), "receive AI governance", range sentence now names the information-governance study (A12); 3.7 ¶2 states the R1 rule and the new range reason. No other text changed.
 - **v1.2 (Oct 1, 2026)** — 2.6 ¶2 tally 22–24 (61–67%) → 23–25 (64–69%) after the D6 recode. No other text changed.
 - **v1.1 (Sep 30, 2026)** — edit pass from `planning/ch2_edit_prompt_2.1_2.6.md` (review `planning/ch2_review_2026-09-30.md`): E1 narrative citations (both); E2 Papagiannidis 2023/2025 disambiguated (2.6); E3 *rule* widened to written or unwritten (2.1 ¶1); E4 2.1 ¶2 regrouped; E5 Orr & Davis marked as secondary citation in APA form (2.1 ¶2); E6 this README. No quote, page, tally, source or heading changed.
+
+## 2.2 — sources used
+
+Carrying (peer-reviewed): `haag2017shadowit` (p. 470), `silic2025shadowai` (pp. 7–8, 11), `papagiannidis2023towardaigov` (p. 132), `rakova2021practitionerperspectives` (p. 7:15), `weick2005organizing` (p. 418, Hughes et al. 1992 as secondary quotation, not in the bib), `maitlis2014sensemaking` (p. 70, paraphrase).
+Supplementary (preprint): `stickystories2025` (pp. 7–8; flagged in text as accepted at CHI 2026).
+Not used: C7, D2 (no practitioner data), C8 (removed from K6), D1.
+
+## 2.3 — sources used
+
+Carrying (peer-reviewed): `tallon2013informationartifact` (pp. 167, 168), `abraham2019datagovframework` (p. 434), `haag2017shadowit` (p. 472), `silic2025shadowai` (pp. 7, 9, 11), `rakova2021practitionerperspectives` (p. 7:13), `weick2005organizing` (p. 412).
+Supplementary (preprint): `joshi2025resai` (secs. I.C.2, IV.D), `stickystories2025` (p. 7).
+Not cited: the Walters sentence in Silic (p. 4); Silic p. 11 "despite formal restrictions" (quoted in 1.2).
+
+## 2.4 — sources used
+
+Carrying (peer-reviewed): `lu2024raipatterns` (p. 173:10, approval body only), `abraham2019datagovframework` (pp. 428, 429), `papagiannidis2023towardaigov` (p. 132), `tallon2013informationartifact` (p. 165), `birkstedt2023themesgaps` (p. 156), `rakova2021practitionerperspectives` (pp. 7:14, 7:16), `balogun2004restructuring` (p. 545) with `balogun2005changerecipient` (p. 1573; one case), `weick2005organizing` (p. 415).
+Not cited: `rouleau2005micropractices`, `morrison2023voicesilence`, D6 for champions or escalation.
 
 ## 2.1 — sources used
 
@@ -92,7 +114,7 @@ The typology stays the spine. Sensemaking is a second, sensitising lens, not a s
 
 ## Dependency: notes for 2.2–2.4 (sensemaking; record only, not drafted)
 
-Written after the depth-case interviews. From `planning/sensemaking_edit_prompt.md`:
+Superseded by the Dec 2 drafts (kept as record; the depth-case note no longer applies). From `planning/sensemaking_edit_prompt.md`:
 
 - **2.2 (practice first, unclear rules):** an unclear rule is a sensemaking trigger, a cue with ambiguous meaning (G5 p. 70; already quoted in 2.6 ¶1, so paraphrase in 2.2). Rules "can never cover every circumstance" (G4 p. 418) is Weick et al. **quoting Hughes et al.**: cite it as a secondary quotation or not at all.
 - **2.3 (ask or act):** acting can come before the interpretation is settled (G4 on action, p. 412). Plausibility over accuracy (G4 p. 415; 3.4 already cites p. 415 for the memos).
