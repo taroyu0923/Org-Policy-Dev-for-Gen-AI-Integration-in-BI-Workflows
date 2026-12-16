@@ -6,9 +6,9 @@ Writing order: 2.1 → 2.6 → 2.5 → (after fieldwork) 2.2 → 2.3 → 2.4. Al
 | § | File | Heading | Status | Words (target ±10%) | Last updated |
 |---|---|---|---|---|---|
 | 2.1 | `2.1_how_rules_arrive.md` | How does the literature assume rules arrive? | **Draft v1.1** (edit pass E1–E5) — awaiting Albert's review | 1,085 excl. citations / 1,134 incl. (1,100) | Sep 30, 2026 |
-| 2.2 | `2.2_practice_first_unclear_rules.md` | When practice comes first, and when rules are unclear | **Draft v1** — approved by Albert Dec 2 | 1,047 excl. citations / 1,062 incl. (1,100) | Dec 2, 2026 |
-| 2.3 | `2.3_asking_or_acting.md` | Asking or acting: explanations of bypass | **Draft v1.1** — approved by Albert Dec 2 (¶4 recommendation clause removed) | 1,006 excl. citations / 1,010 incl. (1,100) | Dec 2, 2026 |
-| 2.4 | `2.4_rulings_and_intermediaries.md` | Rulings and the people in between | **Draft v1** — approved by Albert Dec 2 | 948 excl. citations / 958 incl. (1,000) | Dec 2, 2026 |
+| 2.2 | `2.2_practice_first_unclear_rules.md` | When practice comes first, and when rules are unclear | **Draft v1.1** — approved by Albert Dec 2; reviewed Dec 16 (orchestration; fixes approved) | 1,048 excl. citations (1,100) | Dec 16, 2026 |
+| 2.3 | `2.3_asking_or_acting.md` | Asking or acting: explanations of bypass | **Draft v1.2** — approved by Albert Dec 2 (¶4 recommendation clause removed); reviewed Dec 16 (orchestration; fixes approved) | 1,009 excl. citations (1,100) | Dec 16, 2026 |
+| 2.4 | `2.4_rulings_and_intermediaries.md` | Rulings and the people in between | **Draft v1.1** — approved by Albert Dec 2; reviewed Dec 16 (orchestration; fixes approved) | 948 excl. citations (1,000) | Dec 16, 2026 |
 | 2.5 | `2.5_does_anything_go_up.md` | Does anything go up? | **Draft v1.1** — reviewed by Albert (Oct 1); orchestration recheck: 32/32 quotes verified, 3 paraphrases tightened | 1,204 excl. citations / 1,256 incl. (1,250) | Oct 1, 2026 |
 | 2.6 | `2.6_lens_and_gap.md` | What lens does the literature offer, and what does it leave unstudied? | **Draft v1.1** (edit pass E1–E2) — awaiting Albert's review | 669 excl. citations / 687 incl. (700) | Sep 30, 2026 |
 | | | | **Total** | **≈ 6,575 / 6,250** (2.1 + 2.5 + 2.6 ≈ 3,574 after the Oct 2 sensemaking pass, + 2.2–2.4 3,001; option A chosen Dec 2, overrun ≈ 325 accepted under Albert's Oct 2 "no trims" decision) | |
@@ -41,6 +41,7 @@ Writing order: 2.1 → 2.6 → 2.5 → (after fieldwork) 2.2 → 2.3 → 2.4. Al
 
 ## Change log
 
+- **Review of 2.2–2.4 (Dec 16, 2026, orchestration; fixes approved by Albert):** 35/35 direct quotes found word for word on the cited printed pages (OCR for haag2017shadowit, silic2025shadowai, papagiannidis2023towardaigov); words, first-person stance, em dashes, semicolons and markers within the rules; links to Ch4/Ch5 consistent. Edits: 2.2 v1.1 (non-champion study introduced in full in 2.2, first mention in reading order; "this reverse order"; "In the sources reviewed here"); 2.3 v1.2 (¶2 sentence order); 2.4 v1.1 (sensegiving pointer "Sections 2.5 and 2.6"); 2.5 v1.4 and 2.6 v1.6 (back-reference "the preprint introduced in Section 2.2"); style pass on connectors only ("However" 2.2: 6 → 3, 2.4: 5 → 2). Paragraph structure kept (style guide §4). No quote, page, key, claim or marker changed (checked by script against HEAD).
 - **2.2 v1, 2.3 v1.1, 2.4 v1 (Dec 2, 2026)** — drafted from the approved plan (option A). Gate 4 recheck: 35/35 direct quotes found on the cited printed pages (B9, G1, A9 by OCR; two-column pages split by column); 0 quotes shared with 1.2, 2.1, 2.5 or 2.6; all keys in the bib, none TODO-verify; 0 em dashes; first-person stance 2 per section; no style-list hits; no markers open. 3,001 words excl. citations.
 
 - **2.5 v1.1 (Oct 1, 2026)** — recheck: 32/32 direct quotes found on the cited printed pages (G3 and B9 by OCR); 14 keys all in the bib; 1,211 words excl. citations; 0 em dashes; no style-list hits. Three paraphrases tightened (C10 p. 273, D7 p. 7:11, D4 p. 3). Consistent with the R1 tally (D1 used only as naming the gap; B4 flagged as a preprint and as prescription).
