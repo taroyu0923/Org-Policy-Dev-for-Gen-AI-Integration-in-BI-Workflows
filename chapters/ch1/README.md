@@ -1,7 +1,7 @@
 # Chapter 1 — Introduction (drafts)
 
 Outline: `planning/ch1_outline_draft_2026-10-01.md` (**approved by Albert, Oct 1, 2026**). Brief: `planning/ch1_writing_session_prompt.md`.
-Status (Dec 16, 2026): **1.1–1.3 v1.2 · 1.4 v1.3 · 1.5 v1.6 · 1.6 v1.5.** Prose words (Dec 16 method: excl. headings, HTML comments, bracketed citations and markers): 1.1 537 · 1.2 354 · 1.3 300 · 1.4 330 · 1.5 375 · 1.6 231 = **2,127**. The Status table below is history (Oct 1 counts). Budget: 8% of 25,000 = **2,000 words** (±10%: 1,800–2,200). Each section: paragraph plan approved by Albert before drafting.
+Status (Dec 16, 2026): **1.1–1.3 v1.2 · 1.4 v1.3 · 1.5 v1.6 · 1.6 v1.6.** Prose words (Dec 16 method: excl. headings, HTML comments, bracketed citations and markers): 1.1 537 · 1.2 354 · 1.3 300 · 1.4 330 · 1.5 375 · 1.6 231 = **2,127**. The Status table below is history (Oct 1 counts). Budget: 8% of 25,000 = **2,000 words** (±10%: 1,800–2,200). Each section: paragraph plan approved by Albert before drafting.
 
 ## Decisions (Albert, Oct 1, 2026)
 
@@ -67,6 +67,7 @@ As `chapters/ch2/README.md`: pandoc keys from `literature/references.bib`; narra
 
 ## Change log
 
+- **1.6 v1.6 (Dec 16, 2026)** — fix E from the Ch6 review, approved by Albert: ¶2 Chapter 6 sets out "the implications for organisations and for BI practitioners" (6.3). ¶1 (contributions) unchanged.
 - **Closing pass after Ch4 (Dec 16, 2026)** — from `planning/ch1_ch3_post_ch4_plan_2026-12-16.md` v2, approved by Albert Dec 16. 1.4 v1.3: ¶5 all participants joined before the rules (3.2); depth-case sentence replaced by the could/could-not-see rule (3.4 last ¶). 1.5 v1.6: "Seven BI practitioners" → "Seven practitioners". 1.6 v1.5: ¶2 Chapter 4 sentence (case portraits, three themes, short answers in 4.6); Chapter 6 no longer "answers the research questions". ¶1 not touched (checked after Ch5). Words (Dec 16 method): 1.4 327 → 330, 1.5 376 → 375, 1.6 219 → 231. RQ v2.1 and the BI practitioner definition unchanged. No quote, key or page changed.
 
 - **Ch3 closing pass (Dec 16, 2026)** — `planning/ch3_closing_plan_2026-12-16.md` v2, approved by Albert. 1.5 v1.5: ¶1 six analysed cases, pointer for the excluded case (Section 3.2).
