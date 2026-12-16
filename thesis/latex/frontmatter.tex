@@ -1,0 +1,103 @@
+% Front matter in the order of the Aalto template: cover, copyright, abstract,
+% table of contents, preface, AI statement, abbreviations.
+% Cover and copyright pages count as pages 1-2 but show no page number.
+
+% ---------------------------------------------------------------- cover (page 1)
+\newgeometry{top=2.5cm,bottom=2.5cm,left=2.0cm,right=2.0cm}
+\begin{titlepage}
+\setcounter{page}{1}
+\noindent\includegraphics[width=3.2cm]{figures/aalto-logo.png}
+
+\vspace{2.2cm}
+\noindent{\sffamily\bfseries\small \thesisprogramme\par}
+
+\vspace{0.9cm}
+\noindent{\sffamily\fontsize{18}{22}\selectfont \thesistitle\par}
+
+\vspace{0.7cm}
+\noindent\begin{minipage}{0.55\textwidth}\raggedright
+{\sffamily\normalsize \thesissubtitle\par}
+\vspace{0.4cm}\rule{\linewidth}{0.6pt}\par
+\vspace{0.4cm}{\sffamily\bfseries\small \thesisauthor\par}
+\end{minipage}
+
+\vfill
+\hspace*{0.40\textwidth}\vrule width 0.6pt\hspace{0.25cm}%
+\begin{minipage}[b]{0.4\textwidth}{\sffamily\bfseries\small Master's thesis \thesisyear}\end{minipage}
+\vspace*{2cm}
+\end{titlepage}
+
+% ---------------------------------------------------------------- copyright (page 2)
+\thispagestyle{empty}
+\setcounter{page}{2}
+\vspace*{1.5cm}
+\begin{center}Copyright \textcopyright\thesisyear\ \thesisauthor\end{center}
+\clearpage
+
+% ---------------------------------------------------------------- abstract (page 3)
+\thispagestyle{plain}
+\noindent\includegraphics[width=3.2cm]{figures/aalto-logo.png}
+
+\vspace{1.2cm}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\noindent\begin{tabularx}{\textwidth}{@{}X@{}}
+\toprule
+\textsf{\textbf{Author}}\enspace \thesisauthor\\ \midrule
+\textsf{\textbf{Title of thesis}}\enspace \thesistitle: \thesissubtitle\\ \midrule
+\textsf{\textbf{Programme}}\enspace \thesisprogramme\\ \midrule
+\textsf{\textbf{Major}}\enspace \thesismajor\\ \midrule
+\textsf{\textbf{Thesis supervisor}}\enspace \thesissupervisor\\ \midrule
+\textsf{\textbf{Thesis advisor(s)}}\enspace \thesisadvisor\\ \midrule
+\end{tabularx}
+\noindent\begin{tabularx}{\textwidth}{@{}XXX@{}}
+\textsf{\textbf{Date}}\enspace \thesisdate &
+\textsf{\textbf{Number of pages}}\enspace \thesispages &
+\textsf{\textbf{Language}}\enspace English\\ \bottomrule
+\end{tabularx}
+
+\vspace{0.6cm}
+\noindent\textsf{\textbf{Abstract}}\par
+\noindent [FILL: abstract, at most one page. State what was studied and how, the main findings,
+and what they mean. Leave an empty line between paragraphs.]\par
+
+\vspace{0.8cm}
+\noindent\rule{\textwidth}{0.6pt}\par
+\noindent\textsf{\textbf{Keywords}}\enspace \thesiskeywords\par
+\noindent\rule{\textwidth}{0.6pt}\par
+}
+\clearpage
+\restoregeometry
+
+% ---------------------------------------------------------------- table of contents
+\tableofcontents
+\clearpage
+
+% ---------------------------------------------------------------- preface
+\unnumberedchapter{Preface and acknowledgements}
+[FILL: preface and acknowledgements (optional)]
+
+\vspace{1.5cm}
+\noindent [FILL: place], [FILL: date]\\
+\thesisauthor
+
+% ---------------------------------------------------------------- AI statement
+\unnumberedchapter{Statement on the use of artificial intelligence}
+\noindent [FILL: statement on the use of AI. Following the Aalto examples, list every AI tool
+with its version and period of use (from the AI use log), what each tool was used for,
+including drafting and editing of thesis text, how outputs were checked, what data were
+entered (de-identified material only), and that the use was agreed with the supervisor.
+Keep it consistent with Sections 3.4, 3.6 and 3.7.]
+
+% ---------------------------------------------------------------- abbreviations
+\unnumberedchapter{Abbreviations}
+\noindent\begin{tabular}{@{}p{2.2cm}l@{}}
+AI    & artificial intelligence\\
+BI    & business intelligence\\
+CIT   & critical incident technique\\
+GenAI & generative artificial intelligence\\
+IT    & information technology\\
+MCP   & Model Context Protocol\\
+SQ    & sub-question (SQ1, SQ2)\\
+TENK  & Finnish National Board on Research Integrity\\
+\end{tabular}

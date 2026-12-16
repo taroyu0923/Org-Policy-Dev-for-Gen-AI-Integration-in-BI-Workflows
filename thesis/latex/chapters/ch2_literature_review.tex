@@ -1,0 +1,799 @@
+% Generated from chapters/ch*/ markdown by pandoc (do not edit by hand; regenerate instead)
+\hypertarget{literature-review}{%
+\chapter{Literature review}\label{literature-review}}
+
+\hypertarget{how-does-the-literature-assume-rules-arrive}{%
+\section{How does the literature assume rules
+arrive?}\label{how-does-the-literature-assume-rules-arrive}}
+
+This chapter follows the path that the literature assumes a rule takes
+(Figure 2.1). It starts with how rules arrive (this section), turns to
+practice that comes first and to the choice between asking and acting
+(Sections 2.2 and 2.3), then to rulings and intermediaries (Section 2.4)
+and to whether anything travels back up (Section 2.5), and ends with the
+two lenses and the gap (Section 2.6).
+
+\figimagestart
+
+\includegraphics[width=1\textwidth,height=\textheight]{figures/fig2_1_rule_path.png}\\
+
+\figimageend
+
+\figcaptionstart
+
+Figure 2.1. The path a rule is assumed to take, as followed in this
+chapter
+
+\figcaptionend
+
+The literature defines organisational AI governance as a means of
+regulating conduct. For example,
+\textcite[pp.~604--605]{mantymaki2022definingaigov} call it ``a system
+of rules, practices, processes, and technological tools that are
+employed to ensure an organization's use of AI technologies aligns with
+the organization's strategies, objectives, and values; fulfills legal
+requirements; and meets principles of ethical AI followed by the
+organization''. They describe its elements as ``methods of regulating
+behavior to keep it within acceptable boundaries and enable desirable
+behavior'' \autocite[p.~605]{mantymaki2022definingaigov}. Furthermore,
+\textcite[p.~135]{birkstedt2023themesgaps} build their review on the
+same four elements. Data governance, the source of much of this
+vocabulary, is framed in parallel. It ``formalizes data policies,
+standards, and procedures and monitors compliance''
+\autocite[p.~426]{abraham2019datagovframework}. These definitions are
+conceptual rather than reports of observed practice. However, they set
+what the rest of the literature means by a rule. In this study, a
+\emph{rule} is any expectation, written or unwritten, about what BI
+practitioners may or may not do with generative AI, however it reaches
+them. For example, it can be a document, a ruling on a request, a
+blocked tool or a colleague's advice.
+
+The literature answers the question of where rules come from with a
+hierarchy that places rule-making above the practitioner. This hierarchy
+appears in four forms. First, in general and data governance, corporate
+governance ``sets the principles through which organizations interpret
+and enact the desirable behavior of their agents''
+\autocite[p.~605]{mantymaki2022definingaigov}. Second, data governance
+adds reporting structures, governance bodies and a hierarchical level at
+which decision authority sits
+\autocite[pp.~428--429]{abraham2019datagovframework}. Third, pattern
+catalogues spread governance across industry, organisation and team
+levels, with an ethics committee that approves and monitors projects
+\autocite[pp.~173:6, 173:10]{lu2024raipatterns}. Finally, enterprise
+models stack a strategy tier above organisation and lifecycle-management
+tiers \autocite[p.~129]{ismail2025frameworks}. Frameworks written for
+generative AI state the cascade outright. For example, operational staff
+``follow governance policies set at the strategic level''
+\autocite[sec.~IV.A]{joshi2025resai}, and risk questions run from the
+broadest, addressed to C-level decision-makers, to the most detailed,
+addressed to practitioners \autocite[p.~8]{lee2024questionbank}.
+Practitioners, in turn, appear as the object of governance, filed under
+``who is being governed''
+\autocites[p.~3]{batool2024aigov}[sec.~3.1]{batool2024rai}. They
+implement ethics while ``the parameters are set by legislation,
+organizational norms and clients'', and a power imbalance separates
+those who set specifications from those who implement them \autocite[Orr
+\& Davis, 2020, as cited in][p.~147]{birkstedt2023themesgaps}. Thus, the
+cascade is prescribed rather than observed. Of the 68 papers reviewed by
+\textcite[p.~138]{birkstedt2023themesgaps}, 61 were conceptual and three
+empirical.
+
+The literature treats the way rules reach people lower down as a matter
+of channel design. For example, a code of ethics is ``a set of rules
+that employees should uphold when developing an AI system''
+\autocite[p.~173:10]{lu2024raipatterns}. Communication is meant to keep
+stakeholders continuously aware, and training helps them act according
+to data policies, processes and procedures
+\autocite[p.~430]{abraham2019datagovframework}. For generative AI,
+\textcite[sec.~IV.D]{joshi2025resai} give literacy programmes the job of
+preventing staff from ``uploading confidential content into GenAI tools
+like ChatGPT''. However, only \textcite{tallon2013informationartifact}
+offer fieldwork on this point, and it comes from the top of the
+organisation. Their executives described user education that explains
+``why governance policies are written in specific ways so that end users
+do not try to trivialize, circumvent, or ignore the rules''
+\autocite[p.~165]{tallon2013informationartifact}. The authors concede
+that ``our interviews involved IT executives rather than users'', so
+they could not locate the point at which governance starts to burden the
+people it governs \autocite[p.~168]{tallon2013informationartifact}.
+Similarly, the review by \textcite[p.~153]{birkstedt2023themesgaps}
+concludes that organisations rely on published ethics documents and
+training, ``but their effectiveness is uncertain''. In other words, the
+channel is designed and delivery is assumed. I argue that these sources
+do not examine whether a delivered rule is read, or whether it is the
+rule a practitioner acts on.
+
+In this literature, a rule is a text, arranged in layers and stages. For
+example, procedural mechanisms comprise a strategy, policies, standards,
+processes and procedures \autocite[p.~429]{abraham2019datagovframework}.
+Responsible AI governance adds documentation duties, such as developers
+documenting the data life cycle \autocite[p.~9]{responsibleaigovreview},
+and procedural practices that ``concern a series of actions at different
+levels'' \autocite[p.~10]{responsibleaigovreview}. Furthermore, preprint
+frameworks extend the layering. The five layers of
+\textcite[p.~2]{agarwal2025fivelayer} offer ``increasingly detailed
+guidance as one moves down the layers'', although the authors explicitly
+leave corporate governance outside their scope.
+\textcite{luna2024paradigms} break generative AI governance into
+processes and sub-processes, and \textcite[sec.~IV.E]{joshi2025resai}
+make each lifecycle phase ``a governance checkpoint''. Thus, a rule
+conceived this way has a date, an author and a place in a hierarchy of
+documents. However, these sources do not ask whether the people it
+governs can say when it reached them, or who issued it.
+
+Above the organisation, the layers differ by jurisdiction. In a review
+of 21 policy and academic documents,
+\textcite[p.~127]{ismail2025frameworks} contrast the EU AI Act, which
+sorts systems into four risk classes with binding obligations, with the
+voluntary ASEAN guide \autocite*[p.~128]{ismail2025frameworks}. Without
+an enforceable common standard, businesses operating in several
+countries ``face unclear obligations and inconsistent oversight''
+\autocite[p.~131]{ismail2025frameworks}. Similarly, the comparison by
+\textcite{luna2024paradigms} finds that risk-based regimes cover far
+more governance processes than principle- or outcome-based ones. The
+work of translation falls to the organisation, which ``must develop
+appropriate mechanisms to identify external stimuli quickly and
+accurately and interpret how they affect their AI applications''
+\autocite[p.~10]{responsibleaigovreview}. Therefore, jurisdiction adds a
+level to the cascade without changing its direction. Regulation
+constrains the organisation, and the organisation's rules constrain its
+staff.
+
+Beneath the tiers, channels and layers lies an assumption about
+sequence, namely that governance comes first. For example,
+\textcite[p.~128]{ismail2025frameworks} commend anticipatory governance,
+in which ethical risks are assessed ``well in advance during the design
+stage''. Similarly, \textcite[p.~173:18]{lu2024raipatterns} recommend
+assessing a system's behaviour ``before deploying AI systems in the real
+world''. Responsible AI governance is defined as ensuring appropriate
+functionality ``over the entire lifecycle''
+\autocite[p.~6]{responsibleaigovreview}, and
+\textcite[p.~10]{weinberg2025faigmoe} states the principle plainly:
+governance frameworks ``are established before widespread deployment''.
+The object of these lifecycles is an AI system that an organisation
+develops or procures and then deploys. In contrast, a generative AI
+assistant open in a browser passes through no such gate, and it may be
+in use before any rule is written. The literature itself contains one
+doubt, and fieldwork offers one counterpoint. First,
+\textcite[p.~7]{responsibleaigovreview} warn that ``a principles-first
+approach may prove counterproductive and incompatible with the
+organizational modus operandi''. Second, the interviewees of
+\textcite[p.~7:15]{rakova2021practitionerperspectives}, people who had
+taken on responsible AI work, reported that information spread through
+individual relationships, and that they relied on personal ties to
+navigate ``obscured organizational structures''. Outside AI, research on
+change recipients points the same way. In one case, a restructuring in a
+recently privatised UK utility reported in two papers, middle managers'
+interpretations of how to respond to the change plans arose ``primarily
+from lateral, informal social processes of interaction between
+themselves'' \autocites[p.~1574]{balogun2005changerecipient}[see
+also][pp.~524, 526]{balogun2004restructuring}. To sum up, the models
+assume that the rule comes first and arrives as text. In my view, they
+leave open what happens when a rule lands on practice already under way,
+and through whom it actually travels. Section 2.2 turns to the
+literature on practice that runs ahead of rules.
+
+\hypertarget{when-practice-comes-first-and-when-rules-are-unclear}{%
+\section{When practice comes first, and when rules are
+unclear}\label{when-practice-comes-first-and-when-rules-are-unclear}}
+
+Section 2.1 showed that governance models expect the rule to come first.
+However, research on unsanctioned technology suggests that the order is
+often the reverse. Use without approval is older than AI, and Section
+1.2 has given the definition of shadow IT that this study follows. The
+same literature also explains why such use begins.
+\textcite[p.~470]{haag2017shadowit} argue that when users see the
+approved IT or the IT policies as obstacles to their tasks, they can
+``create a workaround to circumvent the perceived obstacle'' and do the
+work by other means. In this account, practice responds to a rule that
+is already in place, and the workaround is a way of keeping the work
+going. For generative AI, the order can be different. As Section 1.2
+noted, a tool that anyone can open in a browser may reach the analyst
+before the organisation has decided anything about it. Fieldwork also
+shows this reverse order, in which the rule arrives after practice. In
+one firm in the field study by
+\textcite[p.~132]{papagiannidis2023towardaigov}, almost all employees
+could access data while the company was small, and restrictions on data
+access came only as it grew. That case concerns data rather than
+generative AI. Nevertheless, the sequence is the one this section is
+about. Furthermore, a rule that exists is not necessarily known. In the
+survey by \textcite[pp.~7--8]{silic2025shadowai}, asked on a scale of 1
+to 7 whether they were aware of any requirement to seek approval before
+using AI, respondents gave a mean rating of 4.4. The authors read this
+as a sign that many employees are either unaware of approval processes
+or uncertain about them \autocite[p.~8]{silic2025shadowai}. Their mean
+rating for the training they had received was 3.2, against 5.8 for how
+important they felt such training was
+\autocite[p.~8]{silic2025shadowai}. Thus, by the time a generative AI
+rule is written, some staff may already be using the tool, and others
+may not know that the rule exists.
+
+Yet a rule that arrives does not settle practice. Where studies look at
+rules that already exist, they find drift and token compliance rather
+than engagement. Section 2.6 describes the gap between policy and
+practice that Silic and colleagues found. From it,
+\textcite[p.~11]{silic2025shadowai} conclude that AI governance should
+be seen not as a top-down control function but as ``a dynamic,
+negotiated process embedded in informal routines and organizational
+culture''. However, this conclusion rests largely on what executives
+reported. Closer observation comes from a preprint study of
+non-champions in one organisation, accepted at CHI 2026. In the
+organisation it observed, members of the governance team coached
+practitioners, explained the goals of responsible AI and monitored
+progress. Even so, data scientists stayed disengaged, ``completing only
+minimal tasks to `check-the-box' when directly asked by their managers''
+\autocite[p.~8]{stickystories2025}. One developer said that she would
+use the responsible AI assessment templates only if they were mandated,
+and another team completed the templates afterwards, solely to show
+compliance to its clients \autocite[p.~7]{stickystories2025}. Thus, the
+templates were used, but as a record for others rather than as a way of
+thinking about risk. The authors conclude that ``carefully designed and
+actively supported governance mechanisms still require practitioner
+buy-in'' \autocite[p.~8]{stickystories2025}. Still, the templates in
+that study added work to a task. In contrast, a generative AI rule
+restricts a tool that the analyst wants to use. In my view, engagement
+may therefore look different when the rule stands between practitioners
+and their own work.
+
+The harder case is a rule that exists but does not settle the case at
+hand. Rules have this limit by nature. A study of air traffic control
+describes rules and procedures as a resource for safe operation, but one
+``which can never cover every circumstance and condition''
+\autocite[Hughes et al., 1992, as cited
+in][p.~418]{weick2005organizing}. In sensemaking terms, such a rule is a
+cue whose meaning is ambiguous, and ambiguous cues are what set
+sensemaking off \autocite[p.~70]{maitlis2014sensemaking}. Section 2.6
+adopts this reading. In other words, an unclear rule does not tell the
+practitioner what to do. Instead, it asks the practitioner to work out
+what the rule means for this case, and that reading is then acted on. In
+the sources reviewed here, what practitioners then do has been observed
+only in responsible AI work. In the non-champion study, a data scientist
+who was asked about possible concerns replied at once that ``there are
+no responsible AI concerns for this project''
+\autocite[p.~7]{stickystories2025}. The authors conjecture that media
+narratives had framed fairness mainly around gender and race. As a
+result, when a project involved neither, practitioners overlooked other
+risks, such as privacy violations, without deliberation
+\autocite[pp.~7--8]{stickystories2025}. In other words, where guidance
+did not name a concern, they assumed that there was none. Similarly,
+where incentives and mission statements did not align, the interviewees
+of \textcite[p.~7:15]{rakova2021practitionerperspectives} reported
+``doing ad hoc work based on their own values and personal assessment of
+relative importance''. Thus, two defaults appear in the literature.
+Practitioners either assume that there is no concern, or they fall back
+on personal judgement. Yet both studies concern responsible AI duties
+that practitioners were asked to take on, not rules that limit their own
+use of a tool.
+
+These findings leave the central question of this section open. First,
+the literature records that practice can come before rules, but mostly
+through what executives report or, in one case, for data access rather
+than generative AI. Second, it records disengagement from rules that
+exist, but for rules that add work rather than restrict a tool. Third,
+it records defaults when guidance is silent. However, it does not show
+whether a practitioner who meets an unclear case stops, asks someone or
+carries on. I argue that this choice deserves attention in its own
+right, because the same unclear rule can lead to a question, a guess or
+no change at all. For BI practitioners, who handle company data in their
+everyday work, each of these outcomes may have a different consequence
+for the rule and for the data. To sum up, the literature shows that
+rules often land on practice already under way, and that rules rarely
+settle every case. Section 2.3 turns to how the literature explains what
+practitioners do next, and in particular to its account of going around
+rules.
+
+\hypertarget{asking-or-acting-explanations-of-bypass}{%
+\section{Asking or acting: explanations of
+bypass}\label{asking-or-acting-explanations-of-bypass}}
+
+The literature offers one main explanation for why people go around
+rules, namely that the rules control too much. This explanation appears
+in three forms. First, a chief information security officer interviewed
+by \textcite[p.~167]{tallon2013informationartifact} warned that if the
+organisation focused only on protection, ``we will over-control and
+constrain and then we'll generate actually more risk since people will
+go around the controls''. Constraint, the officer added, will drive
+users ``to go out and do it on their own''
+\autocite[p.~167]{tallon2013informationartifact}. In this view, rules
+that constrain too much create the very use that they were meant to
+prevent. Second, data governance research turns the same idea into a
+question for future work. \textcite[p.~434]{abraham2019datagovframework}
+note that the point at which users begin to feel constrained by data
+governance cannot yet be defined. They suggest that overly bureaucratic
+and restrictive mechanisms could reduce performance by ``limiting
+data-led innovations and motivating users to bypass policies''
+\autocite*[p.~434]{abraham2019datagovframework}. Third,
+\textcite[p.~472]{haag2017shadowit} expect that blocking or restricting
+shadow IT ``may not limit shadow IT, but rather reinforce it by pushing
+shadow IT usage into secrecy''. However, they present this vicious
+circle as a topic for future empirical research rather than as a
+finding. Frameworks written for generative AI share the concern but
+leave its cause unstated. For example, a preprint white paper warns that
+employees or teams may deploy AI tools on their own, ``bypassing any
+established governance controls'' \autocite[sec.~I.C.2]{joshi2025resai}.
+Its remedy combines two measures. Sandboxes offer a safe internal
+environment ``rather than relying on external, uncontrolled tools'', and
+usage policies restrict the use of external tools for sensitive tasks
+\autocite[sec.~IV.D]{joshi2025resai}. Thus, the over-control explanation
+is asserted by an executive, proposed as a hypothesis, or implied by a
+remedy. None of these sources observes it among the people who go around
+the rules.
+
+The evidence behind the explanation comes from above. The interviews of
+\textcite[p.~168]{tallon2013informationartifact} revealed no resentment
+among users that might signal over-governance. However, the authors add
+that, because they spoke to executives rather than users, finding the
+point at which governance becomes too much may be difficult. For
+generative AI, \textcite[p.~9]{silic2025shadowai} report that executives
+admitted how hard it is to prevent the use of non-approved AI tools. One
+interviewee said that ``employees can still access ChatGPT and other AI
+apps on their personal devices, even if we block them internally''
+\autocite[p.~9]{silic2025shadowai}. This shows that bypass is possible
+and that executives know about it. However, it does not show why
+employees take that route, or whether the block came before or after
+their use. The survey does not answer these questions either, because
+the key questions that the authors list ask about awareness, use,
+security concerns and training, not about going around a rule
+\autocite[p.~7]{silic2025shadowai}. Moreover,
+\textcite[p.~11]{silic2025shadowai} themselves question the reaction
+story. They argue that traditional typologies frame unauthorised IT use
+as ``static, compensatory, or subversive (e.g., bypassing restrictions
+for productivity gains)''. In contrast, the use of AI tools ``often
+emerges unintentionally'' \autocite*[p.~11]{silic2025shadowai}. In my
+view, the claim that over-control causes bypass therefore rests on
+executives' accounts, and the one study in this review that observes
+shadow AI casts doubt on it.
+
+A second force works whatever the strictness of the rules, and that
+force is time. Where practitioners have been observed, deadlines decide
+what receives attention. In the preprint study of non-champions,
+responsible AI topics were ``consistently treated as low-risk compared
+to client deadlines'' in project meetings, and the assessment templates
+were ``largely ignored'' \autocite[p.~7]{stickystories2025}. This was
+passive neglect rather than open defiance, which is itself a different
+picture from deliberate bypass. Similarly, the interviewees of
+\textcite[p.~7:13]{rakova2021practitionerperspectives} reported that
+``time pressure within fast-paced development cycles leads individuals
+to focus on short-term and easier to measure goals''. Neither study
+concerns a rule that limits a tool. Even so, both show that, under time
+pressure, responsible AI duties gave way to the work that was due.
+Sensemaking adds a reason why acting may come before asking.
+\textcite[p.~412]{weick2005organizing} describe the second question of
+sensemaking, after ``what's going on here?'', as ``what do I do next?''.
+In their account, ``action and talk are treated as cycles rather than as
+a linear sequence'' \autocite*[p.~412]{weick2005organizing}. Thus, a
+practitioner who faces an unclear case need not settle the meaning of a
+rule before acting. The action may come first, and the reading of the
+rule may form afterwards, when the person explains what they did.
+
+Two questions follow, and this study treats both as open. The first
+concerns sequence. When a practitioner uses a generative AI tool outside
+the rules, the use may have begun before any rule existed, or it may
+have continued around a rule already in place. The over-control
+explanation fits only the second case, because a use that predates the
+rule cannot be a reaction to it. The vicious circle described above sits
+between the two cases, since it concerns employees ``who already use
+shadow IT'' when a restriction arrives
+\autocite[p.~472]{haag2017shadowit}. The surveys and executive
+interviews reviewed here cannot tell the two cases apart, and Section
+2.6 returns to this limit. I argue that the distinction matters, because
+the two cases call for different explanations. The second question
+concerns the choice itself. When a case is unclear, a practitioner can
+ask someone or act on their own reading. The literature suggests that
+deadlines push towards acting, but it has not observed this choice for
+rules that restrict a tool. The two questions may also be linked. Does a
+practitioner who used a tool before any rule existed later ask when a
+case is unclear, or carry on as before? To sum up, the literature
+explains bypass mainly as a reaction to over-control, but it has
+asserted rather than observed this explanation. Furthermore, it has not
+separated use that began before a rule from use that continued around
+one. Section 2.4 turns to the other branch, in which the practitioner
+asks and someone rules on the case.
+
+\hypertarget{rulings-and-the-people-in-between}{%
+\section{Rulings and the people in
+between}\label{rulings-and-the-people-in-between}}
+
+Section 2.3 ended with a choice between acting and asking. When a
+practitioner asks, the answer is a ruling. In this study, a
+\emph{ruling} is a decision on a single request or case, as distinct
+from a rule that is meant to apply to all cases. The literature
+prescribes several bodies that give such decisions. For example, a
+pattern catalogue for responsible AI proposes an ethics committee that
+``provides feedback and guidance to the project team after reviewing the
+proposal'' \autocite[p.~173:10]{lu2024raipatterns}. The same source
+warns that the committee may lack the expertise to review a particular
+case \autocite[p.~173:10]{lu2024raipatterns}. Data governance assigns
+similar work to data stewards, who ``can translate those requirements
+into technical specifications''
+\autocite[p.~428]{abraham2019datagovframework}, and to a governance
+office that coordinates the resolution of issues
+\autocite*[p.~429]{abraham2019datagovframework}. Above these sits the
+escalation process discussed in Section 2.5. Fieldwork adds one observed
+route. In one firm of the field study by
+\textcite[p.~132]{papagiannidis2023towardaigov}, restrictions on data
+access were enforced through gates where ``employees had to ask for
+permission from the supervisor of the system''. The same respondent
+added that data scientists and developers usually got access to
+``basically everything'', so the gate did not apply equally to every
+role \autocite[p.~132]{papagiannidis2023towardaigov}. This route is
+described by one of the firm's technical staff, and the case concerns
+data rather than generative AI. Furthermore,
+\textcite[p.~165]{tallon2013informationartifact} report one chief
+information officer's view that establishing governance rules may
+require ``some form of active negotiation with users''. Thus, the
+literature knows where rulings could come from. However, it describes
+them as designed or reports them from above, not as practitioners
+receive them.
+
+Who stands between the rule-maker and the practitioner is even less
+clear. In this study, an \emph{intermediary} is anyone who passes on,
+interprets or decides on a rule between those who write it and those who
+must follow it. The literature names such people but does not study
+them. For example, the review by
+\textcite[p.~156]{birkstedt2023themesgaps} notes that the reviewed
+articles mention internal stakeholders such as analytics translators,
+but ``there is little discussion of their roles in AIG''. The authors
+therefore call for research in which ``the entire ecology or network of
+AIG stakeholders should be studied''
+\autocite[p.~156]{birkstedt2023themesgaps}. To date, this call has not
+been answered in the sources reviewed here. Similarly, the practitioners
+interviewed by \textcite[p.~7:14]{rakova2021practitionerperspectives}
+listed the ``escalation of responsible AI issues to management'' among
+emerging, rather than prevalent, practices in their organisations. In
+the future they hoped for, information would travel through established
+channels ``so that people know where to look and how to share
+information'' \autocite[p.~7:16]{rakova2021practitionerperspectives}. In
+other words, a known route for questions was something these
+practitioners wished for, not something they had. I argue that this
+leaves the intermediary as the least examined part of the path along
+which a rule travels, even though it is the part that a practitioner who
+asks would meet first.
+
+Organisation theory suggests where to look. In sensemaking terms, a
+ruling from above is a form of sensegiving, the attempt to shape how
+others understand a situation, which Sections 2.5 and 2.6 discuss.
+However, research on change recipients suggests that sensegiving from
+above is not the only influence, and perhaps not the strongest. In the
+restructuring case introduced in Section 2.1, the authors accept that
+senior managers' actions carry symbolic weight. Nevertheless, they find
+that the actions, language and shared experiences of peers ``have a more
+direct impact on change outcomes''
+\autocite[p.~545]{balogun2004restructuring}. The companion paper shows
+that these lateral, informal interactions among recipients produced both
+intended and unintended outcomes
+\autocite[p.~1573]{balogun2005changerecipient}. Moreover, a ruling does
+not carry the same meaning for everyone who hears it. On this account,
+sensemaking ``is not about truth and getting it right''
+\autocite[p.~415]{weick2005organizing}. Instead, people settle on a
+reading that is plausible enough to act on, and plausibility depends on
+who is reading. \textcite[p.~415]{weick2005organizing} add that ``what
+is plausible for one group, such as managers, often proves implausible
+for another group, such as employees''. Thus, a ruling that makes sense
+to the person who gives it may be read differently by the practitioner
+who receives it, and differently again by colleagues who hear about it
+at second hand. That case, though, concerns middle managers in a
+utility, not analysts using generative AI. These sources are lenses for
+the data, not evidence about AI rules.
+
+Whether a ruling outlives its case is the question that the literature
+leaves most open. Sections 1.2 and 2.5 noted that governance is
+described as changing continuously. Yet the sources reviewed here do not
+show how a decision on one request becomes an expectation for the next.
+In this study, a \emph{working rule} is the rule a practitioner actually
+acts on, whatever its source. It may come from a document, from a ruling
+on an earlier request, from a colleague or from personal judgement. This
+leaves three questions for the findings. First, when a practitioner
+asks, who answers, and is that person an intermediary or a rule-maker?
+Second, does a ruling stay with the case, or does it become a working
+rule for later cases, and for whom? Third, where the full rule document
+and a ruling are both available, which one does a practitioner act on?
+In my view, these questions cannot be answered from rule documents
+alone, because a working rule may never be written down. They need the
+practitioner's own account of specific cases. To sum up, the literature
+prescribes bodies that rule on cases and names intermediaries, but it
+has observed neither from the practitioner's side. Section 2.5 turns to
+the last part of the path, whether anything travels back up.
+
+\hypertarget{does-anything-go-up}{%
+\section{Does anything go up?}\label{does-anything-go-up}}
+
+The governance literature prescribes upward flow almost everywhere.
+However, ``feedback'' means three different things in it. In the first
+sense, the system learns from its users: ``Once humans use GenAI, the
+system will learn from usage, resulting in feedback loops'', and ``as
+the system evolves, governance should also evolve and consider the new
+situation'' \autocite[p.~44]{janssen2025responsiblegenai}. In the second
+sense, regulation revises itself. For example,
+\textcite[p.~7]{taeihagh2025govgenai} calls for ``an adaptive approach
+that facilitates iteratively responding to new risks and challenges
+swiftly'', a demand addressed to regulators rather than to
+organisations. Only the third sense concerns people raising matters with
+those who decide the rules. In data governance, ``an escalation process
+helps to address issues to higher levels of authority'', which ``enables
+stakeholders to give feedback, e.g.~concerning policy changes to meet
+new business requirements''
+\autocite[p.~430]{abraham2019datagovframework}. Furthermore, the later
+review by \textcite[p.~14]{responsibleaigovreview} asks organisations to
+``empower their employees to raise questions or concerns about AI
+systems''. Frameworks written for generative AI go further. They combine
+``top-down policies and bottom-up feedback''
+\autocite[sec.~IV.C]{joshi2025resai} and ask that individuals be able to
+``report concerns or initiate changes themselves''
+\autocite[sec.~IV.D]{joshi2025resai}, with ``feedback loops and
+iteration mechanisms'' built into every phase of adoption
+\autocite[p.~9]{weinberg2025faigmoe}. However, these last three are
+preprints. Among peer-reviewed sources, the route from practitioners to
+rule-setters rests on one data governance review and one call to empower
+employees. In short, all of it is prescribed.
+
+Where a feedback loop has been observed, it adjusts a system or an
+instrument, not the rules for its use. For example, at a public agency's
+machine learning lab, \textcite[p.~275]{asatiani2020blackbox} found
+periodic reviews ``collecting feedback from application users and from
+data scientists on the algorithms' operation, with the functionality
+being adjusted accordingly''. Caseworkers could also change the
+thresholds at which the applications flagged cases, and a team leader
+called ``the ability to mute a model or change the threshold'' a major
+cultural factor in the business's adoption of the technology
+\autocite*[p.~273]{asatiani2020blackbox}. Even there, a data scientist
+reported that ``the difficult part has been to get the dialogue with the
+case workers'' \autocite*[p.~274]{asatiani2020blackbox}. In a preprint
+case study, practitioners' complaint that the risk questions ``seemed
+excessive'' led the researchers to revise their instrument
+\autocite[p.~14]{lee2024questionbank}. Both loops are real, and both are
+local. What changed was an application's behaviour or a questionnaire,
+and nothing in either account travelled to whoever set the
+organisation's rules. Furthermore, the public-sector case predates
+generative AI and concerns systems the agency built itself. Its loop
+therefore runs between the builders and the users of one application. In
+contrast, a usage rule for a generative AI tool that the organisation
+buys rather than builds involves no such pair inside one project. In my
+view, the observed loops thus say nothing about how the people bound by
+such a rule might be heard.
+
+Where studies look for a channel between practitioners and rule-setters,
+they find none described, or find it treated as a low priority. First,
+the 2025 review names the gap directly, noting a ``lack of research
+identifying how rights and responsibilities should be assigned for
+vertical decision-making'' \autocite[p.~11]{responsibleaigovreview}.
+Second, the one field study of non-champions, the preprint introduced in
+Section 2.2, describes governance champions who designed the governance
+structures while many data scientists remained disengaged, and it
+describes no route by which the data scientists' views reached the
+designers \autocite[p.~3]{stickystories2025}. Third, in a small preprint
+survey of 44 professionals recruited through professional networks and
+LinkedIn, stakeholder engagement was ``the least selected option'' among
+the parts of a responsible AI framework that respondents thought needed
+strengthening \autocite[pp.~4, 14]{agenticaiperceptions2025}. Finally,
+the one study that observes unauthorised AI use recommends governance
+committees that ``adapt policies dynamically based on frontline tool
+adoption and feedback loops'', but it measures no such channel
+\autocite[p.~12]{silic2025shadowai}. In my view, the absence is partly
+an absence of research and partly an absence in the organisations
+studied, and the literature does not allow the two to be separated.
+
+Where upward change has been observed, the people who carried it had
+chosen to. In the interviews of
+\textcite[p.~7:11]{rakova2021practitionerperspectives}, a full-time
+responsible AI team was in several cases ``only catalyzed by the results
+from volunteer-led investigations of potential bias issues'', and in a
+few cases champions' ``grassroots actions and internal advocacy with
+leadership'' made responsible AI a company-wide priority. Thus, the
+authors conclude that ``individuals rather than organizational processes
+or structures remain the engine of proactive practices''
+\autocite*[p.~7:11]{rakova2021practitionerperspectives}. Furthermore,
+being heard depended on rank. Several practitioners said their concerns
+``were heard on account of their seniority'', while a data scientist
+volunteering with the responsible AI team, who saw ethical concerns,
+found that ``People weren't open for scrutinization''
+\autocite*[p.~7:14]{rakova2021practitionerperspectives}. The authors
+read this as a sign of fragility, since accountability then ``relies on
+the individual's own resources, interests, and situational power rather
+than scalable and systemic organizational structures''
+\autocite*[p.~7:14]{rakova2021practitionerperspectives}. In short,
+upward change on this evidence is the work of committed individuals with
+standing, not of a channel. However, the evidence is about responsible
+AI initiatives, which the participants had taken on, rather than about
+rules imposed on them.
+
+Organisation theory offers explanations of why concerns do or do not
+travel, although none of the three bodies of work concerns AI rules. The
+first is the literature on employee voice.
+\textcite[p.~80]{morrison2023voicesilence} restricts voice to ``internal
+and upward voice behavior'', that is, speaking up to someone higher in
+the organisation. Her review finds that employees are more likely to
+speak up ``when they perceive that doing so will be safe and effective''
+\autocite*[p.~85]{morrison2023voicesilence}. Two findings she reports
+bear directly on what comes back. First, when supervisors give no
+explanation for not implementing a suggestion, employees see voice as
+less safe and speak up less, while a sensitive explanation makes later
+voice more likely \autocite*[p.~90]{morrison2023voicesilence}. Second,
+formal voice mechanisms ``might cause employees to be selective in what
+they express'', so that employees share helpful ideas while withholding
+disruptive ones \autocite*[p.~94]{morrison2023voicesilence}. She also
+calls for research on how informal voice is affected ``by the presence
+or absence of formal voice channels''
+\autocite*[p.~99]{morrison2023voicesilence}. The second body of work is
+issue selling. \textcite[p.~398]{dutton1993issueselling} add a strategic
+reading, in which issue selling is ``individuals' behaviors that are
+directed toward affecting others' attention to and understanding of
+issues''. Their propositions, written about middle managers, predict
+more selling ``when top management is perceived as more supportive and
+open'' \autocite*[p.~409]{dutton1993issueselling} and when the seller
+``can identify a solution to attach to the issue''
+\autocite*[p.~410]{dutton1993issueselling}. They also warn that framing
+an issue as top management's responsibility makes it likelier that the
+seller ``will lose credibility for future selling attempts''
+\autocite*[p.~414]{dutton1993issueselling}. However, their model ends at
+attention. It treats attention as ``a necessary precursor'' to
+substantive action and deliberately leaves the step to action unexamined
+\autocite*[pp.~404, 421]{dutton1993issueselling}. The third is
+sensegiving, the attempt to influence how others make sense of a change
+\autocite[p.~442]{gioia1991sensemaking}, which Section 2.6 takes up as
+part of its second lens. In the study that introduced the term, ``the
+sensegiving activities of the various stakeholders also leads to some
+modifications to the espoused vision''
+\autocite[p.~443]{gioia1991sensemaking}. However, the change there was
+led from the top, and the authors frame it around ``the CEO's primary
+role in instigating the strategic change process''
+\autocite*[p.~433]{gioia1991sensemaking}. Furthermore,
+\textcite[p.~1435]{rouleau2005micropractices} relates two of the
+practices by which middle managers give sense to issue selling. However,
+in her case these practices were aimed at the firm's clients, not at
+senior managers \autocite*[pp.~1428--1429]{rouleau2005micropractices}.
+Thus, in both studies sensegiving from below answers a change that
+others started, which is not the same as raising a concern about a rule.
+
+Together, these literatures leave SQ2 with questions rather than
+expectations. First, does anything leave the BI practitioner's level at
+all, and if it does, how far does it travel? Second, what comes back? It
+could be a yes or a no, an explanation, a new rule, or nothing. Third,
+if nothing went up, was there no route, or a route that people chose not
+to use? If people chose not to use a route, did their reasons resemble
+the safety and efficacy judgements Morrison describes? These questions
+are connected. On Morrison's account, an unexplained refusal makes the
+next concern less likely to be raised. Thus, what comes back from one
+request may decide whether a second is ever made. Moreover, whether
+issue selling, theorised for middle managers, applies to analysts
+without managerial standing is itself open. I argue that a finding that
+nothing travels would answer these questions as fully as a finding that
+something does, because the literature prescribes the route but has
+almost never looked for it.
+
+\hypertarget{what-lens-does-the-literature-offer-and-what-does-it-leave-unstudied}{%
+\section{What lens does the literature offer, and what does it leave
+unstudied?}\label{what-lens-does-the-literature-offer-and-what-does-it-leave-unstudied}}
+
+The literature offers one typology that recurs from IT governance to AI
+governance. \textcite[p.~142]{tallon2013informationartifact},
+interviewing 37 executives in 30 organisations, found ``a range of
+structural, procedural, and relational practices used to govern
+information''. Later, \textcite[p.~428]{abraham2019datagovframework} use
+the same division for data governance. Furthermore, in a field study of
+three firms, \textcite[p.~125]{papagiannidis2023towardaigov} adopt it as
+``the main dimensions'' of AI governance and build their model around it
+\autocite*[p.~135]{papagiannidis2023towardaigov}. The later review by
+\textcite[p.~10]{responsibleaigovreview} defines the three: structural
+practices assign ``roles and responsibilities for decision-making'',
+procedural practices concern how governance is executed, and relational
+practices concern ``the different links among employees within and
+outside the organization''. This study uses the typology as a lens
+rather than as a fixed set of codes. In my view, the distinction lets an
+account of a rule be read in three ways: who decided it, how it was
+meant to be carried out, and through whom it actually travelled.
+Moreover, the same review asks for exactly the third reading, arguing
+that relational practices ``should also be examined through the informal
+channels through which they are diffused and executed''
+\autocite[p.~14]{responsibleaigovreview}. However, the typology shows
+what governance reaches the practitioner, not how the practitioner reads
+it. For this reading, the study adds a second lens, sensemaking.
+\textcite[p.~409]{weick2005organizing} describe sensemaking as turning
+circumstances into a situation that is ``comprehended explicitly in
+words and that serves as a springboard into action''. It is triggered by
+cues ``for which the meaning is ambiguous and/or outcomes uncertain''
+\autocite[p.~70]{maitlis2014sensemaking}, and this study treats a rule
+that does not settle a case as such a cue. Its counterpart, sensegiving,
+is ``the process of attempting to influence the sensemaking and meaning
+construction of others toward a preferred redefinition of organizational
+reality'' \autocite[p.~442]{gioia1991sensemaking}. In the study by
+\textcite[p.~443]{gioia1991sensemaking}, stakeholders also tried to
+communicate their own understanding back to the president and the top
+management team. Thus, the typology classifies the governance that
+reaches the practitioner, sensemaking describes how the practitioner
+reads it and acts on it, and sensegiving names whatever is sent back up.
+
+The first gap is the absence of the governed. Of the 36 governance
+sources screened for this review, 28 or 29 (78--81\%) contain no account
+of how staff below the rule-setting level receive AI governance (Figure
+2.2). The range reflects one study of information governance whose
+interviews with executives report users' behaviour at second hand
+(Section 3.7). Furthermore, authors in this literature name the gap
+themselves. For example, \textcite[p.~158]{birkstedt2023themesgaps} call
+for research on ``how individuals enact AIG practices''. Similarly, the
+review by \textcite[p.~14]{responsibleaigovreview} finds that ``the role
+of the individual within an organization has been largely overlooked'',
+and \textcite[p.~607]{mantymaki2022definingaigov} hold that ``in-depth
+interviews and ethnographic studies can provide such understanding''.
+However, where fieldwork exists, it reaches staff at second hand. For
+example, \textcite[p.~168]{tallon2013informationartifact} note that
+``our interviews involved IT executives rather than users''. In their
+field study, \textcite[p.~127]{papagiannidis2023towardaigov} selected
+respondents with ``a key position in the firm, for example, managers and
+leading developers''. Thus, their account of employees who ``refused to
+use the new technologies'' is reported by the developers who met that
+resistance \autocite*[p.~131]{papagiannidis2023towardaigov}. Outside the
+36 governance sources, the one study in this review that applies
+sensemaking to AI integration has the same limit.
+\textcite[p.~7920]{balasooriya2026sensemaking} interviewed the chief
+executive, top managers and middle managers of each of two
+manufacturers. They concede that their study may have overlooked ``the
+tensions, failures, or resistance that often accompany digital
+transformation efforts''
+\autocite*[p.~7926]{balasooriya2026sensemaking}.
+
+\figimagestart
+
+\includegraphics[width=1\textwidth,height=\textheight]{figures/fig2_2_screening.png}\\
+
+\figimageend
+
+\figcaptionstart
+
+Figure 2.2. Governance sources by what they report about how staff below
+the rule-setting level receive AI governance (n = 36; screening method
+in Section 3.7)
+
+\figcaptionend
+
+The second gap concerns who has been studied when practitioners are
+studied. The closest analogue,
+\textcite[p.~7:7]{rakova2021practitionerperspectives}, recruited
+interviewees whose work was in some aspect ``related to the field of
+responsible AI''. Of their 26 participants, 15 held official responsible
+AI roles and 11 volunteered time for the work
+\autocite*[p.~7:9]{rakova2021practitionerperspectives}. In other words,
+they sampled governance's carriers. In contrast, the one study of
+non-champions, the preprint introduced in Section 2.2, observed a single
+organisation in which mandated responsible AI templates were treated as
+``extra paperwork'' \autocite[secs. 3.1--3.2]{stickystories2025}. I
+argue that ordinary analysts who receive a rule restricting a tool they
+want to use sit between these two populations. Within this corpus, they
+have not been studied as recipients. However, research on change
+recipients questions the passivity that the word implies. Organisational
+members ``are not simply passive recipients of meaning''
+\autocite[p.~78]{maitlis2014sensemaking}. Furthermore, in the
+restructuring case introduced in Section 2.1,
+\textcite[p.~546]{balogun2004restructuring} write that ``change
+recipients create change'' and that the term, ``with its implication of
+passive acceptance, may be inappropriate''.
+
+The third gap is that bypass has been surveyed rather than traced.
+\textcite[p.~2]{silic2025shadowai} surveyed ``140 IT professionals and
+executives'', with ``roles ranging from analysts to senior managers''
+\autocite*[p.~6]{silic2025shadowai}, and interviewed eight
+executives\footnote{The abstract and introduction of
+  \textcite[pp.~1--2]{silic2025shadowai} report ten executive
+  interviews; the methods, results and conclusion report eight
+  \autocite*[pp.~6, 9, 11]{silic2025shadowai}. This review follows the
+  body of the paper.}. They identify a ``governance drift zone'', ``a
+condition in which policies exist, but fail to align with the informal,
+emergent nature of AI tool use''
+\autocite[pp.~11--12]{silic2025shadowai}. However, the evidence that
+employees work around rules comes from the executives, who ``recognized
+that Shadow AI cannot be fully controlled''
+\autocite[p.~10]{silic2025shadowai}. The authors also concede that their
+findings ``may underrepresent challenges faced by mid-level managers or
+employees'' \autocite[p.~13]{silic2025shadowai}. Furthermore, a
+cross-sectional survey cannot show whether a given use began before any
+rule existed or continued around one, which is the distinction 2.3 left
+open.
+
+The fourth gap is the setting. None of these field studies takes BI work
+as its unit of analysis. BI appears as dashboard tooling in the energy
+firms studied by \textcite[p.~127]{papagiannidis2023towardaigov}, and
+elsewhere not at all. This study therefore takes BI practitioners as
+recipients of their organisation's generative AI rules. It relies on
+their own accounts and anchors those accounts in specific incidents. To
+sum up, the questions raised in 2.1 to 2.5 remain open questions for the
+data to answer, not claims this chapter has settled.

@@ -1,0 +1,62 @@
+% Master's thesis -- LaTeX version that follows the Aalto University common thesis
+% template (Word, 2026, ENG). Compile: latexmk -xelatex main.tex   (biber runs automatically)
+% On Overleaf: Menu > Compiler: XeLaTeX.
+\documentclass[12pt,a4paper,oneside,openany]{report}
+
+% ---------------------------------------------------------------- thesis details: fill in
+\newcommand{\thesistitle}{Governance Seen from Below}
+\newcommand{\thesissubtitle}{How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI}
+\newcommand{\thesisauthor}{[FILL: First name Last name]}
+\newcommand{\thesisprogramme}{Master's Programme in [FILL: programme name]}
+\newcommand{\thesismajor}{[FILL: name of your major, or delete this row]}
+\newcommand{\thesissupervisor}{[FILL: Prof. first name last name]}
+\newcommand{\thesisadvisor}{[FILL: title and name, or delete this row]}
+\newcommand{\thesisdate}{[FILL: dd.mm.yyyy]}
+\newcommand{\thesispages}{[FILL: number of pages]}
+\newcommand{\thesisyear}{2026}
+\newcommand{\thesiskeywords}{[CHECK: proposed keywords] generative AI, AI governance, business intelligence, sensemaking, intermediaries, qualitative multiple-case study}
+
+\usepackage[british]{babel}
+\usepackage{csquotes}
+\usepackage{aaltostyle}
+\usepackage{graphicx}
+\setkeys{Gin}{keepaspectratio}   % pandoc gives width and height: keep the proportions
+\usepackage{tabularx}
+\addto\captionsbritish{\renewcommand{\contentsname}{Table of contents}}
+
+% ---------------------------------------------------------------- references: APA 7
+\usepackage[style=apa,backend=biber,uniquename=false]{biblatex}
+\addbibresource{references.bib}
+% references.bib keeps internal verification notes and keywords in 'note' and 'keywords';
+% they are not part of the reference list, so biber drops them here.
+\DeclareSourcemap{\maps[datatype=bibtex]{\map{%
+  \step[fieldset=note, null]\step[fieldset=keywords, null]}%
+  \map{\step[fieldsource=archivePrefix, fieldtarget=eprinttype]}%
+  % arXiv preprints: give them a URL, as the Word (CSL) version does
+  \map{\step[fieldsource=eprint, match=\regexp{\A(.+)\Z}, final]%
+        \step[fieldset=url, fieldvalue={https://arxiv.org/abs/$1}]}}}
+
+\hypersetup{pdftitle={\thesistitle: \thesissubtitle},pdfauthor={\thesisauthor},pdflang={en-GB}}
+
+\begin{document}
+\input{frontmatter}
+
+\input{chapters/ch1_introduction}
+\input{chapters/ch2_literature_review}
+\input{chapters/ch3_method}
+\input{chapters/ch4_findings}
+\input{chapters/ch5_discussion}
+\input{chapters/ch6_conclusion}
+
+% ---------------------------------------------------------------- references
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{References}
+\printbibliography[title={References}]
+
+% ---------------------------------------------------------------- appendices
+\appendix
+\renewcommand{\thechapter}{\Alph{chapter}}
+\titleformat{\chapter}[hang]{\sffamily\bfseries\fontsize{16}{19}\selectfont}{\thechapter.}{0.5em}{}
+\input{appendices}
+\end{document}

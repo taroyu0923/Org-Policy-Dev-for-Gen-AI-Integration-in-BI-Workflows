@@ -1,0 +1,557 @@
+% Generated from chapters/ch*/ markdown by pandoc (do not edit by hand; regenerate instead)
+\hypertarget{method}{%
+\chapter{Method}\label{method}}
+
+\hypertarget{research-approach-and-design}{%
+\section{Research approach and
+design}\label{research-approach-and-design}}
+
+This study is qualitative and interpretive. The research question asks
+how BI practitioners encounter, interpret and act on their
+organisation's rules for generative AI use, and its answer is a
+sequence. It starts with a use or attempted use, continues with a rule
+met on the way and what the practitioner did next, and ends with whether
+anything travelled upward. A survey would have recorded something else.
+For example, \textcite[pp.~6--7]{silic2025shadowai} asked 140
+respondents whether they had heard of a requirement to approve AI use,
+and their evidence of employees working around rules came from
+executives \autocite*[p.~9]{silic2025shadowai}. Such an instrument
+measures awareness across a population. However, it cannot follow one
+person from a blocked request to what they did next. The trade-off also
+runs the other way. Case research is ``ill-equipped to address the
+questions `how often,' and `how many'\,''
+\autocite[p.~27]{eisenhardt2007theorybuilding}, so this study makes no
+claim about how common any practice is. Each interview account was
+anchored in specific incidents that the participant chose from a bounded
+menu. Thus, each report was an episode of work rather than an opinion
+(Section 3.3).
+
+The design is a multiple-case design, in the typology of single,
+multiple, holistic and embedded designs that
+\textcite[pp.~549--550]{baxter2008casestudy} set out from Yin's work. In
+such a design, the researcher examines ``several cases to understand the
+similarities and differences between the cases''
+\autocite[p.~550]{baxter2008casestudy}. The case is the organisation,
+bounded by its rules for generative AI use as they are met in BI work. A
+boundary states ``what will and will not be studied''
+\autocite[p.~547]{baxter2008casestudy}, and this one excludes AI use
+outside analytical work. Each case has one participant, whose account is
+the unit of analysis.
+
+Multiple cases show ``whether an emergent finding is simply
+idiosyncratic to a single case or consistently replicated by several
+cases'' \autocite[p.~27]{eisenhardt2007theorybuilding}. Here, the cases
+differ in sector, size and location (Section 3.2), but variation across
+them is reported by incident type only. Each case was analysed on its
+own and then across the cases, which Baxter and Jack describe as
+analysis ``within each setting and across settings''
+\autocite*[p.~550]{baxter2008casestudy}. After fieldwork, the design was
+revised on my supervisor's advice from an embedded design to one
+participant per case. Seven participants were interviewed, and six cases
+are analysed (Section 3.2). However, the cases were not theoretically
+sampled in Eisenhardt and Graebner's sense
+\autocite*[p.~27]{eisenhardt2007theorybuilding}. I recruited them
+through my professional network (Section 3.2), so the design supports
+comparison rather than replication logic. Finally, the design sees
+governance from below, because no one who set the rules was interviewed.
+
+\hypertarget{participants-and-sampling}{%
+\section{Participants and sampling}\label{participants-and-sampling}}
+
+The study defines BI practitioners as people who produce, maintain or
+directly supervise analytical outputs that others use to make decisions,
+and who neither set their organisation's rules for generative AI use nor
+hold a formal responsible-AI or AI-governance role. The first clause is
+the inclusion criterion. It admits data engineers, who maintain the
+pipelines that analytical outputs depend on, planning and
+business-operations roles whose analysis others act on, and first-line
+managers of such work. In contrast, it excludes general software and
+product roles with no analytical output. The second clause keeps rule
+owners outside the sample. The third separates it from
+\textcite[p.~7:7]{rakova2021practitionerperspectives}, whose
+interviewees were recruited because aspects of their work were ``related
+to the field of responsible AI''. Each participant's eligibility was
+checked against the criterion before recruitment. However, one interview
+showed that the participant's role produced little analytical output
+that others used to make decisions. That case (Case 4) therefore did not
+meet the inclusion criterion and was excluded from the analysis. It is
+reported here so that the exclusion is visible.
+
+The sample comprised seven participants in seven organisations, of which
+six are analysed (Table 3.1). Four organisations are in the EU (Belgium
+and Finland) and three in Asia (Taiwan, one of them also in Singapore).
+Of the six analysed cases, three are in each region. All seven
+participants worked at the operational tier. Thus, the sample contains
+no tactical or strategic tier and no one who authored a generative AI
+policy. The organisations work in IT services, software, networking and
+telecommunications, logistics, supply chain and e-commerce, and they
+range from under 100 to over 500 staff. Three interviews were held in
+Taiwanese Mandarin and four in a mix of Mandarin and English. Among the
+analysed cases, there are three of each. In one of these four, the
+participant spoke Mandarin as used in mainland China.
+
+\begin{tabcaption}
+
+Table 3.1. Cases and participants
+
+\end{tabcaption}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Case
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sector
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Location
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size (staff)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Language
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Case 1 & IT services (consulting) & Belgium & under 100 & operational &
+Taiwanese Mandarin and English \\
+Case 2 & Logistics & Belgium & 100--500 & operational & Mandarin
+(mainland China) and English \\
+Case 3 & Networking and telecommunications & Finland & over 500 &
+operational & Taiwanese Mandarin and English \\
+Case 4 & Software start-up & Finland & under 100 & operational &
+Taiwanese Mandarin and English \\
+Case 5 & Supply chain & Taiwan & 100--500 & operational & Taiwanese
+Mandarin \\
+Case 6 & Software & Taiwan & 100--500 & operational & Taiwanese
+Mandarin \\
+Case 7 & Digital platform (e-commerce) & Taiwan and Singapore & over 500
+& operational & Taiwanese Mandarin \\
+\end{longtable}
+
+\begin{tabnote}
+
+Note. Case 4 was interviewed but not analysed (see text).
+
+\end{tabnote}
+
+This is a convenience sample drawn from my professional network, with
+purposive variation in sector, size and location. It is not a sample
+drawn from a frame. Therefore, it is defended on the variation it offers
+in regulatory exposure and organisational type, not on
+representativeness. Each participant was invited individually, and
+employers were not approached. The plan included two organisations with
+several participants each. However, the fieldwork period did not allow
+interviews with several colleagues in each to be scheduled, and two of
+the planned participants had left those organisations. On my
+supervisor's advice, each organisation is therefore analysed as one case
+with one participant.
+
+Sample size was set by information power rather than saturation. In
+other words, ``the more information the sample holds, relevant for the
+actual study, the lower amount of participants is needed''
+\autocite[p.~1753]{malterud2016informationpower}. Of their five
+considerations, four favoured a modest sample here: a focused aim,
+participants chosen specifically for it, an established theoretical
+spine, and incident-anchored dialogue with interviewees who were
+professional peers. However, the fifth pulled the other way, since a
+larger sample is needed ``if cross-case analysis is conducted''
+\autocite*[p.~1756]{malterud2016informationpower}. The planned number
+was therefore an initial approximation whose adequacy ``must be
+evaluated continuously during the research process''
+\autocite*[p.~1759]{malterud2016informationpower}. Seven interviews were
+held, and my supervisor confirmed that six would be enough for a
+master's thesis. The limit that this places on cross-case claims is
+stated in Chapter 5.
+
+Finally, all seven participants had joined their organisations before
+rules for generative AI use existed, although general data and privacy
+rules were already in place when they joined. All were therefore asked
+how they used generative AI before the rules and how the rules arrived.
+
+\hypertarget{data-collection}{%
+\section{Data collection}\label{data-collection}}
+
+Data were collected through one semi-structured interview with each
+participant, designed to last 45 to 60 minutes, held on Microsoft Teams
+between October and 5 November 2026, and conducted in Mandarin or in a
+mix of Mandarin and English (Section 3.2). The sections ran in a fixed
+order: an opening, role and context, a critical incident (the core), how
+the rules arrived, how they work in practice, whether anything goes up,
+and a closing. Internal documents were discussed only in a separate,
+optional call of about ten minutes (Section 3.6).
+
+The protocol was developed in the four phases of the Interview Protocol
+Refinement framework \autocite[p.~812]{castillomontoya2016ipr}. First,
+each research question was mapped to the interview sections that answer
+it. Second, the questions were written as plain conversation, avoiding
+judgemental terms such as ``violation'' or ``mistake''. Third, my
+supervisor read the design. Such feedback is meant to make a protocol
+more trustworthy \autocite[p.~824]{castillomontoya2016ipr}. He judged it
+long and suggested announcing the document option in advance. Finally,
+the protocol was piloted ``with people who mirror the characteristics of
+the sample to be interviewed for the actual study''
+\autocite[p.~827]{castillomontoya2016ipr}. The pilot, in October 2026,
+used version 0.98 in Taiwanese Mandarin with a BI practitioner who later
+took part in the study in a separate interview. No fixed item had to be
+rephrased. However, it took up to about 65 minutes, mostly in the
+incident section. Version 1.0 therefore cut six questions, took one
+incident by default and moved the document walkthrough to the separate
+call. The pilot interview itself was not retained as data.
+
+The core of each interview was a critical incident chosen by the
+participant. The technique ``provides a rich source of data by allowing
+respondents to determine which incidents are the most relevant to them''
+\autocite[p.~66]{gremler2004cit}. However, ``it is important to
+determine and report the criteria for whether an incident should be
+included in a study'' \autocite[p.~76]{gremler2004cit}. Here, the
+criteria were a bounded menu of three types: a refused or restricted
+use, an output that could not be used as it was, and a use that got
+approved. Each incident was traced with four fixed questions (what
+happened, what rule existed, what changed afterwards, who decided), plus
+probes on whether a one-off decision had become a standing rule and what
+came back when something was passed up. The accounts are retrospective.
+The technique's originator acknowledged that retrospective self-report
+could be used \autocite[Flanagan, 1954, as cited
+in][p.~480]{butterfield2005cit}, and almost all the CIT studies that
+Butterfield et al.~reviewed from 1987 onwards relied on it
+\autocite*[p.~481]{butterfield2005cit}. Accuracy, in his view, ``can be
+deduced from the level of full, precise details given by the
+participant'' \autocite[p.~478]{butterfield2005cit}. Therefore, the
+probes asked for concrete detail, and confidence in dates was recorded
+rather than pressed.
+
+Of the later sections, Section C asked how the rules arrived.
+Participants who had used generative AI before the rules existed were
+also asked what they stopped, changed or kept doing, and later arrivals
+what they found in place. Section D asked about technical controls and
+about what happens to data before it goes into an AI tool, noting
+whether the answer was rule-shaped or case-shaped (Section 3.4). Section
+E asked whether a route upward existed and had been used and, where
+nothing went up, the participant's reason. Questions on change went only
+to those present before the rules, and tier-specific probes only when
+time allowed. The closing asked what had been missed and offered the
+summary check (Section 3.5).
+
+The English version was the master, and I conducted all interviews
+myself. The purpose statement, the incident menu, the four trace
+questions, the escalation and confidence probes, and the probes on use
+before the rules, on data before it enters an AI tool and on why nothing
+went up were fixed in both languages and read as written. In the four
+mixed interviews, the fixed items were read in English and the
+conversation moved between the two languages. Other probes were rendered
+live. The Mandarin wording was checked through the pilot only. It was
+not back-translated, and no second bilingual reader reviewed it.
+Translation of quotations is covered in Section 3.5.
+
+Two further procedures surrounded the interviews. First, the document
+call recorded version numbers and dates only, nothing was copied, and
+quotation required a separate permission (Section 3.6). Second, a
+contact summary followed within 24 hours (Section 3.4). In short, every
+participant met the same core sections in the same order, and the
+post-pilot changes shortened the interview without altering that core.
+However, some fixed probes were not asked in every interview. The probe
+on use before the rules (C1a) was not asked in three of the six analysed
+interviews, the probe on whether a one-off decision became a standing
+rule (B3a) in two, and Section E in one. Where a probe was not asked,
+the absence of an answer is not read as an absence of the practice.
+
+\hypertarget{analysis}{%
+\section{Analysis}\label{analysis}}
+
+The interview data were analysed with codebook thematic analysis. Braun
+and Clarke distinguish three families of thematic analysis. Codebook
+approaches ``use some kind of structured coding framework for developing
+and documenting the analysis'' and sit within a qualitative paradigm.
+Moreover, they do not usually treat ``consensus between coders and
+inter-rater reliability'' as measures of quality
+\autocite[p.~333]{braun2021onesize}. That label describes this study's
+procedure, which used a codebook written before the first interview,
+with definitions and inclusion and exclusion rules, and a theoretical
+frame chosen in advance. In contrast, reflexive thematic analysis
+involves ``no use of any coding framework''
+\autocite[p.~334]{braun2021onesize}, so claiming it would misdescribe
+what was done. One researcher coded all six analysed transcripts.
+Re-coding after an interval was a consistency check, not a reliability
+measure (Section 3.5).
+
+The codebook combined codes set in advance with codes added during
+coding. This is the hybrid approach in which
+\textcite[pp.~82--83]{fereday2006hybrid} pair a deductive template of
+codes with data-driven inductive coding. As in their procedure, each
+code carried a label, a definition and a description of ``how to know
+when the theme occurs'' \autocite[p.~85]{fereday2006hybrid}, which the
+codebook expresses as include and exclude rules. The a priori spine was
+the structural, procedural and relational typology of governance
+practices
+\autocites[p.~142]{tallon2013informationartifact}[p.~10]{responsibleaigovreview},
+defined in Section 2.6. In the codebook, it is worded as a practitioner
+meets each practice: who holds decision rights, how rules operate in
+documents and tools, and how they move between people. The three
+interview phases served as secondary seed codes. Sensemaking, the second
+lens in Section 2.6, served as a sensitising concept, the term used by
+\textcite[p.~7923]{balasooriya2026sensemaking}. Unlike in their study,
+however, it added no codes or themes. Instead, it guided the memos:
+which cues prompted an interpretation, which reading the participant
+judged plausible \autocite[p.~415]{weick2005organizing}, and with whom
+it was talked over. Everything specific to BI work was left to inductive
+codes, twelve of which were added during coding (see the codebook change
+log). In other words, the spine was a starting frame, not the themes.
+Before coding, I fixed a rule that no a priori code could be the answer
+to the research question. The reasons are that themes ``must be analytic
+outputs, not inputs'' \autocite[p.~342]{braun2021onesize}, and that
+reporting the sections of an interview schedule as themes is a
+recognised pitfall \autocite[p.~94]{braun2006thematic}.
+
+Case attributes were recorded alongside the codes. These attributes, one
+value per participant, were tier, sector, location, organisation size,
+interview language, whether the participant joined before or after their
+organisation's rules existed, and whether documents were available. In
+contrast, the features of each incident were coded rather than recorded
+as attributes. Codes captured the source of the working rule (document,
+ruling, colleague, tool block or own judgement) and the branch taken
+when a case was unclear (ask, act now, or consult peers only). They also
+captured how far anything travelled upward, what came back, and, where
+nothing went up, the participant's own reason. Furthermore, the loop
+that structures Chapter 2 ordered the memos. It runs from an unclear
+case to a fork, a ruling or own judgement, a working rule, and whether
+anything went up. It served as a sensitising lens rather than a set of
+codes, and departures from it were recorded as candidate findings.
+
+Before each interview, I wrote down what I already knew about the
+participant's generative AI use and their organisation's rules. Such
+knowledge therefore counted as data only if the participant raised it
+(Section 3.5). A contact summary followed within 24 hours and a
+familiarisation memo within 48 hours, familiarisation being the first
+phase in \textcite[p.~87]{braun2006thematic}. Each memo also recorded
+whether the account confirmed, contradicted or did not address the
+expectations set out in Chapter 2. This keeps the deductive side of the
+analysis visible rather than implicit. Transcripts were coded in
+ATLAS.ti 26.2 (desktop) under Aalto University's licence, with its
+built-in AI features turned off. An AI client, Claude Code (desktop)
+with the Claude Opus 5.5 model, was connected to the project through
+ATLAS.ti's local MCP server. It was used for three tasks: setting up the
+project, retrieving coded material, and writing proposals. The proposals
+were candidate codes and first drafts of the six case summaries, the
+four cross-case memos, and the descriptions of the themes and claims.
+Its proposals were written to memos only, and it applied no codes. In
+one exception, which I approved beforehand, it edited the comments of
+two codes. I checked every proposal against the coded transcripts,
+decided every code, and rewrote every summary, memo and theme
+description used in the thesis. Every change to the codebook was logged
+with its date and reason. Each case was analysed on its own first, and
+the cases were then compared (Section 3.1). Finally, a themes-by-cases
+table set the themes against the six cases (Table 4.3).
+
+For the planned depth case, a rule for reporting change over time was
+fixed before any interview, on 29 September and 6 October 2026. If two
+or fewer participants took part, change would be reported only as what
+those practitioners could and could not see of it, because the case
+would not support an account at the level of the organisation. With one
+participant in every organisation, I applied the same rule to all six
+analysed cases. In short, change is reported only as what each
+participant could and could not see of it.
+
+\hypertarget{trustworthiness-and-reflexivity}{%
+\section{Trustworthiness and
+reflexivity}\label{trustworthiness-and-reflexivity}}
+
+This study applies the four criteria that
+\textcite[p.~3]{nowell2017trustworthiness} carry into thematic analysis
+(credibility, transferability, dependability and confirmability) to the
+procedure described above, rather than asserting them in general. First,
+dependability and confirmability rest on an audit trail, which
+``provides readers with evidence of the decisions and choices made by
+the researcher'' \autocite[p.~3]{nowell2017trustworthiness}. Here, the
+trail is a version-controlled repository holding the dated design
+documents, the protocol versions and the codebook with its change log,
+together with the contact summaries and memos kept on Aalto OneDrive.
+
+One researcher coded all the data, so no inter-rater reliability was
+calculated. In codebook thematic analysis, such measures are not usually
+treated as markers of quality \autocite[p.~333]{braun2021onesize}.
+Instead, one consistency check was used. I re-coded all six analysed
+transcripts about one week after the first coding and compared the two
+codings, and no code was changed. This is not a reliability measure, and
+no second reader reviewed the coding. Likewise, the AI proposals
+described in Section 3.4 were not treated as a second coder or as a
+consistency check. \textcite[p.~91]{fereday2006hybrid}, who used a
+similar single-coder arrangement, note that it ``allowed for consistency
+in the method but failed to provide multiple perspectives''. The same
+limit applies here.
+
+Second, credibility was supported by offering each participant a short
+summary of what I had understood, so that misreadings could be
+corrected. All six participants in the analysed cases accepted the
+summary, and none returned corrections. Third, transferability concerns
+case-to-case transfer rather than generalisation to a population
+\autocite[p.~3]{nowell2017trustworthiness}. It therefore depends on
+describing each case well enough for a reader to judge fit. However, the
+anonymity commitments in Section 3.6 limit that description to sector,
+location, size and tier, a cost accepted for the participants'
+protection.
+
+The interviews were held in Mandarin, four of them mixed with English
+(Section 3.2). As a native speaker of Taiwanese Mandarin, I conducted
+all seven interviews myself. For each de-identified transcript, an AI
+tool produced a full draft English translation, which served only as a
+reading aid. Coding was done on the text in the language in which each
+passage was spoken. Every passage quoted in the thesis was checked
+against the original, and I decided its final English wording (Section
+3.6). \textcite[p.~164]{temple2004translation} hold that ``there is no
+neutral position from which to translate'', and that the
+researcher-translator role is ``inextricably bound also to the
+socio-cultural positioning of the researcher''
+\autocite*[p.~168]{temple2004translation}. Therefore, the English
+wording of each quotation is my interpretation.
+
+Participants were personal contacts, several of them former colleagues,
+and I share their background in BI and analytics work. Insider status
+can make participants ``more open with researchers''
+\autocite[p.~58]{dwyer2009insider}. However, it also brings assumptions
+about how rules work in organisations like theirs. Corbin Dwyer and
+Buckle argue that researchers ``can only ever occupy the space between''
+\autocite*[p.~61]{dwyer2009insider} and recommend ``disciplined
+bracketing'' \autocite*[p.~59]{dwyer2009insider}. My bracketing device
+was a memo written before each interview, recording what I already knew
+about the participant's generative AI use and their organisation's
+rules. Anything recorded there counted as data only if the participant
+raised it.
+
+\hypertarget{research-ethics-and-research-integrity}{%
+\section{Research ethics and research
+integrity}\label{research-ethics-and-research-integrity}}
+
+This section sets out how the study met the requirements of research
+ethics and research integrity. It covers three points: whether ethical
+review was needed, how participants gave consent and how their data were
+protected, and how the integrity of the work was maintained, including
+the use of AI tools.
+
+The study followed Aalto University's guidance on research ethics and
+research integrity, which rests on the Finnish code of conduct for
+research integrity drawn up by the Finnish National Board on Research
+Integrity (TENK) with the Finnish research community
+\autocite{tenk2023ri}. The code states that its good research practices
+also apply to bachelor's and master's studies and theses
+\autocite[p.~9]{tenk2023ri}. At Aalto, the Research Ethics Committee
+reviews non-medical research with human participants on request. The
+study was assessed against Aalto's criteria for when such review is
+needed. Participation was voluntary, all participants were adults, no
+special categories of personal data were collected and there was no
+intervention of any kind. Therefore, none of the criteria applied. At a
+supervision meeting on 6 October 2026, my supervisor confirmed that this
+master's thesis required neither ethical review nor prior approval, and
+that interviews could begin once each participant had given informed
+consent.
+
+Consent was obtained with my supervisor's consent template for interview
+studies, adapted to this study as one form that combined the information
+about the study with the consent itself. The form described the
+procedure, voluntary participation, confidentiality, the use of
+third-party and AI software, data retention, and risks and benefits.
+Participants consented either by signing the form or by replying to the
+email that sent it. All seven participants gave consent before their
+interview. As the student researcher, I was the controller of the
+personal data, and the legal basis for processing was consent.
+Furthermore, the form separated the conditions of taking part from six
+optional permissions, each answered yes or no: audio recording,
+anonymised quotation, viewing internal documents in a separate, optional
+call, quoting from those documents, checking a summary of the interview,
+and receiving a summary of the findings. Agreeing to a document being
+viewed did not imply agreeing to its quotation. In addition, a
+personal-capacity clause stated that participants spoke for themselves
+rather than for their employer and could skip any question covered by an
+agreement with it. Participants could withdraw up to four weeks after
+their interview. Employers were not approached.
+
+Interviews were recorded and transcribed in Microsoft Teams under my
+Aalto account. Recordings, transcripts, consent forms and memos were
+stored on Aalto OneDrive, and the key linking participant numbers to
+names was kept apart from everything else. Coding was done in a desktop
+ATLAS.ti project that was backed up to Aalto OneDrive. Only I had access
+to identifiable data, and my supervisor saw no identifiable data.
+Recordings and identifiable transcripts are to be deleted once the
+thesis is accepted. Anonymisation applied to both the person and the
+organisation. Organisations are described by sector, location and size
+band, and participants by tier. For example, cases are numbered
+independently of participant numbers. In addition, team names, product
+names and dates are generalised throughout.
+
+The use of AI tools was disclosed to participants in the consent form,
+and my supervisor agreed to it on the condition that only de-identified
+material was processed. Recordings were transcribed in Teams under my
+Aalto account and were not passed to any other software. Once names and
+other identifying details, such as colleagues, the organisation, teams
+and products, had been removed from a transcript, the de-identified text
+could be processed with third-party software, including AI tools. These
+tools were used to check the transcription, to draft a full English
+translation of each de-identified transcript, used as a reading aid, and
+to support the analysis. In the coding project, the same kind of tool
+was connected through ATLAS.ti's local MCP server to set up the project,
+retrieve coded material and write proposals to memos, including first
+drafts of the case summaries and cross-case memos (Section 3.4). The
+project held only de-identified transcripts, which I imported myself,
+and each session was recorded in the AI use log. The form also named the
+remaining risk that a third party could access data during processing.
+However, AI output was treated as a draft, not as a result. Every
+machine transcription or translation used in the thesis was checked
+against the recording, and every coding and interpretive decision was
+mine (Sections 3.4 and 3.5).
+
+Research integrity also covers the rest of the work. Every direct
+quotation and page number from the literature was checked against the
+source PDF, and AI tools used in the literature review are described in
+Section 3.7. Departures from the planned procedure, such as a smaller
+sample, are reported where they occur rather than smoothed over (Section
+3.2). To sum up, the study needed no ethical review, rested on informed
+and documented consent, and used AI tools openly and under the
+researcher's control.
+
+\hypertarget{how-the-literature-was-reviewed}{%
+\section{How the literature was
+reviewed}\label{how-the-literature-was-reviewed}}
+
+The corpus was built in five passes, and each pass was recorded in a
+search log kept in the thesis repository. The first pass (S1, July 2026)
+was a web-search compilation rather than a systematic database search,
+and its record is partial. The search log lists the databases and search
+strings planned at the end of that pass, not the searches actually run.
+Second, a verification pass (S2) resolved every identifier against
+publisher records, excluded three sources and restricted two to
+supporting use. Third, a snowball pass (S3) ranked the works cited
+across the compiled notes by how many notes cited them, and 14 of 15
+targets were kept. Finally, two targeted passes added the methods
+sources (S4) and six context and theory sources (S5). Only sources whose
+metadata had been checked against the PDF are cited, and preprints are
+cited only in a supporting role.
+
+The count reported in Section 2.6 comes from one screening question put
+to every governance source. The question asked what the source says
+about how governance is experienced, interpreted, resisted, worked
+around or ignored by the people doing analytical and technical work, as
+distinct from how it is designed. Each source received one verdict:
+substantive, partial or documented absence. Only data, first- or
+second-hand, on how staff received AI governance counted. In contrast,
+naming the gap or citing another study did not count. Every verdict was
+checked against the PDF. Methods sources were kept out of the count,
+since they would have returned absences for reasons unrelated to
+governance. Finally, the count is a range because one study of
+information governance reports users' behaviour only through executives'
+accounts.
+
+NotebookLM was used as a reading aid, answering structured queries on
+each PDF. Every quotation, page and metadata item was then checked
+against the PDF and corrected where wrong. For example, one source was
+excluded after its generated summary asserted metadata that the
+publisher record did not support. Claude (Anthropic) was used for
+planning, drafting support and verification. The use of AI tools on
+interview material is described separately, in Section 3.6.

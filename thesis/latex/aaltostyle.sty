@@ -1,0 +1,84 @@
+% aaltostyle.sty -- page layout and typography that follow the Aalto University
+% common thesis template (Word, 2026, ENG). Compile with XeLaTeX or LuaLaTeX.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{aaltostyle}[2026/12/16 Aalto thesis layout (from the Word template)]
+
+% ---------------------------------------------------------------- fonts
+% Word template: body text Georgia 12 pt, headings Arial (bold).
+% Fallbacks: Gelasio (metric-compatible with Georgia) and Liberation Sans
+% (metric-compatible with Arial), then TeX Gyre Termes / Heros (always on TeX Live and Overleaf).
+\RequirePackage{fontspec}
+% A font can be forced with \def\AaltoSerifFont{...} before \documentclass
+% (e.g. if a variable-font Gelasio is installed, which xdvipdfmx cannot embed).
+\ifdefined\AaltoSerifFont
+  \setmainfont{\AaltoSerifFont}
+\else
+  \IfFontExistsTF{Georgia}{\setmainfont{Georgia}}{%
+    \IfFontExistsTF{Gelasio}{\setmainfont{Gelasio}}{\setmainfont{TeX Gyre Termes}}}
+\fi
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{%
+  \IfFontExistsTF{Liberation Sans}{\setsansfont{Liberation Sans}}{\setsansfont{TeX Gyre Heros}}}
+
+% ---------------------------------------------------------------- page layout
+% Main matter in the Word template: A4, top 3.7 cm, bottom 3.0 cm, left/right 3.4 cm.
+\RequirePackage[a4paper,top=3.7cm,bottom=3.0cm,left=3.4cm,right=3.4cm,
+  headsep=0.6cm,footskip=1.25cm]{geometry}
+\RequirePackage{setspace}
+\setstretch{1.08}                 % Word "multiple 1.08" (line 259)
+\setlength{\parindent}{0.53cm}    % "Body text (indented)": first line 0.53 cm
+\setlength{\parskip}{0pt}
+% As in the template, the first paragraph after a heading is not indented
+% (standard LaTeX behaviour; do not load indentfirst).
+
+% page numbers: Arabic, centred in the footer, counted from the cover page
+\RequirePackage{fancyhdr}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}%
+  \renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+\pagestyle{plain}
+
+% ---------------------------------------------------------------- headings
+% Title 1 (numbered): Arial bold 16 pt, new page.  Title 2: 14 pt.  Title 3: 12 pt.
+\RequirePackage{titlesec}
+\titleformat{\chapter}[hang]{\sffamily\bfseries\fontsize{16}{19}\selectfont}{\thechapter}{0.8em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{12pt}
+\titleformat{\section}{\sffamily\bfseries\fontsize{14}{17}\selectfont}{\thesection}{0.8em}{}
+\titlespacing*{\section}{0pt}{18pt}{6pt}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{12}{15}\selectfont}{\thesubsection}{0.8em}{}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+
+% ---------------------------------------------------------------- table of contents
+\RequirePackage{tocloft}
+\renewcommand{\cfttoctitlefont}{\sffamily\bfseries\fontsize{16}{19}\selectfont}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforechapskip}{4pt}
+\renewcommand{\contentsname}{Table of contents}
+
+% unnumbered front-matter and back-matter chapters that still appear in the TOC
+\newcommand{\unnumberedchapter}[1]{\chapter*{#1}\addcontentsline{toc}{chapter}{#1}}
+
+% ---------------------------------------------------------------- tables, captions, quotes
+\RequirePackage{etoolbox}
+\RequirePackage{longtable,booktabs,array,calc}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+\AtBeginEnvironment{longtable}{\sffamily\fontsize{10}{12}\selectfont}
+% "Table 4.1. ..." lines from the markdown (caption style of the template: Arial)
+\newenvironment{tabcaption}{\par\addvspace{12pt}\noindent\sffamily\nopagebreak[4]}{\par\nopagebreak[4]}
+\newenvironment{tabnote}{\par\noindent\fontsize{10}{12}\selectfont\raggedright}{\par\addvspace{12pt}}
+% figures: image centred and caption below (caption style: Arial), kept on one page
+\newcommand{\figimagestart}{\par\addvspace{12pt}\noindent\begin{minipage}{\linewidth}\centering}
+\newcommand{\figimageend}{\par\vspace{6pt}}
+\newcommand{\figcaptionstart}{\raggedright\sffamily}
+\newcommand{\figcaptionend}{\par\end{minipage}\par\addvspace{12pt}}
+\newenvironment{rqitem}{\par\addvspace{3pt}\leftskip=1cm\noindent\raggedright}{\par\addvspace{3pt}}
+\renewenvironment{quote}{\par\addvspace{6pt}\begin{list}{}{\leftmargin=1cm\rightmargin=1cm
+  \listparindent=0pt\parsep=0pt\topsep=0pt}\item\relax}{\end{list}\par\addvspace{6pt}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% ---------------------------------------------------------------- links
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage{xurl}
+\endinput

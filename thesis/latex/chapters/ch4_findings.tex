@@ -1,0 +1,986 @@
+% Generated from chapters/ch*/ markdown by pandoc (do not edit by hand; regenerate instead)
+\hypertarget{findings}{%
+\chapter{Findings}\label{findings}}
+
+\hypertarget{introducing-the-six-analysed-cases}{%
+\section{Introducing the six analysed
+cases}\label{introducing-the-six-analysed-cases}}
+
+Seven practitioners were interviewed, and six cases are analysed: Cases
+1, 2, 3, 5, 6 and 7 (Table 3.1). Case 4 was interviewed but not
+analysed, because the role was not fully BI work and did not meet the
+inclusion criterion (Section 3.2). The case numbers were kept, and Case
+4 does not appear again in this chapter.
+
+The chapter has three parts. First, Section 4.2 follows each case on its
+own, from the arrival of the rules to what the participant could see of
+change. Second, Sections 4.3 to 4.5 each report one theme across the six
+cases. The themes are results of the analysis, not sections of the
+interview, and they are ordered by the research question that each one
+mainly answers: the main question and SQ1 (Section 4.3), SQ1 (Section
+4.4) and SQ2 (Section 4.5). Finally, Section 4.6 answers each question.
+
+Three conventions apply. First, counts are given as ``n of 6'' cases.
+They show spread across the six cases, not frequency in a population,
+since case research cannot answer ``how many'' questions (Section 3.1).
+Second, counts of incidents are named as such. Third, quotations are my
+English translations of the participants' words, marked with the case
+number (Section 3.5). Square brackets mark words that I replaced or
+added, for example names of tools or teams.
+
+Each participant chose incidents from a menu of three types: (i) a
+refused or restricted use, (ii) an output that could not be used as it
+was, and (iii) a use that got approved (Section 3.3). Case 1 gave one
+incident of type (i) and one of type (iii), and Case 2 two of type (i).
+In Case 3, a restricted use later became an approved one. Case 5 gave
+one incident of type (iii), one of type (ii), and a question about
+database access with no type. Case 6 described an adoption decided at
+the top, treated as type (iii). Case 7 gave one incident of type (ii)
+and two of type (i).
+
+\hypertarget{following-each-case-from-the-rule-to-the-response}{%
+\section{Following each case from the rule to the
+response}\label{following-each-case-from-the-rule-to-the-response}}
+
+This section follows each analysed case in the same order: how the rules
+arrived, the incident and the fork, the working rule and its source,
+whether anything went up, and what the participant could see of change.
+The account stays close to each case, and the cross-case themes follow
+in Sections 4.3 to 4.5.
+
+\hypertarget{case-1}{%
+\subsection{Case 1}\label{case-1}}
+
+\textbf{How the rules arrived.} The participant analyses system logs and
+works alongside engineering colleagues. The rules came in two forms. A
+short chat message from the infrastructure function to all staff
+announced a security update. The participant saw the policy document,
+with lists of approved and banned tools, only one or two months later.
+The participant understood the rules to mean three things: no secrets
+where the AI agent can read them, no database access for the agent, and
+only listed tools. Whether the agent could reach the log store was not
+defined. In daily work, people try many tools, which is acceptable, and
+then discuss them with the people who set the policy before production
+use.
+
+\textbf{The incident and the fork.} The participant gave two incidents.
+In incident (i), a colleague's agent skill had to act in the
+version-control tool. Because the access token could not enter the AI
+session, the team kept it in a local file that the agent read. The team
+chose this workaround without asking (act now). In incident (iii),
+manual log queries were slow. The participant found no connector for the
+log store and assumed that agent access was not possible (act now). Then
+an engineer colleague said that the agent could reach the log store
+through the company network (lateral).
+
+\textbf{The working rule and its source.} In incident (i), the working
+rule came from the announcement. The security update disallowed the
+local file, and an updated connector gave access, so the team moved to
+the connector. For this incident, the participant would know what to do
+next time. In incident (iii), the source was first the participant's own
+judgement and then a colleague who had a confirmation from IT. After
+that answer, the participant used the network route. The policy document
+was delivered and read, but it was not the source in either incident.
+
+\textbf{Anything up?} Incident (iii) went no further than a peer. For
+incident (i), the account does not say whether anything went up. The
+participant knew a direct route to the AI policy owner and the
+infrastructure function that did not pass through a supervisor. However,
+this route was not used in either incident.
+
+\textbf{What the participant could see of change.} The participant could
+see the security update and the updated connector. The participant also
+said that the rules were being rebuilt while the company grew. How the
+update was decided was not described.
+
+\hypertarget{case-2}{%
+\subsection{Case 2}\label{case-2}}
+
+\textbf{How the rules arrived.} The participant is an analyst who
+consolidates customer data in different formats into reports. The
+participant was in the first, small group of users of a company-managed
+AI assistant. The rules came through mandatory learning material with a
+quiz, through IT's replies to direct questions, and through advice at
+meetings. The participant understood them to mean no sensitive data in
+the AI tool and a question to IT when unsure. Permission for new AI
+functions was not defined, and the material did not name dashboards.
+
+\textbf{The incident and the fork.} The participant gave two incidents.
+In incident (i-a), agent mode was restricted to an internal data
+function, and the participant asked IT why (ask). In incident (i-b), the
+participant and peers built dashboards with a permitted design feature,
+and nobody objected at first (act now). According to the participant, IT
+did require a colleague's externally hosted dashboard to move into the
+IT-managed workspace. The participant described the line between the two
+branches: act first if the policy does not mention a use, and ask if it
+does.
+
+\textbf{The working rule and its source.} In incident (i-a), the source
+was IT's ruling. IT cited the risk of a data leak without detail and
+said that agents were not needed, so the participant uses other
+features. In incident (i-b), the participant's own judgement filled the
+gap in the learning material. One or two months later, IT advised at a
+meeting against personal dashboards and preferred central builds through
+managers, to avoid wasted compute and tokens. This advice became the
+working rule. The participant stopped updating the dashboard and went
+back to spreadsheets, and for dashboards would know what to do next
+time.
+
+\textbf{Anything up?} Incident (i-a) went to IT, a specialist function,
+and a no with a short explanation came back. In incident (i-b), nothing
+went up. The participant said that asking was not needed and that asking
+IT adds friction. At an internal AI session with an IT manager present,
+the participant also raised a concern about financial data, and nothing
+came back. The participant knew the routes: early on directly to IT, and
+later larger requests through the manager and director.
+
+\textbf{What the participant could see of change.} The participant saw
+access open from one or two users per team to all staff, with a new
+route for requests. The participant also saw the advice against personal
+dashboards and the design feature given by role. How IT decided, and
+what the group trainings contained, were not visible. The participant
+named the risk of a data leak or of accidental deletion as a reason for
+the rules. Compute cost as a reason rests on one passage.
+
+\hypertarget{case-3}{%
+\subsection{Case 3}\label{case-3}}
+
+\textbf{How the rules arrived.} The participant develops software and
+receives customer data only after it has been processed. One written
+rule existed and was repeated often: customer data must not go into the
+AI tool. For everything else, the participant was expected to use common
+sense and best judgement. New tools came with demonstrations, and
+whether to use them was each person's choice. What other data could go
+into the AI agent was not defined.
+
+\textbf{The incident and the fork.} During a change to an agentic coding
+tool, one sensitive project was excluded from the new tool by a decision
+above the participant. As a result, productivity fell noticeably and
+progress towards a general half-year goal slowed. When the person who
+had argued against the tool moved to another position, the team asked
+for its project to go through the same risk assessment that had opened
+the tool for other projects (ask).
+
+\textbf{The working rule and its source.} The source of the working rule
+was the ruling that excluded the project. The team worked on that
+project without the tool until it was opened. When asked about next
+time, the participant said that every new tool needs a risk assessment
+and a cost check. However, this was a prompted answer.
+
+\textbf{Anything up?} The team request reached management. After some
+weeks of risk assessment and discussion, management agreed, and the tool
+was opened for the project. In general, requests in Case 3 go to
+managers, who involve a risk assessment.
+
+\textbf{What the participant could see of change.} The participant saw
+the project open after the assessment. The participant also saw a
+connector from the issue tracker open, but only for a project without
+customer data, after tickets with customer data were moved elsewhere.
+Use spread because the tool was useful. The content of the risk
+assessment was not visible, and the manager meetings on vendor terms
+were known only by hearsay. The participant named three triggers: the
+person who moved position, earlier openings for other projects, and lost
+productivity.
+
+\hypertarget{case-5}{%
+\subsection{Case 5}\label{case-5}}
+
+\textbf{How the rules arrived.} The participant is a database engineer
+who works with long report workflows in a graphical BI workflow tool.
+The company bought an AI tool for all staff, and its agent can connect
+to internal databases. At the time of the first incident, there was no
+policy, and the company was open to exploring AI. Later, a limit on
+which models may be used was set to save tokens, and no activity was
+forbidden. There was no written rule on database access, on data leaks
+or on checks of AI output before production.
+
+\textbf{The incident and the fork.} The participant gave three
+incidents. In incident A, the team gave the AI tool a long legacy
+workflow and a known bug (act now). Although this used many tokens, the
+AI found the faulty step and proposed fixes that worked. In incident B,
+the participant asked the managers before giving the AI tool access to a
+database (ask). In incident C, the queries that the AI wrote were
+correct but sometimes slow. This was a question of output quality, so
+there was no fork.
+
+\textbf{The working rule and its source.} In incident A, the source was
+the participant's own judgement. Debugging time fell from about a week
+to about a day, and the AI became the team's first step in debugging. In
+incident B, the managers gave no ruling, and the source was the data
+team's practice. The participant gave access with the data team's
+configuration limits on access time, data range and overwriting. In
+incident C, the participant asked engineers and the manager, and the
+design was rewritten before production. The participant assumed that the
+infrastructure function had checked the bought tool.
+
+\textbf{Anything up?} In incident A, nothing went beyond the team, and
+the account gives no reason. In incident B, the question reached the
+data team, a specialist function. Nothing came back from the managers,
+while the data team explained its method. Incident C was not a question
+of permission. In general, the participant asks the data team when in
+doubt.
+
+\textbf{What the participant could see of change.} The participant saw
+the model limit arrive after a period with no rules, and the AI become
+the first step in debugging. The participant also took part in a
+discussion, with the manager and between two departments, about writing
+down a check of AI output. Who decided the model limit, whether the
+infrastructure function checked the tool, and the result of the
+discussion were not visible. The participant could not date these
+changes.
+
+\hypertarget{case-6}{%
+\subsection{Case 6}\label{case-6}}
+
+\textbf{How the rules arrived.} The participant produces written content
+from keyword analysis of web and search data. The rules came as basic
+security training: where files are stored, and that an AI agent reading
+e-mail must not click links or reply by itself. IT makes the connections
+and sets the model, and staff share an account with a token limit. The
+participant described an early stage with no clear policy. Rules on
+data, what IT blocks, and what data may go into the AI were not defined.
+
+\textbf{The incident and the fork.} The owner and managers decided to
+introduce AI agents. They tried the agents first, surveyed staff habits,
+chose an AI assistant and asked IT to connect the data sources.
+Therefore, there was no fork for the participant. Early outputs had
+typical AI flaws, such as empty phrasing, and the team spent much time
+adjusting the AI. After these adjustments, the AI writes the copy and a
+person does the final review.
+
+\textbf{The working rule and its source.} With no own fork, there is no
+source of a working rule for an incident. In daily use, IT's set-up and
+the security training appear to work as the rule. The participant put
+all data into the tool, because no clear policy forbade it, and only
+made sure that the AI did not send material out.
+
+\textbf{Anything up?} No own request went up. Adjustments to the agent
+work were solved inside the team. Staff reported a shortage of tokens
+and received a separate space, which was a request for resources rather
+than a question about a rule. For a tool that IT has not opened, the
+general route is to the manager and then to IT.
+
+\textbf{What the participant could see of change.} The participant saw
+the work move from manual compiling and writing to AI-written copy with
+a final human check. The participant also saw the move from another
+chatbot to the AI assistant, decided at the top, and the separate space
+after the token reports. What IT blocks and how the model was set were
+not visible. Section E of the interview was not asked in this case.
+
+\hypertarget{case-7}{%
+\subsection{Case 7}\label{case-7}}
+
+\textbf{How the rules arrived.} The participant works in a BI role and
+builds a year-end budget projection for departments. The company pays
+for a whitelisted external AI chatbot, and an internal AI agent connects
+to the in-house data platform. The rules came as a document with the
+whitelist, linked on the IT notice website, and later as e-mail notices
+and posts in a messaging group and on the intranet. The participant
+understood that external tools may be used only if whitelisted and that
+structured sensitive data needs approval at a set level. The scope of
+use was not defined. The company encouraged use, but the limits were
+unclear, and staff decided how to use AI and applied for resources
+themselves.
+
+\textbf{The incident and the fork.} The participant gave three
+incidents. In incident A, the internal agent summarised the budget
+projection into about a hundred points instead of a few key takeaways,
+without business judgement. This was a question of output quality, so
+there was no fork. In incident B, profit-and-loss data was confidential,
+so the participant first tested with mock data only. This was too slow,
+and the participant asked IT (ask). In incident C, the rules and
+permission controls for the internal agent were not yet strict at launch
+(act now).
+
+\textbf{The working rule and its source.} Incident A had no working
+rule, because no rule was in question. Instead, the participant added a
+manual column of remarks to feed reasons back into the final output. In
+incident B, the source was the whitelist and rules document that IT
+shared. After the whitelist check, the participant uploaded the data
+with no concern. In incident C, the source was the participant's own
+judgement, and the output was shared only with the participant's own
+department and manager. For next time, the participant said they would
+look at the notice website again, although this rests on one passage.
+
+\textbf{Anything up?} Incident B went to IT, a specialist function. What
+came back was an explanation in the form of an existing rules document,
+not a new rule. For incident C, the interview did not follow up this
+question. In general, the parent group decides what is opened, and a
+manager asks on behalf of staff. The participant knew this partly from
+others.
+
+\textbf{What the participant could see of change.} The rules document
+was new when the participant asked for it. The whitelist is updated from
+time to time, and e-mail notices came later. Permissions opened step by
+step, and an update group posts the results of other people's requests.
+How the parent group decides, and when use started in the company, were
+not visible.
+
+\hypertarget{working-rules-are-assembled-at-the-point-of-use}{%
+\section{Working rules are assembled at the point of
+use}\label{working-rules-are-assembled-at-the-point-of-use}}
+
+This section reports the first theme. The written rule that participants
+met was narrow, and the working rule that they acted on was put together
+at the point of use. It came from talk, from rulings on single cases,
+from technical set-ups and from the participant's own reading of gaps
+and signals. The theme holds in 6 of 6 cases. It mainly answers the main
+question, how practitioners encounter and interpret the rules, and the
+first part of SQ1. The section sets out four points in turn: the written
+rule, the source of the working rule, the fork, and the reading of gaps
+and signals.
+
+First, the written rule was narrow. In 5 of 6 cases (Cases 1, 2, 3, 6
+and 7), a written or formal rule existed. However, it took the form of
+tool lists (Case 1), learning or training material (Cases 2 and 6), a
+single rule on customer data (Case 3), or a whitelist rules document
+(Case 7). One participant described the limit of the written rule:
+``Customer data, this is stated in writing, there are reminders
+everywhere, but other things, it's, it's your own judgement.'' (Case 3).
+In the sixth case (Case 5), there was no rule at all at the time of the
+first incident, and a limit on models came only later. Thus, the uses
+that participants described mostly fell outside what the written rule
+defined.
+
+Second, the working rule came from other sources. Table 4.1 shows the
+source of the working rule in the 12 own incidents. The written document
+was the source in 1 of 6 cases (Case 7), and there only after the
+participant asked IT for it. In the other incidents, the working rule
+came from an announcement (Case 1), a colleague (Cases 1 and 5), a
+ruling (Cases 2 and 3), or the participant's own judgement (Cases 1, 2,
+5 and 7). In Case 1, the policy document was delivered and read, but it
+was not the source in either incident. In Case 6, there was no own fork.
+There, the IT set-up appears to work as the rule in daily use. The
+channels through which rules reached participants point the same way. In
+Case 1, a short chat message came first and the document one or two
+months later. In Case 2, the detail came through IT's replies and advice
+at meetings, and in Case 3 through reminders and demonstrations. In Case
+7, the participant found the rules document on the IT notice website
+only after asking.
+
+\begin{tabcaption}
+
+Table 4.1. Source of the working rule in the 12 own incidents
+
+\end{tabcaption}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Case · incident (type)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fork
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source of the working rule
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What the participant did next
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Next time
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 · token in the AI session (i) & act now & announcement & workaround,
+then the new connector & already know \\
+1 · agent and log store (iii) & act now, then lateral & own judgement,
+then colleague & used the network route & -- \\
+2 · agent mode (i-a) & ask & ruling & uses other features & -- \\
+2 · dashboards (i-b) & act now & own judgement; later, advice at a
+meeting & stopped the dashboard, back to spreadsheets & already know \\
+3 · sensitive project (i→iii) & ask (team request) & ruling & worked
+without the tool until it was opened & ask again (prompted) \\
+5 · A debugging (iii) & act now & own judgement & AI became the first
+step & not asked \\
+5 · B database access & ask & colleague (data team) & gave access with
+the data team's limits & not asked \\
+5 · C slow query (ii) & no fork & -- & rewrote the design after the
+manager's advice & -- \\
+6 · top-down adoption (iii) & no fork & -- & AI writes, a person does
+the final check & not asked \\
+7 · A summary (ii) & no fork & -- & added a manual remark column & -- \\
+7 · B confidential data (i) & ask & document (from IT) & uploaded data
+after the whitelist check & already know (one passage) \\
+7 · C sharing output (i) & act now & own judgement & kept the output
+inside the department & -- \\
+\end{longtable}
+
+\begin{tabnote}
+
+Note. Forks: act now in 5 incidents in 4 of 6 cases; ask in 4 incidents
+in 4 of 6 cases; lateral in 1 incident (after act now); no fork in 3
+incidents in 3 of 6 cases. Sources: own judgement 4, ruling 2, colleague
+2, announcement 1, document 1 (Case 1 (iii) is counted twice). ``Not
+asked'': the probe on next time (B3a) was not asked in Cases 5 and 6.
+``--'': not addressed or not applicable.
+
+\end{tabnote}
+
+Third, the branch taken at the fork decided which kind of rule the
+participant met. When participants acted now, the source was their own
+judgement in 4 of 5 act-now incidents (Cases 1, 2, 5 and 7). The fifth,
+Case 1 (i), followed an announcement. In contrast, when participants
+asked, the source was a ruling, a colleague or a document in 4 of 4 ask
+incidents (Cases 2, 3, 5 and 7). Case 2 shows both branches in one case.
+In incident (i-a), the participant asked IT about agent mode and met a
+ruling. In incident (i-b), the participant built dashboards with a
+permitted feature that the learning material did not mention, so the
+working rule was the participant's own reading. The participant drew the
+line in this way: act first when the policy does not mention a use, and
+ask when it does. Therefore, the same person met an external ruling on
+one use and their own judgement on another.
+
+Participants also talked their readings over with others, and the people
+they turned to differed by case. The participant in Case 1 turned to an
+engineer peer, and in Case 2 to IT and to the peers who tried the design
+feature together. In Case 3, the team asked together and the request
+went on to management. In Case 5, the participant talked with the
+managers, the data team and engineers. In Case 7, the participant asked
+IT about the whitelist, but there was nobody to ask about the risk of a
+particular use case, so people judged that risk themselves. Moreover,
+participants often acted before a reading was settled. Case 2 built
+dashboards before IT gave any advice, the team in Case 5 used the AI for
+debugging with no rule in place, and Case 7 tested with mock data while
+still unsure.
+
+Finally, where the rules were silent, participants read the silence as a
+rule. This happened in 5 of 6 cases. In four cases (Cases 2, 3, 6 and
+7), silence was read as permission. In two cases (Cases 1 and 7), it was
+read as a ban, so Case 7 shows both directions. In Case 1, for example,
+the participant looked for a way to give the AI agent access to the log
+store:
+
+\begin{quote}
+At the time I did initially want to try, but I didn't succeed, because
+my first thought was that it should go through {[}a connector{]}, like
+{[}the issue tracker{]} or {[}the wiki tool{]}, I guess, but I searched
+all around and didn't find {[}a connector{]} for {[}the log store{]}, so
+I assumed by default it wouldn't work. \ldots{} (Case 1)
+\end{quote}
+
+An engineer colleague later showed that the agent could reach the log
+store through the company network. Case 6 read the silence the other
+way. In the one passage on this point, the participant described what
+goes into the AI tool:
+
+\begin{quote}
+I don't manage it. I only make sure it doesn't send my stuff out,
+because the company actually has no very clear policy saying you can't
+put maybe revenue in, so actually we don't process it, we don't manage
+this part, that is, we put everything in, but we make sure it isn't sent
+out at random. (Case 6)
+\end{quote}
+
+Besides silence, participants read tools and set-ups as signals. In 4 of
+6 cases (Cases 2, 3, 5 and 7), a bought, IT-managed or whitelisted tool
+was read as safe. For example, the participant in Case 5 assumed that
+the infrastructure function had checked the bought tool, and in Case 2
+uploads seemed acceptable as long as IT made no contact. In Case 3, the
+participant had heard that managers check the vendor's terms, and in
+Case 7 the participant uploaded data with no concern once the tool was
+on the whitelist. In 3 of 6 cases (Cases 1, 6 and 7), a technical
+enablement was read as showing what was allowed. Such enablements were a
+connector, a network route, an administrator-set permission or a model
+set by IT.
+
+The pattern varied by incident type. In the restricted-use incidents
+(Cases 1, 2 and 3, and Case 7 B and C), the rule arrived as a ruling, an
+announcement, or a document that the participant asked for. In contrast,
+in the approved-use and top-down cases (Cases 5 and 6), participants met
+the rules mainly as resource limits. These were a limit on models in
+Case 5 and a token limit in Case 6.
+
+Two cases are counter-cases on single points. Case 7 is the only case in
+which a document was the source of the working rule. However, the
+document came as an answer to a question, not as a delivery. The
+participant found the whitelist and the rules only after mock data
+proved too slow and IT was asked (Section 4.5). Case 5 had no rule at
+the time of use, so there was no gap to read, and the participant met a
+rule only after use had begun. In one passage, the participant in Case 5
+also read the bought tool as less safe than the managers did.
+
+In 0 of 6 cases was a tool block the source of the working rule. The
+tool and access settings that participants named were read as enabling,
+or as limits drawn by how much harm a use could do (Section 4.4), not as
+blocks. To sum up, participants met a narrow written rule and assembled
+the working rule where they used the tool, and the branch at the fork
+decided which source they met.
+
+\hypertarget{rules-shape-the-form-of-use-rather-than-stop-it}{%
+\section{Rules shape the form of use rather than stop
+it}\label{rules-shape-the-form-of-use-rather-than-stop-it}}
+
+This section reports the third theme. When a rule met a use, the use was
+narrowed, moved to an approved route, or kept inside a boundary, rather
+than stopped. Openings came one case at a time, and no use continued
+against a ruling that the participant knew. The central idea holds in 5
+of 6 cases (Cases 1, 2, 3, 5 and 7), and Case 6 is the counter-case. The
+theme mainly answers SQ1, what happens when practitioners use GenAI and
+how the rules shape what they do next. The section sets out the pattern,
+where the boundaries lay, the variation by incident type, the
+counter-cases, and what the data cannot show.
+
+In 4 of 6 cases (Cases 1, 2, 3 and 7), a restriction led to a narrower
+or an approved use rather than a full stop. In Case 1, the local token
+file was disallowed, and the team moved to the updated connector. In
+Case 3, the team worked without the tool on the sensitive project until
+the project was opened. In Case 7, confidential data was uploaded only
+after the whitelist check. Case 2 shows the narrowing most clearly.
+After IT advised at a meeting against personal dashboards, the
+participant said:
+
+\begin{quote}
+This dashboard, at that time I felt that if I could build some
+dashboards according to my own needs, this would help me a lot. And now,
+because they don't recommend I use it, I, I haven't kept updating it,
+and I don't make dashboards any more. I probably mostly look in {[}the
+spreadsheet program{]} myself, and pull a table myself or something like
+that, I guess? \ldots{} (Case 2)
+\end{quote}
+
+The advice was a recommendation, and the dashboard feature was still
+available. However, the participant moved the work back to spreadsheets.
+In incident (i-a) of the same case, the refusal of agent mode did not
+end the use of the assistant either, since the participant turned to its
+other features. Case 5 fits the central idea in a different way. There
+was no restriction to narrow, but the participant gave the AI tool
+database access only inside the data team's configuration limits on
+access time, data range and overwriting.
+
+Two further points concern where the boundaries lay. First, openings
+came one case at a time in 4 of 6 cases (Cases 2, 3, 6 and 7). Access
+opened to all staff in Case 2, a project opened after a risk assessment
+in Case 3, a separate space was given after token reports in Case 6, and
+permissions opened step by step in Case 7. Second, limits drawn by how
+much harm a use could do appeared in 6 of 6 cases. For example, agent
+mode was restricted as a whole type of tool in Case 2, and in Case 3 a
+connector was opened only for a project without customer data.
+Similarly, secrets had to stay where the agent could not read them in
+Case 1, an agent reading e-mail must not click links or reply by itself
+in Case 6, and structured sensitive data needed approval at a set level
+in Case 7. These boundaries were talked over with managers, with IT and
+other specialist functions, or at meetings. Limits with a cost reason
+appeared in 3 of 6 cases (Cases 2, 5 and 6), but in two of them this
+rests on a single passage, so the point is tentative. In Case 5, for
+instance, the participant described the only rule that came after a
+period with no rules:
+
+\begin{quote}
+\ldots{} As for policy changes, I think, I should say, our company is
+fairly loose. At first the company had no rules at all, but later it
+only set a limit, we, I should say, to save tokens, so it only ruled
+which models you can't use? It didn't say we were forbidden to do
+anything. (Case 5)
+\end{quote}
+
+The pattern varied by incident type. In the restricted-use incidents
+(i), the use was narrowed or moved, as shown above. In the
+output-quality incidents (ii), no rule was in question and there was no
+fork. Instead, the next step was a human check or a redesign. In Case 7
+A, the agent's summary listed about a hundred points without business
+judgement, so the participant added a manual column of remarks to feed
+reasons back into the final output. In Case 5 C, the AI-written queries
+were correct but slow:
+
+\begin{quote}
+Oh yes, and I think although it can read the DB, it also knows what
+tables tables we have, what concepts are in between, but on the,
+business, that is, the domain part, it actually doesn't understand that
+much, \ldots{} now because this query has some performance problems, so
+I went again to discuss it with other teams or my {[}manager{]}, and the
+{[}manager{]} may directly give me a suggestion, because {[}they are{]}
+the person who understands best, {[}they know{]} how our data flow
+itself works, and what relates to what, so maybe I can, say, not take
+table A but take table B directly, to optimise performance. These things
+can only be found by asking; it's not really something AI can read out
+by itself from table to table. And it was really after asking this that
+we rewrote the whole architecture, and only then could it finally go to
+production. (Case 5)
+\end{quote}
+
+Human judgement placed against AI output appears in 3 of 6 cases (Cases
+5, 6 and 7). In these two incidents at least, a person's judgement, not
+a rule, settled the output problem. In the approved-use incident in Case
+5 (A), no rule narrowed the use, and the AI became the team's first step
+in debugging. In the adoption in Case 6, the team spent much time
+adjusting the AI's early output, and a person still does the final
+check.
+
+Three cases or incidents run against the pattern. First, Case 6 had no
+own fork, because the owner and managers tried the agents, surveyed
+staff habits, chose the tool and asked IT to connect it. Since no rule
+met an own use, nothing was narrowed or moved, and the rules acted only
+as a set-up and a token limit. Case 6 fits only the two further points:
+an opening given case by case and a limit drawn by harm. Second, Case 1
+(i) is the only workaround that began after a rule existed, and it ended
+when the rule was updated and the new connector arrived. Third, in Case
+7 C the participant kept the output of the internal agent inside the
+department. This rests on one passage, with no follow-up questions:
+
+\begin{quote}
+\ldots{} I think in {[}the internal AI tool's{]} usage rules, because
+when it first launched it actually wasn't very strict, so in effect we
+could only give it to, for example, I gave it to our department and my
+supervisor, but I didn't dare share it with other departments, because I
+couldn't know how it would do permission control, that is, at that time
+{[}the internal AI tool{]} hadn't reached that stage yet. \ldots{}
+Because budget things are by nature quite sensitive for other
+departments, you can't let department A know how much budget department
+B gets, and what things they do and so on, so there are some permission
+settings. \ldots{} (Case 7)
+\end{quote}
+
+Here the participant acted without asking, but set a tighter boundary
+than the rules did at the time.
+
+In 0 of 12 incidents did use continue against a ruling that the
+participant already knew. Where a tool could not yet be used as wanted,
+participants changed the data or waited rather than use another route.
+For example, in Case 7 B, the participant tested with mock data until
+the whitelist check. In Case 3, the team worked without the tool, and
+the participant said they never used an unapproved tool on the company
+computer. What the participant would do next time is known in 4 of 12
+incidents, and the probe on next time was not asked in 2 of 6 cases
+(Cases 5 and 6). In addition, the probe on use before the rules was not
+asked in 3 of 6 cases. Therefore, the data cannot show whether a
+narrowed form of use became a habit. In short, the rules mostly changed
+how, where and with what data GenAI was used, not whether it was used,
+which is the main part of the answer to SQ1.
+
+\hypertarget{requests-stop-at-the-function-that-holds-the-rules-and-decisions-stay-out-of-view}{%
+\section{Requests stop at the function that holds the rules, and
+decisions stay out of
+view}\label{requests-stop-at-the-function-that-holds-the-rules-and-decisions-stay-out-of-view}}
+
+This section reports the second theme. Requests and concerns went up to
+the function that held the rules and stopped there, and an existing
+rule, not a new one, came back. Of change, participants saw the result
+but not the decision. The theme has two parts with different counts.
+Decisions stayed out of view in 6 of 6 cases. Requests stopped and
+returned an existing rule in 5 of 6 cases, and Case 3 is the
+counter-case. The theme mainly answers SQ2, whether requests or concerns
+travel upward and what comes back. The section first follows requests
+upward, then what came back, and then what participants could see of
+change.
+
+All six participants knew a route upward. For example, the participant
+in Case 1 could go directly to the AI policy owner, Case 2 sent larger
+requests through the manager and director, and in Case 6 the route ran
+through the manager to IT. In Case 3, requests went to managers, who
+involved a risk assessment, and in Case 5 questions were settled case by
+case with the data team. In Case 7, a manager asks and the parent group
+decides. Knowing a route, however, did not mean using it. An own request
+or concern went past a peer in only 4 of 6 cases (Cases 2, 3, 5 and 7).
+It stopped at a specialist function in 3 of 6 cases (Cases 2, 5 and 7)
+and at management in 1 of 6 cases (Case 3). In 0 of 6 cases did an own
+request reach a rule owner (Figure 4.1). In Case 2, the participant
+asked IT why agents were not allowed:
+
+\begin{quote}
+\ldots{} I went and asked IT, I said why can't we use AI agents, because
+I think if I could delegate some of my more repetitive work to an agent,
+I think it could improve efficiency. And our IT's reply still leaned
+towards feeling that there's a higher risk of data leakage, I guess, but
+they didn't explain in detail whether there is any method to ensure this
+information won't leak, so that everyone can use it. So their attitude
+was fairly tough, \ldots{} (Case 2)
+\end{quote}
+
+\figimagestart
+
+\includegraphics[width=1\textwidth,height=\textheight]{figures/fig4_1_upward_route.png}\\
+
+\figimageend
+
+\figcaptionstart
+
+Figure 4.1. How far own requests and concerns travelled (number of
+analysed cases; see Table 4.2)
+
+\figcaptionend
+
+Table 4.2 sets out what came back. Across the own incidents and
+concerns, an explanation came back three times, a yes or a no twice,
+nothing twice, and a new rule never. Two items count twice. In Case 2,
+IT's reply was both a no and an explanation. In Case 5 (B), nothing came
+back from the managers, while the data team explained its method. In
+Case 3, management's yes opened the tool, which is discussed with the
+counter-cases below. In Case 2, a concern about financial data, raised
+at an internal AI session with an IT manager present, received no
+answer. In Case 7, the answer was a rules document that already existed:
+
+\begin{quote}
+\ldots{} Then later, because I felt {[}using mock data{]} was really too
+much trouble, and it also didn't fit my needs, I went to ask IT. And
+because IT is the one that connects with {[}the decision-makers above
+IT{]}, in our company, so, IT actually knew more about these rules. And
+later they shared with me a whitelist, I should say a complete set of
+rules, and it mentioned which software we have contracts with, ensuring
+the data will definitely not leak out, and so on. And only to things on
+that whitelist can you upload this information, \ldots{} (Case 7)
+\end{quote}
+
+\begin{tabcaption}
+
+Table 4.2. Own incidents and concerns: how far they went and what came
+back
+
+\end{tabcaption}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Case · incident or concern
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Furthest point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What came back
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Own reason if nothing went up
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 · token (i) & not addressed & -- & -- \\
+1 · agent and log store (iii) & peer & not counted (below manager) &
+-- \\
+2 · agent mode (i-a) & specialist function (IT) & a no, with a short
+explanation & -- \\
+2 · dashboards (i-b) & none & -- & not needed; asking IT adds
+friction \\
+2 · own concern about financial data & specialist function (IT manager
+at a session) & nothing & -- \\
+3 · sensitive project & management & a yes; the tool was opened & -- \\
+5 · A debugging (iii) & none & -- & not given \\
+5 · B database access & specialist function (data team) & nothing from
+managers; an explanation from the data team & -- \\
+5 · C, 6, 7 · A & not applicable (output quality, or no own fork) & -- &
+-- \\
+7 · B confidential data & specialist function (IT) & an explanation: an
+existing rules document & -- \\
+7 · C sharing output & not addressed & -- & -- \\
+\end{longtable}
+
+\begin{tabnote}
+
+Note. Furthest point: none 2, peer 1, management 1, specialist function
+4, rule owner 0. What came back: explanation 3, yes or no 2, nothing 2,
+new rule 0. A route upward was known in 6 of 6 cases. ``--'': not
+addressed or not applicable.
+
+\end{tabnote}
+
+The places where requests stopped match where participants saw decision
+rights. In Case 2, IT held them, with the manager and director as the
+route for larger requests. In Case 3, they sat with managers and
+management, and in Case 5 the data team in effect set the limits for
+database access. In Case 6, the owner and managers chose the tool and IT
+made the connections. In Case 7, the parent group decides what is
+opened, and IT is the link to it. Only in Case 1 did the participant
+name the AI policy owner directly, together with the infrastructure
+function. Thus, in 6 of 6 cases, IT, a specialist function, management
+or a colleague stood between the participant and the rules.
+
+Concerns that participants passed upward on their own were rare. In Case
+2, the question about financial data received no answer. In Case 5, a
+discussion about writing down a check of AI output was going on with the
+manager and between two departments, but its result was not visible to
+the participant. Not counted as upward requests are the Case 6 token
+report, which was a request for resources, and a Case 3 account of a
+manager noticing a colleague's new tool at a meeting, which was
+detection rather than a request.
+
+Nothing went up in two incidents (Case 2 dashboards and Case 5 A). In
+Case 5 A, the team simply adopted the AI as its first step in debugging.
+Only one own reason was given for keeping a use below the route upward.
+In Case 2, asking was not needed, and asking IT adds friction that
+lowers the drive to try a new tool. This suggests that asking may have a
+cost that keeps some uses away from the route upward, but the point
+rests on one passage in one case.
+
+Of change, participants saw the result but not the decision, in 6 of 6
+cases. They could see an opening, a new limit, a notice or advice, but
+not how IT, management or the parent group decided. For example, the
+participant in Case 2 could not see how IT decided or what the group
+trainings contained, and the participant in Case 5 could not see who
+decided the model limit. The visible changes went in both directions:
+openings in 4 of 6 cases (Cases 2, 3, 6 and 7) and limits in 3 of 6
+cases (Cases 1, 2 and 5), with both in Case 2. In 3 of 6 cases (Cases 1,
+2 and 3), a work practice changed after a rule changed. The workaround
+in Case 1 gave way to the new connector, the dashboards in Case 2 gave
+way to spreadsheets, and the team in Case 3 moved to the tool once its
+project was opened. Participants named different triggers for these
+changes: risk of a data leak (Case 2), cost or tokens (Cases 2, 5 and
+6), lost productivity, a person who moved position and earlier openings
+(Case 3), and other people's requests (Case 7). In Case 1, the change
+came as a short notice, and the decision behind it was not described:
+
+\begin{quote}
+Actually, at the time, the announcement was just our {[}the
+infrastructure team{]} tagging everyone on {[}the chat tool{]}. \ldots{}
+But later, it was only a month or two later that I saw that there
+actually was this official, I mean, an actual policy document regulating
+this, but when we communicated it at the start, it was just done in a
+more natural way, I mean, just written in a {[}the chat tool{]} message.
+(Case 1)
+\end{quote}
+
+The pattern varied by incident type. Every request that went up came
+from a restricted-use incident (i) or from Case 5 B: agent mode in Case
+2, the sensitive project in Case 3 and confidential data in Case 7. In
+contrast, nothing went up from the output-quality incidents (ii) or from
+the adoption case (iii).
+
+Three cases run against parts of the theme. First, Case 3 is the only
+case in which a request changed practice. A team request, a risk
+assessment and earlier openings for other projects led to a yes, and the
+tool was opened:
+
+\begin{quote}
+\ldots{} Not not being allowed to use it, the work would go quite
+slowly, I guess. And it happened that the person above who first argued
+that we shouldn't use it happened to move to another position, and our
+team went together and said we felt this thing should also be OK, should
+be very practical, but\ldots\ldots{} but as long as we feel the risk
+assessment is done well, it should be possible to consider using it,
+because we had other projects that also started using that new tool, and
+after they went through this risk assessment process, it was opened for
+their use, so we felt our project should be able to follow the same
+approach. And later, indeed, it took a few weeks of risk assessment, and
+after the assessment, later on, management also felt it should be OK,
+and we also expressed our needs, and later they said fine, it can all be
+opened for use. (Case 3)
+\end{quote}
+
+Even here, the participant knew that an assessment took place but not
+what it contained. Second, in Case 1 a direct route to the policy owner
+was known but not used. In incident (iii), an engineer colleague's
+answer settled the question, so the route upward was not needed. Third,
+Case 7 is the only case with a standing channel that reports change,
+through a notice site, e-mails and an update group that posts the
+results of other people's requests. This may make more of the change
+visible, although it rests on one case, and even there the participant
+could not see how the parent group decides.
+
+In 0 of 6 cases did a participant describe how a rule decision was made.
+In Case 6, Section E of the interview was not asked, and change was
+visible only as an adoption decided at the top. What IT blocks in Case
+6, and how the model was set, also stayed out of view. Dating was
+approximate in three cases (Cases 1, 2 and 3), and in two cases (Cases 5
+and 6) the participants could not date the changes. Therefore, the
+accounts show changes as participants met them, not when or how the
+rules were decided. In short, the answer to SQ2 is that requests stopped
+at the function holding the rules, no new rule came back, and the
+decisions behind change stayed out of view.
+
+\hypertarget{answering-the-research-questions}{%
+\section{Answering the research
+questions}\label{answering-the-research-questions}}
+
+The main question asked how BI practitioners encounter, interpret and
+act on their organisation's rules for generative AI use. Participants
+met a narrow written rule and assembled the working rule at the point of
+use, from talk, rulings, set-ups and their own reading of gaps and
+signals (Section 4.3).
+
+SQ1 asked what happens when they use GenAI and how the rules shape what
+they do next. The branch taken at the fork decided which rule they met,
+and rules mostly narrowed, moved or bounded the use rather than stopping
+it (Sections 4.3 and 4.4).
+
+SQ2 asked whether requests or concerns travel upward and what comes
+back. They stopped at the function that held the rules, no new rule came
+back, and participants saw the results of change but not the decisions
+(Section 4.5).
+
+Figure 4.2 places these answers on the path that Chapter 2 followed
+(Figure 2.1).
+
+\figimagestart
+
+\includegraphics[width=1\textwidth,height=\textheight]{figures/fig4_2_findings_path.png}\\
+
+\figimageend
+
+\figcaptionstart
+
+Figure 4.2. The path of a rule in the six analysed cases (Sections 4.3
+to 4.5)
+
+\figcaptionend
+
+One question stays open. Whether use before the rules continued as a
+habit could not be traced, because the probe was not asked in 3 of 6
+cases and the other three reported no such use. Table 4.3 shows which
+cases support each theme and which run against it. Chapter 5 discusses
+these findings against the literature.
+
+\begin{tabcaption}
+
+Table 4.3. Themes and cases
+
+\end{tabcaption}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1250}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Theme
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 2
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 3
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 5
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 6
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Case 7
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+n of 6
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 Working rules are assembled at the point of use & yes & yes & yes &
+yes (counter on one point) & yes & yes (counter on one point) & 6 \\
+2a Decisions stay out of view & yes & yes & yes & yes & yes & yes
+(counter on one point) & 6 \\
+2b Requests stop and return an existing rule & yes (counter on one
+point) & yes & counter-case & yes & yes (general route only) & yes &
+5 \\
+3 Rules shape the form of use rather than stop it & yes (counter on one
+point) & yes & yes & yes & counter-case & yes (counter on one point) &
+5 \\
+\end{longtable}
+
+\begin{tabnote}
+
+Note. ``Counter on one point'': the case supports the theme but runs
+against one part of it (named in Sections 4.3 to 4.5). ``Counter-case'':
+the case does not fit the central idea of the theme. ``General route
+only'': no own request went up in Case 6, and the case fits through the
+route that the participant described for requests in general (Section
+4.5).
+
+\end{tabnote}
