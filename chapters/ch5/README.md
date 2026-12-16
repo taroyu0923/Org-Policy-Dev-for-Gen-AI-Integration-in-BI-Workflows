@@ -17,7 +17,7 @@ Words: prose only (no headings, tables, table notes or comments); "excl. citatio
 ## Open items
 
 - **1.6 point 3 kept unchanged (Albert, Dec 16):** it is an expectation stated before the data. 5.5 ¶2 reports it as partly supported (procedural and relational practices visible; who decides visible, how decisions were made not). `[CHECK]` removed. Plan v3 §4 proposal for 1.6 not applied.
-- **5.2 length:** 949 words, 14 over the ±10% ceiling (935) after fix D. Waiting for Albert: accept or trim.
+- **5.2 length:** 949 words, 14 over the ±10% ceiling (935) after fix D; accepted by Albert Dec 16.
 - `lee2024questionbank` p. 8 not used (page not checked); 5.4 ¶4 rests on Section 2.1 and Birkstedt p. 138 instead.
 
 ## Conventions and checks (Dec 16)
