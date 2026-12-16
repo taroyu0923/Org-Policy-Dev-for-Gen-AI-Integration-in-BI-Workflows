@@ -1,70 +1,87 @@
-# Sub-agent prompt — Chapter 4 (findings)
+# Sub-agent prompt — Chapter 4 (findings), v2
 
-**Created:** Nov 30, 2026 (orchestration session). Model: Opus.
-**Run only when:** (1) Albert has approved `planning/ch4_outline_draft_2026-11-30.md`;
-(2) Albert has written the seven de-identified case summaries (template
-`analysis/templates/case_summary_template.md`); (3) Albert has chosen the quotes he
-wants and decided their final English himself.
-**AI use log:** this run processes de-identified interview material. Albert logs one row
-(purpose: analysis support — drafting from case summaries).
+**Created:** Nov 30, 2026; **rewritten Dec 16, 2026** for the approved plan `planning/ch4_plan_2026-12-16.md` (6 analysed cases, three themes). Model: **Claude Opus 5.5**.
+**Before you run:** export memo 10 (`Quote list – Ch4`) from ATLAS.ti to a file on Aalto OneDrive (not the repo) and write its path below. Log one AI-use-log row (purpose: analysis support — drafting Ch4 from memos).
 
 ```
-Task: draft Chapter 4 (findings) of my master's thesis from my approved outline and my
-de-identified case summaries. Gate 1: paragraph plan → STOP for my approval.
-Gate 2: draft one section at a time → STOP after each.
+Task: draft Chapter 4 (findings) of my master's thesis from my approved plan and my
+de-identified analysis memos. Gate 1: paragraph plan → STOP for my approval. Gate 2: draft
+all sections in one pass, then STOP. Gate 3: checks. I want to finish today: keep each
+report short.
 
-Folders (request access once if not connected):
+Folders (request access once if not connected; device shell mounts them under $HOME/mnt/):
 - Repo: D:\Master\Org-Policy-Dev-for-Gen-AI-Integration-in-BI-Workflows
-- Case summaries (de-identified, on my OneDrive): [FILL: folder path]
-Do not connect or open any transcript, translation, recording or the participant key.
-If a case summary contains a name, an organisation, a team, an internal product, a
-place below country level or an exact date, STOP and report the file and line number
-only. Do not repeat the identifier.
-
-Talk with me in ASD-STE100 Simplified Technical English. Thesis prose follows
-planning/writing_style_albert.md.
-
-HARD RULES
-- Write only what the case summaries and my quote list support. Never invent a finding,
-  a count or a quote. Where support is missing, write [PENDING: coding] or [CHECK: …].
-- Cases are Case 1–7 (Table 3.1). Never write participant numbers or anything that
-  links a case to a participant. Describe organisations only by sector, location and
-  size band.
-- Quotes: use only quotes from my quote list (file: [FILL: path]), in the English I
-  approved, with the case number. No quote from the draft translations.
-- Codebook thematic analysis: themes are analytic outputs; never "emerged". Do not
-  report interview sections as themes. No a priori code is the answer to the RQ.
-- Change over time: report only what each participant could and could not see of it
-  (3.4 ¶5). No evolution section.
-- No literature discussion in Chapter 4 (that is Chapter 5). At most a pointer
-  "(Section 2.x)" where a finding meets an open question from Chapter 2.
-- Edit in place with python read-modify-write; new files with CRLF; git
-  --no-optional-locks; never commit or push.
+- Quote list (my checked English; OneDrive): [FILL: folder path of the exported memo 10]
+Do not open any transcript, translation, recording, interviews/ folder, ATLAS.ti project,
+or the participant key. Talk with me in ASD-STE100 Simplified Technical English. Thesis
+prose follows planning/writing_style_albert.md.
 
 READ FIRST
-1. planning/ch4_outline_draft_2026-11-30.md (approved version) and
-   planning/analysis_plan_2026-11-30.md
-2. chapters/ch3/3.1, 3.2 (Table 3.1), 3.4 (to keep the method and the findings consistent)
-3. chapters/ch1/1.4 (RQ v2.1, fixed wording)
-4. analysis/templates/codebook_v0.md and the ATLAS.ti import file (code names)
-5. planning/writing_style_albert.md
-6. The seven case summaries and my quote list
+1. planning/ch4_plan_2026-12-16.md (APPROVED; structure, words, decisions) — the plan wins
+   over any older file.
+2. analysis/orchestration_package_2026-12-16.md (case summaries §7, cross-case memos §5,
+   theme memos §6, display tables §3, method facts §4, open items §8).
+3. chapters/ch1/1.4_aim_rqs.md (RQ v2.1, word for word); chapters/ch3/3.1, 3.2, 3.4.
+4. planning/writing_style_albert.md; chapters/ch2/README.md (section numbers for pointers).
+5. The quote list file.
+
+HARD RULES
+- Write only what the memos support. Every factual sentence must rest on a "Data:" line, a
+  case-summary line or a display table in the package. Do not copy "Reading:" lines word
+  for word; several are AI-draft phrasing. Never invent a finding, count or quote.
+- Counts are "n of 6" (Cases 1, 2, 3, 5, 6, 7). Case 4 was interviewed but not analysed
+  (not fully BI work); say so once in 4.1 and do not use Case 4 anywhere else.
+- Case 2 location is BELGIUM ONLY (Albert, Dec 16). The package's "Netherlands" for Case 2
+  is wrong. Location groups: Belgium = Cases 1, 2; Finland = Case 3; Taiwan = Cases 5, 6, 7.
+- Location is not reported as a finding (too few cases). Variation is reported by incident
+  type. Sector, size, tier and tenure are not used (decision A).
+- Quotes: only from my quote list, in my English, with "(Case n)"; never from the memos.
+  No quote may reveal the sector or company. No participant numbers, no quotation IDs or
+  timestamps in the prose (they stay in an HTML comment at the end of each paragraph for
+  traceability).
+- Themes are analytic outputs: never "emerged". Do not present interview sections as
+  themes. Change = only what participants could and could not see; no evolution claim.
+- [CHECK] items in the package: "asking has a cost" (Theme 2) and "limits with a cost
+  reason" (Theme 3) are KEPT, hedged, one sentence each, stating that they rest on one
+  passage or case. Other claims marked [CHECK] in the memos: state them with a hedge or
+  leave them out; list your choice in the Gate 3 report.
+- No literature discussion (Ch5). At most a pointer "(Section 2.x)". No Claims × cases
+  verdicts in Ch4 (they go to Ch5).
+- No organisation names; tools as generic labels. CRLF; python read-modify-write; new files
+  CRLF; git --no-optional-locks; if .git/index.lock appears, mv it to
+  .git/stale-index-lock-<date>; never commit or push.
+
+STRUCTURE (from the approved plan; ≈ 6,900 words, ±10%)
+4.1 Introducing the six analysed cases (300)
+4.2 Following each case from the rule to the response (2,700): 4.2.1 Case 1 … 4.2.6 Case 7,
+    each with the five sub-headings: How the rules arrived · The incident and the fork ·
+    The working rule and its source · Anything up? · What the participant could see of change
+4.3 Working rules are assembled at the point of use (Theme 1) (1,350) + Table 4.1 source of
+    the working rule, 12 own incidents (from package §3.2)
+4.4 Rules shape the form of use rather than stop it (Theme 3) (1,100)
+4.5 Requests stop at the function that holds the rules, and decisions stay out of view
+    (Theme 2) (1,250) + Table 4.2 SQ2 table (from package §3.3)
+4.6 Answering the research questions (200) + Table 4.3 themes × cases
+Each theme section: central idea → pattern (n of 6) → variation by incident type → counter-
+case(s) → nulls → one closing sentence that links back to the research question.
 
 GATE 1 — Paragraph plan (STOP)
-Per section and paragraph: the point, which case summaries support it (Case numbers),
-which display or table it uses, which quote (from my list) if any, words. Flag every
-claim that rests on one case only. Wait for "approve".
+Per section: paragraphs with their point (one sentence), the package lines they rest on,
+the quote (# from my list) if any, words. Flag any claim that rests on one case. Wait for
+"approve".
 
-GATE 2 — Draft (section by section, STOP after each)
-Files: chapters/ch4/4.1_….md etc., as named in the outline; version comment at the top
-listing the case summaries used. Tables as Markdown.
+GATE 2 — Draft
+Files: chapters/ch4/4.1_introducing_the_cases.md, 4.2_case_portraits.md,
+4.3_working_rules_assembled.md, 4.4_rules_shape_form.md, 4.5_requests_stop.md,
+4.6_answering_the_questions.md, each with a version comment at the top (sources used).
+Tables in Markdown.
 
-GATE 3 — Checks
-- Every quote matches my quote list character for character; every claim traceable to
-  a case summary (give a claim → Case list).
-- No identifiers; no participant numbers; Case numbers consistent with Table 3.1.
-- Word count per section against the outline budget.
-- Create chapters/ch4/README.md (status table, open markers, dependencies on Ch2 and 3.4).
-- Report the git diff file list.
-- Give me one AI-use-log row.
+GATE 3 — Checks (short report)
+- Each quote matches my list character for character; claim → package-line list per section.
+- All counts recomputed from package §3 tables; any mismatch reported.
+- No identifiers, no participant numbers, no Case 4 data, Case 2 = Belgium.
+- Words per section; em dashes ≤ 2 per page; style-list words avoided.
+- Create chapters/ch4/README.md (status, open markers, dependencies on Ch2 and Ch3).
+- git diff file list: git --no-optional-locks diff --ignore-cr-at-eol --numstat | awk '$1!=0||$2!=0'
+- One AI-use-log row for me.
 ```
