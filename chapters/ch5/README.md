@@ -4,13 +4,13 @@
 
 | § | File | Words excl. citations (incl.) | Target (±10%) |
 |---|---|---|---|
-| 5.1 | `5.1_findings_answer_rqs.md` + Table 5.1 | 402 (402) | 400 (360–440) |
+| 5.1 | `5.1_findings_answer_rqs.md` + Table 5.1 | 407 (407) | 400 (360–440) |
 | 5.2 | `5.2_working_rules_intermediaries.md` | 949 (965) | 850 (765–935) |
 | 5.3 | `5.3_form_not_bypass.md` | 798 (808) | 775 (698–853) |
 | 5.4 | `5.4_upward_hidden_decisions.md` | 781 (800) | 775 (698–853) |
 | 5.5 | `5.5_two_lenses.md` | 527 (541) | 500 (450–550) |
 | 5.6 | `5.6_limitations.md` | 671 (685) | 700 (630–770) |
-| | **Total** | **4,128** | 4,000 |
+| | **Total** | **4,133** | 4,000 |
 
 Words: prose only (no headings, tables, table notes or comments); "excl. citations" drops bracketed citations and counts a narrative author as one word (Ch2 convention).
 
@@ -37,5 +37,6 @@ Words: prose only (no headings, tables, table notes or comments); "excl. citatio
 
 ## Change log
 
+- Dec 16, 2026: 5.1 v1.2 (fix C from the Ch6 review, approved by Albert): ¶2 narrow written rule "in five of the six cases" (Section 4.3), as 5.2 ¶2.
 - Dec 16, 2026: Draft v1.1 after the orchestration review (fixes approved by Albert): A 5.5 ¶2 structural practice (who decides visible, how decisions were made not; 1.6 point 3 partly supported; summary aligned); B 5.4 ¶3 "no new rule came back", "two items", summary aligned; C 5.4 ¶4 all three cascade cells rest on one passage or an uncertain reading; D 5.2 ¶3 stopping not a coded branch; E 5.1 ¶5 "a loop that does not close at the top"; F 5.3 ¶5 "Three points"; G 5.6 ¶4 "for several participants". Page citations spot-checked against the PDFs (40 of them, incl. OCR for Dutton p. 410, Gremler p. 67, Papagiannidis p. 132): all found on the printed page.
 - Dec 16, 2026: Draft v1 of 5.1–5.6 and Table 5.1 (Claude Opus 5.5, Claude Code desktop; plan v3 approved by Albert).
