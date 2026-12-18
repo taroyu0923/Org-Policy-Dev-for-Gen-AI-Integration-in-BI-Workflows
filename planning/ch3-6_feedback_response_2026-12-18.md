@@ -55,3 +55,18 @@
 - 9 comments, one per paragraph: paragraph type, risk, fix options, facts to keep. No text changed.
 - Highest risk: 3.7 ¶1 (sentence length SD 2.7, numbered steps), 3.6 ¶4 (SD 4.6, 6 passives), 3.6 ¶5 (9 passives, repeats ¶4 sentence 1). Low risk: 3.6 ¶2.
 - Repeats found: "Employers were not approached" (3.2 ¶3 and 3.6 ¶3); "Recordings were transcribed in Teams under my Aalto account" (3.6 ¶4 and ¶5).
+
+## Voice pass on 3.1–3.5 (2026-12-18)
+
+Request: point out structures and sentences in 3.1–3.5 that can move back to the author's own style (from the water-management essay; see `writing_style_albert.md` §6).
+
+Added 26 comments to the Ch3 Doc (no text changes):
+
+| Label | Move | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 | Total |
+|---|---|---|---|---|---|---|---|
+| Voice A | passive → "I" / named actor | 3 | 3 | 3 | 5 | 3 | 17 |
+| Voice B | reason first (Since / Due to / Based on / Because) | 1 | 2 | 1 | 1 | 1 | 6 |
+| Voice C | problem → response ("To …") | – | 1 | – | – | – | 1 |
+| Voice ✓ keep | already in the author's style | 1 | – | – | – | 1 | 2 |
+
+Guidance: convert about half of the passives, not all. Keep "participants" or "my supervisor" as subjects where they act. The "Instead" comment in 3.5 replaces the earlier linker-count comment there.
