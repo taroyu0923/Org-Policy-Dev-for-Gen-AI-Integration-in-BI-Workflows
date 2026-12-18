@@ -105,3 +105,15 @@ Tracked suggestions (19, grammar only): 3.3 "with quotation required" → "and q
 Comments (14, "[Structure – detail]"): sentence-level frames for passives in 3.6 ¶1, ¶2, ¶4, ¶5 (5 comments, incl. repeat of the Teams sentence and the "not X but Y"), 3.7 ¶1 (S1 cause-first, S2/S3 active), 3.7 ¶2 ("In contrast" join), 3.7 ¶3 (Claude/NotebookLM active), 3.4 time order (optional), bullet-list punctuation.
 
 Verified: all suggested fixes render correctly with suggestions accepted.
+
+## Round 6: full check of finished Ch3 (2026-12-18)
+
+Read all of Ch3 (3.1–3.7, ~4,250 words, Table 3.1; 0 pending suggestions before this round). All 24 open comments are now addressed in the text and can be resolved.
+
+Style after the author's edits (per section): passives 0.9–1.9 per 100 words (3.7: 3.3); First/Second/Third markers 5 (was 15); cause-first 6–20%; sentence-length SD 6.0–10.4. 3.4 still has 6 "not / rather than" contrasts.
+
+Tracked suggestions (21, grammar): 3.1 missing space, "compares", "claims", "compared it with", "I interviewed no rule setter"; 3.2 repeated "Since all seven…" → "Therefore, … had used GenAI before the rules", Malterud line break; 3.3 "its core", comma splice "order. However", double citation "[-@butterfield2005cit]" removed; 3.4 "uses", double space, "the spine is worded" (wrong referent after the move), case-attributes sentence rebuilt, ATLAS.ti/MCP sentence split and fixed, double space; 3.6 "for when review", duplicated "and my supervisor agreed…" removed, fragment "Including…" joined, comma splice "draft. I checked", paragraph break restored before "Research integrity"; 3.7 comma splice → semicolon.
+
+Comments (4): 3.3 missing interview start date; 3.4 Braun inter-rater point repeated in 3.5; 3.4 contrasts (cut 2); 3.4 order of the "Before coding" sentences.
+
+Verified: all 21 fixes render correctly with suggestions accepted.
