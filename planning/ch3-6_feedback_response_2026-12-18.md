@@ -41,3 +41,4 @@
 - 17 comments: 11 [Your turn] (grammar or meaning problems in the user's paraphrases, with frames and word choices), 2 patchwriting warnings (Braun 2021 codebook sentence; Temple and Young), 3 CGPS, 1 disclosure check (3.7).
 - Direct quotes left with page numbers: Gremler p. 76, Fereday p. 85, Braun 2021 p. 342, Dwyer p. 59 ("disciplined bracketing").
 - Checked by rendering with all suggestions accepted.
+- 3.7 disclosure: user confirmed (18 Dec) that "drafting support" covers the revision help. No change to 3.7.
