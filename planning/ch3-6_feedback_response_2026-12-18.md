@@ -49,3 +49,9 @@
 - 16 comments: 8 [Your turn] (Malterud pattern, Castillo-Montoya meaning, Gremler blanks, Braun ×2, Temple, 3.6 sentence fragment, paragraph break), 2 CGPS (plural verbs, on the one hand), 1 "escalated" meaning, 5 [Structure].
 - Structure measures (Ch3): sentence length SD 6.3–10.2 words per section (enough variety); sentences that start with a linker 9–33% per section (3.5: 30%, 3.7: 33%); 13 First/Second/Third/Finally markers; about 20 "X, not Y" / "rather than" contrasts; 3 paragraphs end with "In short" / "To sum up".
 - Checked by rendering with all suggestions accepted.
+
+### 3.6–3.7 structure check (18 Dec 2026)
+
+- 9 comments, one per paragraph: paragraph type, risk, fix options, facts to keep. No text changed.
+- Highest risk: 3.7 ¶1 (sentence length SD 2.7, numbered steps), 3.6 ¶4 (SD 4.6, 6 passives), 3.6 ¶5 (9 passives, repeats ¶4 sentence 1). Low risk: 3.6 ¶2.
+- Repeats found: "Employers were not approached" (3.2 ¶3 and 3.6 ¶3); "Recordings were transcribed in Teams under my Aalto account" (3.6 ¶4 and ¶5).
