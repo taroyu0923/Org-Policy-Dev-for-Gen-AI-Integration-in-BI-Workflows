@@ -14,6 +14,6 @@
 
 ## Working log
 
-- **Dec 18, 2026:** Ch3 revision moved to Albert's Google Doc "Ch3 revised". Process: Claude adds edits as tracked suggestions plus "[Your turn]" comments on sentences Albert must write himself (source paraphrases and copied kit notes).
+- **Dec 18, 2026:** Ch3 revision moved to Albert's Google Doc "Ch3 revised". Process: Claude adds edits as tracked suggestions plus "[Your turn]" comments on sentences that Albert must write (source paraphrases and copied kit notes).
 - **Dec 18, 2026, new fact (Albert):** all seven interviews were held in a mix of Mandarin and English (Case 2: mainland China Mandarin). Table 3.1 in the Doc updated. Still to change: 3.3 ¶1 and ¶5, 3.5 ¶4, and the repository copy of 3.2 / Table 3.1.
 - **Dec 18, 2026:** 3.1 and 3.2: 39 suggestions (grammar, citation keys, voice, connectors) and 6 comments added in the Doc.
