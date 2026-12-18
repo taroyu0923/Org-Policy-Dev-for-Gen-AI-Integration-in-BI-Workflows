@@ -162,3 +162,15 @@ Same script for every column. Ch1–Ch2 come from the repository files; Ch3 from
 | "This section/chapter …" | 0 | 0 | 0 | 0 | 4 | 6 | 2 |
 
 Notes: the high sentence-length SD in Ch4 and Ch5 (about 14) partly comes from long case and table-like sentences. "Reason or condition first" uses the wide definition from `writing_style_albert.md` §6 (with "According to", "To …,"); with a narrow definition (Because/Since/When/If only) the essay is 14%. The main gaps against the essay are the same in every chapter: reason-first sentences (essay 25%, chapters 4–10%), numbered paragraph starts (essay 1, Ch2 24, Ch5 23, Ch4 18), passives (essay 0.4, chapters 0.8–1.5 per 100 words) and "In my view"/"I argue" (essay 0, Ch2 13). Ch3 is the closest to the essay after the author's rewrite.
+
+## Ch4 rewrite – start with 4.1 (2026-12-18)
+
+State before: all 22 earlier suggestions accepted by the author; 34 comments open; no other edits.
+
+B3a check resolved from the protocol (`research-design/interview_protocol_v1.0.md`, wording card): B3a is "Did a one-off decision become a standing rule?", asked as "would you have to ask again, or would you already know what to do?". Ch3 names it correctly. Tracked suggestions in Ch4: Table 4.1 note "the probe on next time (B3a)" → "the probe on whether a one-off decision became a standing rule (B3a)"; 4.4 "the probe on next time" → "the standing-rule probe (B3a)". The two [Check] comments can be resolved after acceptance.
+
+Tracked suggestion in Ch4 4.1 and Ch3 3.3: "a use that got approved" → "a use that was approved" (register; kept the same in both chapters).
+
+New comments in 4.1 (5): ¶1 passives → "I" frames; ¶2 roadmap without numbers (A) or two sentences (B); ¶3 conventions with a reason-first frame and a fact choice on how mixed Mandarin–English quotations were translated; ¶4 case-by-case incident types → table column (A) or two sentences by type (B); question on who "decided at the top" in Case 6 (appears in 4.1, 4.2.5, 4.5).
+
+Process: the author rewrites 4.1 in the Doc, then Claude checks it and prepares 4.2.
