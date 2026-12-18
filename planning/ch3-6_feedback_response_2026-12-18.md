@@ -70,3 +70,20 @@ Added 26 comments to the Ch3 Doc (no text changes):
 | Voice ✓ keep | already in the author's style | 1 | – | – | – | 1 | 2 |
 
 Guidance: convert about half of the passives, not all. Keep "participants" or "my supervisor" as subjects where they act. The "Instead" comment in 3.5 replaces the earlier linker-count comment there.
+
+## Ch4 style and structure pass (2026-12-18)
+
+Same checks as Ch3, run on the Ch4 Doc (pending suggestions counted as accepted; participant quotes, headings and table notes excluded).
+
+| Section | Mean words/sentence | SD | Linker-start | Cause-first | Passives /100 w |
+|---|---|---|---|---|---|
+| 4.1 | 17.0 | 9.1 | 29% | 5% | 2.2 |
+| 4.2 | 13.8 | 7.0 | 6% | 6% | 0.9 |
+| 4.3 | 19.1 | 8.3 | 20% | 2% | 0.9 |
+| 4.4 | 20.9 | 8.2 | 27% | 8% | 1.5 |
+| 4.5 | 20.5 | 9.0 | 16% | 0% | 1.2 |
+| Essay | 21.6 | 7.9 | 39% | 25% | 0.3 |
+
+Findings: passives are already low (no Voice A pass needed). Main issues are repeated templates: identical opener in 4.3–4.5 ("This section reports the Nth theme" + "holds in" + "mainly answers" + roadmap), "The pattern varied by incident type." ×3, closers ("To sum up" ×1, "In short" ×2) that 4.6 repeats, "In 0 of N cases did…" inversion ×4, counter-case paragraph + First/Second/Third ×3, 18 list markers; in 4.2 short sentences (13.8) and 39 "The participant" starts, "was not defined" ×5, "were not visible" ×6; cause-first 0–8%.
+
+Added 25 comments (no text changes): 16 [Structure], 7 [Voice], 2 [Voice ✓ keep].
