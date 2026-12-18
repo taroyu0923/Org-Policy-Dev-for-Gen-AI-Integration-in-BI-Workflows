@@ -17,3 +17,11 @@
 - **Dec 18, 2026:** Ch3 revision moved to Albert's Google Doc "Ch3 revised". Process: Claude adds edits as tracked suggestions plus "[Your turn]" comments on sentences that Albert must write (source paraphrases and copied kit notes).
 - **Dec 18, 2026, new fact (Albert):** all seven interviews were held in a mix of Mandarin and English (Case 2: mainland China Mandarin). Table 3.1 in the Doc updated. Still to change: 3.3 ¶1 and ¶5, 3.5 ¶4, and the repository copy of 3.2 / Table 3.1.
 - **Dec 18, 2026:** 3.1 and 3.2: 39 suggestions (grammar, citation keys, voice, connectors) and 6 comments added in the Doc.
+
+### 3.3–3.5 added to the Doc (18 Dec 2026)
+
+- Repository text of 3.3, 3.4 and 3.5 added after 3.2 as normal text (headings use the same style as "3.1" and "3.2").
+- 15 comments: 11 [Your turn] paraphrases, 2 [Keep]/[Keep or paraphrase], 1 [Check] (were fixed items read in English in all seven interviews?), 1 [CLUESS: Unity].
+- 25 tracked suggestions: language fact (3.3 ¶1, 3.5 ¶4), "went up / passed up" → "escalated" (6 places), page numbers removed from 13 paraphrase citations, "Braun and Clarke" → `@braun2021onesize`, "Butterfield et al." → `@butterfield2005cit`, new "use" definition after the menu in 3.3, 3.5 ¶5 memo shortened to a pointer to 3.4.
+- Checked by rendering 3.3–3.5 with all suggestions accepted.
+- Still open: "Corbin Dwyer and Buckle argue" (3.5 ¶5) has no citation key, the same problem as feedback item 3; "@butterfield2005cit reviewed … [-@butterfield2005cit]" cites the same source twice in one sentence.
