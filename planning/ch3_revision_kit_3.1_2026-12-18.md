@@ -65,8 +65,23 @@ Rule of thumb: do not start two sentences in a row with an author name.
 | C12 | Own | Each case has one participant. | none | no |
 
 **Coherence issue (decide before you write):** the current text says that the case is the organisation and that the participant's account is the unit of analysis. Baxter and Jack, citing Miles and Huberman, treat the case as the unit of analysis. Choose one:
-- A. The case (organisation) is the unit of analysis, and the participant's account is the data source. (Recommended. This matches Baxter and Jack.)
-- B. Keep the account as the unit of analysis, and add one sentence on why it differs from the case.
+- A. The case (organisation) is the unit of analysis, and the participant's account is the data source.
+- **B. Keep the account as the unit of analysis, and add one sentence on why it differs from the case. ← Albert chose B (Dec 18).**
+
+**Added claims for option B (write after C12):**
+
+| # | Kind | Plain note | Cite | Quote? |
+|---|---|---|---|---|
+| C12a | Own | The participant's account is the unit of analysis. | none | no |
+| C12b | Own (reason) | Each organisation is seen through one person only. So the study can analyse what that person met, did and could see, but not the organisation as a whole. | none | no |
+| C12c | Source + own (limit) | Baxter and Jack warn that analysis at the level of the sub-unit can lose sight of the larger case. This study responds by reading each account against its organisation's rules and by limiting organisation-level claims to what the participant could see (Section 3.4). | `[@baxter2008casestudy]` | no |
+
+**Wording choices for C12b:**
+- A. "Because each organisation is known through one participant, …"
+- B. "With one participant per case, the organisation is visible only through that person's account. Therefore, …"
+- C. "The account, rather than the organisation, is analysed, since …"
+
+**Coherence check:** 3.4 ¶5 already says change is reported only as what each participant could see. C12c should point there, and not repeat it.
 
 ## Paragraph 3. Type: Argument (what the design can and cannot support)
 
@@ -91,7 +106,7 @@ Current 3.1: 5 direct quotes, 7 page citations. Target: 0–1 quote (C5 only, op
 
 ## After you write: what I will check
 
-- **CLUESS:** Coherence (C12 issue, pointers to 3.2/3.3), Language (no idioms), Unity (one job per paragraph), Emphasis (claim first), Support (each source claim cited), Sentences (varied length, no chains of colons).
+- **CLUESS:** Coherence (C12a–c follow option B, pointers to 3.2/3.3/3.4), Language (no idioms), Unity (one job per paragraph), Emphasis (claim first), Support (each source claim cited), Sentences (varied length, no chains of colons).
 - **CGPS:** UK spelling, articles, citation punctuation (`[@key]` before the full stop).
 - **Humanizer:** AI-typical words, even rhythm, stacked connectors.
 - **Fact and citation check:** every paraphrase still matches the note above.
