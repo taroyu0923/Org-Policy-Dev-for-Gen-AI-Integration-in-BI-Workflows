@@ -42,3 +42,10 @@
 - Direct quotes left with page numbers: Gremler p. 76, Fereday p. 85, Braun 2021 p. 342, Dwyer p. 59 ("disciplined bracketing").
 - Checked by rendering with all suggestions accepted.
 - 3.7 disclosure: user confirmed (18 Dec) that "drafting support" covers the revision help. No change to 3.7.
+
+### Ch3 round 4: check after the user finished editing (18 Dec 2026)
+
+- 17 tracked suggestions: plural verbs for multi-author keys again (explain, define, replace, distinguish, carry, hold, state); "prevented this issue" → "prevented this"; "already left" → "had already left"; double Castillo-Montoya citation removed; "a matter escalated" → "was escalated"; two missing spaces before citations; "labeling" → "labelling"; repeated "In addition" in 3.6; blank line before 3.6 heading.
+- 16 comments: 8 [Your turn] (Malterud pattern, Castillo-Montoya meaning, Gremler blanks, Braun ×2, Temple, 3.6 sentence fragment, paragraph break), 2 CGPS (plural verbs, on the one hand), 1 "escalated" meaning, 5 [Structure].
+- Structure measures (Ch3): sentence length SD 6.3–10.2 words per section (enough variety); sentences that start with a linker 9–33% per section (3.5: 30%, 3.7: 33%); 13 First/Second/Third/Finally markers; about 20 "X, not Y" / "rather than" contrasts; 3 paragraphs end with "In short" / "To sum up".
+- Checked by rendering with all suggestions accepted.
