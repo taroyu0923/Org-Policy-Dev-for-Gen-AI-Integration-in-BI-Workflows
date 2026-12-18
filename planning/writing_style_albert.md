@@ -22,7 +22,7 @@
 4. **It goes from concrete to abstract.** A trend or a dated event first ("after ChatGPT was released in 2022…"), then a number or a case with its source, then the point drawn from it ("Thus…", "This shows…").
 5. **It uses moderate, direct sentences.** One main idea per sentence; split sentences joined by semicolons or chains of colons. Plain verbs (*shows, finds, argues, suggests, describes*), not compressed nominalisations.
 6. **Its headings say what the section argues or does.** Keep the thesis headings (questions in Ch2, topics in Ch1/Ch3). Within a section, the first sentence states the point.
-7. **It closes with a summary.** End a section with one or two plain sentences that sum up ("In short…", "To sum up…", "Therefore…"), not with an aphorism.
+7. **It closes with a summary — once.** The essay uses "To sum up" one time, at the end of the whole text. Use a summary closer once per chapter (end of the last section), not at the end of each section or paragraph. Inside a section, end on the last fact, limit or consequence. Do not end with an aphorism.
 
 ## 2. What to avoid (drift seen in the earlier drafts)
 
