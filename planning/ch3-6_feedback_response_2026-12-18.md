@@ -87,3 +87,11 @@ Same checks as Ch3, run on the Ch4 Doc (pending suggestions counted as accepted;
 Findings: passives are already low (no Voice A pass needed). Main issues are repeated templates: identical opener in 4.3–4.5 ("This section reports the Nth theme" + "holds in" + "mainly answers" + roadmap), "The pattern varied by incident type." ×3, closers ("To sum up" ×1, "In short" ×2) that 4.6 repeats, "In 0 of N cases did…" inversion ×4, counter-case paragraph + First/Second/Third ×3, 18 list markers; in 4.2 short sentences (13.8) and 39 "The participant" starts, "was not defined" ×5, "were not visible" ×6; cause-first 0–8%.
 
 Added 25 comments (no text changes): 16 [Structure], 7 [Voice], 2 [Voice ✓ keep].
+
+## Linker pass, Ch3 and Ch4 (2026-12-18)
+
+Linker-start rate is not the issue (essay 39%, Ch3 19%, Ch4 14%). The difference is the kind: First/Second/Third/Finally are 5% of the essay's linkers (1 of 22) but 33% in Ch3 (15 of 45) and Ch4 (18 of 54); "For example / For instance" 8× in the essay, 1× in Ch3.
+
+Comments added (no text changes):
+- Ch3 (6): 3.5 criteria as subjects instead of First/Second/Third (corrects the earlier 30% comment; keep Instead, Likewise); 3.3 "Third" → "Then"; 3.3 two-item list → one sentence; 3.3 grammar "I wrote the questions were written"; 3.7 "Finally" with no list; 3.6 "For example" split.
+- Ch4 (3): 4.4 "Two further points" First/Second; 4.4 "In addition" join; 4.2 too few linkers (6%).
