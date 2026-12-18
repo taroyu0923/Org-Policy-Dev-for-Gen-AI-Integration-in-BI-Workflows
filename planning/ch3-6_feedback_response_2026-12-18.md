@@ -194,3 +194,18 @@ Remaining gap (not changed by edits, needs the author's own sentences): linker s
 ## Ch3 linker and example frames (2026-12-18)
 
 13 comments (1 read-first + 12 "[Linker / example frame]"), no text edits: the author writes these sentences because the examples are the author's own (a real inductive code, an assumption from BI work, a use outside analytical work). Places: 3.1 Silic survey (general point before "For example"), boundary (For instance), design change (However); 3.2 inclusion list (For example), size range (Furthermore); 3.3 pilot fix ("To shorten the interview, …"), retrospective accounts (However); 3.4 inductive codes (For example + real code); 3.5 insider assumption (For example); 3.6 anonymisation (For example, Case 7 from Table 3.1); 3.7 passes (Then / Next / Finally), count range (reason first). Target: use 6–8 of 12; avoid First/Second/Third.
+
+## Humanizer check of Claude's own Ch3 tone edits and frames (2026-12-18)
+
+The author asked whether the humanizer check was applied to the word recommendations. It was not run explicitly on the tone pass or the linker frames, so it was run afterwards (humanizer skill v5.0.0). By then the author had accepted all 39 tone edits.
+
+Problems found in Claude's edits, now fixed with 7 tracked suggestions:
+- "Then, since such feedback…, my supervisor read the design" added a reason the author never stated (protect-cause rule) → original two sentences restored.
+- "became codes, not attributes" added a "not X" contrast (pattern 1) → "In contrast, I coded the features of each incident."
+- "its justification lies in" (pattern 18) → "I chose it for its variation…, not for representativeness."
+- "came up" (too casual, hides the actor) → "I viewed internal documents…".
+- Three edits created runs of sentences starting with "I" (pattern 7) → "It had no back-translation…", "It had three tasks:…", and the original passive restored for the quotation-check sentence.
+
+Comments: read-first note; the author's own three "I" sentences in a row in 3.6 (frame to join them); a correction to the 3.1 Silic frame (it had added a "rather than" contrast and an unsupported general claim); a check on the deleted "mainland China" sentence in 3.2.
+
+Verified with suggestions accepted: all 7 fixes read correctly; no flagged phrases left; no punctuation errors. Rule for later rounds: run the humanizer check on Claude's own suggestions and frames before sending them.
