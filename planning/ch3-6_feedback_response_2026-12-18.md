@@ -209,3 +209,5 @@ Problems found in Claude's edits, now fixed with 7 tracked suggestions:
 Comments: read-first note; the author's own three "I" sentences in a row in 3.6 (frame to join them); a correction to the 3.1 Silic frame (it had added a "rather than" contrast and an unsupported general claim); a check on the deleted "mainland China" sentence in 3.2.
 
 Verified with suggestions accepted: all 7 fixes read correctly; no flagged phrases left; no punctuation errors. Rule for later rounds: run the humanizer check on Claude's own suggestions and frames before sending them.
+
+Author decision (2026-12-18): the 3.2 sentence "In one of them, the participant spoke Mandarin as used in mainland China." was deleted on purpose. The Doc's Table 3.1 already shows "Mandarin and English" for every case. When the repository chapter files are updated, also change `chapters/ch3/3.2_participants_sampling.md` (the sentence, and Table 3.1 Case 2 "Mandarin (mainland China) and English" → "Mandarin and English"). Ch4 has no mention.
