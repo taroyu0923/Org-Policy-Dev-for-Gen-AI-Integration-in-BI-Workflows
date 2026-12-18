@@ -25,3 +25,11 @@
 - 25 tracked suggestions: language fact (3.3 ¶1, 3.5 ¶4), "went up / passed up" → "escalated" (6 places), page numbers removed from 13 paraphrase citations, "Braun and Clarke" → `@braun2021onesize`, "Butterfield et al." → `@butterfield2005cit`, new "use" definition after the menu in 3.3, 3.5 ¶5 memo shortened to a pointer to 3.4.
 - Checked by rendering 3.3–3.5 with all suggestions accepted.
 - Still open: "Corbin Dwyer and Buckle argue" (3.5 ¶5) has no citation key, the same problem as feedback item 3; "@butterfield2005cit reviewed … [-@butterfield2005cit]" cites the same source twice in one sentence.
+
+### Ch4 Doc created (18 Dec 2026)
+
+- New Google Doc "Ch4 revised" (id 1_KG3I7z1G1Zk22YAWhww8IazQMrDuUFuaNkMndw6JQU), built from chapters/ch4/4.1–4.6 (HTML comments removed; tables kept).
+- 25 tracked suggestions: "use" pointer to 3.3 (4.1 ¶3); "went up / passed upward" → "escalated" (13 places); "**Anything up?**" labels → "**Escalation.**" (6); "would know what to do next time" → "described a clear course of action for similar cases" (2, feedback item 1); other "next time" wording (3).
+- 6 comments: [Check] B3a label conflict with 3.3 (×2), [Feedback 1], [Your turn] ×2 (4.1 "how many", theme order), [Humanizer #1] ("rather than" 8×, "not X but Y" ~9×).
+- Checked by rendering with all suggestions accepted. Ch4 has no literature citations, so feedback item 2 does not apply.
+- Ch3 3.3 ¶5 fix still to send (user said all interviews were mixed): "In the four mixed interviews, the fixed items were read in English and the conversation" → "In all seven interviews, the conversation". Rejected once because the user was editing.
