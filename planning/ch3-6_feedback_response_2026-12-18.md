@@ -32,4 +32,4 @@
 - 25 tracked suggestions: "use" pointer to 3.3 (4.1 ¶3); "went up / passed upward" → "escalated" (13 places); "**Anything up?**" labels → "**Escalation.**" (6); "would know what to do next time" → "described a clear course of action for similar cases" (2, feedback item 1); other "next time" wording (3).
 - 6 comments: [Check] B3a label conflict with 3.3 (×2), [Feedback 1], [Your turn] ×2 (4.1 "how many", theme order), [Humanizer #1] ("rather than" 8×, "not X but Y" ~9×).
 - Checked by rendering with all suggestions accepted. Ch4 has no literature citations, so feedback item 2 does not apply.
-- Ch3 3.3 ¶5 fix still to send (user said all interviews were mixed): "In the four mixed interviews, the fixed items were read in English and the conversation" → "In all seven interviews, the conversation". Rejected once because the user was editing.
+- Ch3 3.3 ¶5 fix still to send (user said all interviews were mixed): "In the four mixed interviews, the fixed items were read in English and the conversation" → "In all seven interviews, the conversation". Sent as a tracked suggestion on the second try (18 Dec).
