@@ -117,3 +117,48 @@ Tracked suggestions (21, grammar): 3.1 missing space, "compares", "claims", "com
 Comments (4): 3.3 missing interview start date; 3.4 Braun inter-rater point repeated in 3.5; 3.4 contrasts (cut 2); 3.4 order of the "Before coding" sentences.
 
 Verified: all 21 fixes render correctly with suggestions accepted.
+
+## Round 7: Ch3 after the author's last edits (2026-12-18)
+
+The author added the interview start date (15 October 2026) and deleted the repeated Braun sentence in 3.5. One tracked suggestion: the missing space in "paradigm.That". Ch3 is otherwise done.
+
+## Ch5 – new Google Doc "Ch5 revised" (2026-12-18)
+
+Doc: https://docs.google.com/document/d/10nLV6Y8kMIRK_1Pc-Bv0-7eZ3dimk3815SdNsHszIFA/edit (Claude's first draft; the author has not rewritten it yet).
+
+Tracked suggestions (50): 47 page numbers removed from paraphrase citations (feedback point 2; Ch5 has no direct quotes); "nothing went up at all" → "the matter was not escalated"; "something does go up, but it stops" → "some requests are escalated, but they stop"; "what participants would do next time" → "how participants would act in a similar case" (feedback point 1).
+
+Comments (21): read-first note; "This section …" openers in 5.2–5.5; First/Second/Third/Fourth paragraph starts (23 markers vs 1 in the essay); 6-move paragraph template (5.2 ¶2, 5.3 ¶2–3, 5.4 ¶2 and ¶4); list inside a list in 5.3; "To sum up" closers in 5.2–5.5; "In my view"/"I argue" ×4; "In none of … did …" inversion; two cause-first frames; one "keep" note.
+
+Verified with suggestions accepted: 0 page numbers left, the 3 wording fixes read correctly, 34 citation groups well formed.
+
+## Ch6 – new Google Doc "Ch6 revised" (2026-12-18)
+
+Doc: https://docs.google.com/document/d/1VPATF9oWYoQFKxP9qQhk_ydqnN3yUTwtRqJmdGqkpbY/edit
+
+Tracked suggestions (2): "nothing went up at all" → "the matter was not escalated" (6.3); "Something does go up, but it stops" → "Some requests are escalated, but they stop" (6.2). Ch6 has no citations.
+
+Comments (17): read-first note; 6.1 is one 290-word paragraph (split into main question / SQ1 / SQ2); two sentences repeat 5.1 almost word for word; "Only in Case 3 did …" inversion; linker starts in 6.1; contribution-paragraph template in 6.2; "rather than" ×3 in 6.2; "In my view" ×3 + "I argue" (keep "I argue"); numbered implications in 6.3; cause-first frame; "To sum up" in 6.3; "Five directions" packed into three paragraphs in 6.4; one "keep" note on the closing paragraph.
+
+## Style comparison: essay against each chapter (2026-12-18)
+
+Same script for every column. Ch1–Ch2 come from the repository files; Ch3 from the Doc with the author's edits; Ch4–Ch6 from the Docs (Ch4–Ch6 are still Claude's drafts). Headings, tables, notes, lists and participant quotes are excluded.
+
+| Feature | Essay | Ch1 | Ch2 | Ch3 (your edit) | Ch4 (Doc) | Ch5 (Doc) | Ch6 (Doc) |
+|---|---|---|---|---|---|---|---|
+| Words | 1208 | 2077 | 6654 | 4124 | 7312 | 4253 | 1611 |
+| Paragraph length (words) | 134 | 109 | 222 | 118 | 93 | 101 | 115 |
+| Sentence length mean | 21.6 | 18.5 | 19.3 | 18.0 | 19.0 | 19.9 | 19.4 |
+| Sentence length SD | 7.9 | 8.3 | 8.7 | 8.5 | 14.2 | 14.6 | 9.3 |
+| Sentences starting with a linker | 39% | 29% | 35% | 15% | 12% | 36% | 27% |
+| First/Second/Third/Finally | 1 | 9 | 24 | 5 | 18 | 23 | 7 |
+| For example/For instance | 8 | 5 | 13 | 2 | 5 | 3 | 0 |
+| Reason or condition first (Due to / Since / Given / According to / To … ,) | 25% | 4% | 5% | 10% | 5% | 4% | 6% |
+| Passives per 100 words | 0.4 | 1.3 | 0.8 | 1.5 | 1.0 | 1.4 | 1.4 |
+| "not X / rather than" per 100 words | 0.17 | 0.24 | 0.57 | 0.41 | 0.22 | 0.42 | 0.50 |
+| I / my per 100 words | 0.17 | 0.29 | 0.21 | 1.72 | 0.64 | 0.21 | 0.25 |
+| "In my view" / "I argue" | 0 | 4 | 13 | 0 | 0 | 4 | 4 |
+| "To sum up" / "In short" | 1 | 1 | 7 | 0 | 3 | 4 | 1 |
+| "This section/chapter …" | 0 | 0 | 0 | 0 | 4 | 6 | 2 |
+
+Notes: the high sentence-length SD in Ch4 and Ch5 (about 14) partly comes from long case and table-like sentences. "Reason or condition first" uses the wide definition from `writing_style_albert.md` §6 (with "According to", "To …,"); with a narrow definition (Because/Since/When/If only) the essay is 14%. The main gaps against the essay are the same in every chapter: reason-first sentences (essay 25%, chapters 4–10%), numbered paragraph starts (essay 1, Ch2 24, Ch5 23, Ch4 18), passives (essay 0.4, chapters 0.8–1.5 per 100 words) and "In my view"/"I argue" (essay 0, Ch2 13). Ch3 is the closest to the essay after the author's rewrite.
