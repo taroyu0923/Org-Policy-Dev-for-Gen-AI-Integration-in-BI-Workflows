@@ -190,3 +190,7 @@ Request: bring Ch3 closer to the essay. Ch3 is the author's own text, so every c
 | I / my per 100 words | 0.17 | 1.72 | 2.12 |
 
 Remaining gap (not changed by edits, needs the author's own sentences): linker starts and "For example" with a date or number. "I" rises because a method chapter's actor is the researcher; the essay's actor was a company.
+
+## Ch3 linker and example frames (2026-12-18)
+
+13 comments (1 read-first + 12 "[Linker / example frame]"), no text edits: the author writes these sentences because the examples are the author's own (a real inductive code, an assumption from BI work, a use outside analytical work). Places: 3.1 Silic survey (general point before "For example"), boundary (For instance), design change (However); 3.2 inclusion list (For example), size range (Furthermore); 3.3 pilot fix ("To shorten the interview, …"), retrospective accounts (However); 3.4 inductive codes (For example + real code); 3.5 insider assumption (For example); 3.6 anonymisation (For example, Case 7 from Table 3.1); 3.7 passes (Then / Next / Finally), count range (reason first). Target: use 6–8 of 12; avoid First/Second/Third.
