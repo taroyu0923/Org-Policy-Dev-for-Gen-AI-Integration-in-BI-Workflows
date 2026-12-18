@@ -211,3 +211,19 @@ Comments: read-first note; the author's own three "I" sentences in a row in 3.6 
 Verified with suggestions accepted: all 7 fixes read correctly; no flagged phrases left; no punctuation errors. Rule for later rounds: run the humanizer check on Claude's own suggestions and frames before sending them.
 
 Author decision (2026-12-18): the 3.2 sentence "In one of them, the participant spoke Mandarin as used in mainland China." was deleted on purpose. The Doc's Table 3.1 already shows "Mandarin and English" for every case. When the repository chapter files are updated, also change `chapters/ch3/3.2_participants_sampling.md` (the sentence, and Table 3.1 Case 2 "Mandarin (mainland China) and English" → "Mandarin and English"). Ch4 has no mention.
+
+## Ch1 and Ch2 – new Google Docs, same revise process (2026-12-18)
+
+Docs (built from `chapters/ch1`, `chapters/ch2`; comments stripped; duplicate 1.1 heading removed; the Silic footnote in 2.6 appears as a closing paragraph):
+- Ch1: https://docs.google.com/document/d/1UVqhZhvYtQz0uRWke-CPkMInvYDXGDvKDea9eqBscKU/edit
+- Ch2: https://docs.google.com/document/d/1NCipnkEqVaTA_zLY9X5b1I27Wjbjap1lXchYD2ALvzs/edit
+
+Main finding: feedback point 2 (too much quoted text) applies most strongly here. Ch1 1.1–1.2: 21 direct quotes (24–28% of words). Ch2: 119 direct quotes (about 20% of words).
+
+Ch1 – 2 page numbers removed from paraphrases; "nothing goes up" / "whether anything goes up" → "is escalated" (feedback 1). 13 comments: read-first with Frames A/B, 7 per-paragraph quote lists (keep 4: Ain BI-system definition, Gu "analysts' focus now shifts", "continuous state of flux", Haag shadow-IT definition; paraphrase 17), stance markers ×5, "In other words" closers ×3, one cause-first frame.
+
+Ch2 – 33 page numbers removed from paraphrases (footnote pages kept); heading "2.5 Does anything go up?" → "2.5 Is anything escalated?"; "nothing went up" → "nothing was escalated"; "Morrison describes" → "@morrison2023voicesilence describes" (feedback 3). 41 comments: read-first; 25 per-paragraph quote lists (keep 14: definitions, key terms, admissions/conclusions where the words are the evidence; "feedback" in 2.5 is a word under discussion); 6 long paragraphs with split points (300–442 words); [Check] Tallon et al. quote cited as p. 165 in 2.1 and p. 168 in 2.6; stance markers ×13; "To sum up" ×5; nested First/Second lists (22 markers); "rather than" ×19 + ", not" ×11 outside quotes; one cause-first frame.
+
+Humanizer check of Claude's own suggestions: replacements are plain ("is escalated", citation key), no new contrasts or AI verbs. Verified with suggestions accepted: no paraphrase sentence keeps a page number; heading and fixes read correctly; no broken brackets.
+
+Note for the repository update later: the 2.5 heading change affects only the title; cross-references use section numbers.
