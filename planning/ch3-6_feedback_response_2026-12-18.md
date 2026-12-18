@@ -33,3 +33,11 @@
 - 6 comments: [Check] B3a label conflict with 3.3 (×2), [Feedback 1], [Your turn] ×2 (4.1 "how many", theme order), [Humanizer #1] ("rather than" 8×, "not X but Y" ~9×).
 - Checked by rendering with all suggestions accepted. Ch4 has no literature citations, so feedback item 2 does not apply.
 - Ch3 3.3 ¶5 fix still to send (user said all interviews were mixed): "In the four mixed interviews, the fixed items were read in English and the conversation" → "In all seven interviews, the conversation". Sent as a tracked suggestion on the second try (18 Dec).
+
+### Ch3 round 3: 3.6–3.7 added, check of the user's 3.1–3.5 edits (18 Dec 2026)
+
+- 3.6 and 3.7 added at the end of the Ch3 Doc from the repository text.
+- 28 tracked suggestions (mechanical CGPS fixes only): section titles for 3.1 and 3.2; citation keys for "Baxter and Jack" and "Corbin Dwyer and Buckle"; verb agreement for two-author keys (distinguish, pair, carry, hold, replace, state); page numbers removed from paraphrases (Castillo-Montoya p. 827, Gremler p. 66, Butterfield p. 478, Braun 2021 p. 333, Nowell p. 3, Dwyer p. 61, TENK p. 9); full stop before citation fixed (×2); "a matter escalated" → "was escalated" (×2); "document called" → "document call"; US → UK spelling (×2); duplicate "use" definition removed; comma splice; "For example" → "Moreover" in 3.6; space after "approved.".
+- 17 comments: 11 [Your turn] (grammar or meaning problems in the user's paraphrases, with frames and word choices), 2 patchwriting warnings (Braun 2021 codebook sentence; Temple and Young), 3 CGPS, 1 disclosure check (3.7).
+- Direct quotes left with page numbers: Gremler p. 76, Fereday p. 85, Braun 2021 p. 342, Dwyer p. 59 ("disciplined bracketing").
+- Checked by rendering with all suggestions accepted.
