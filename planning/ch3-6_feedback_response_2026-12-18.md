@@ -174,3 +174,19 @@ Tracked suggestion in Ch4 4.1 and Ch3 3.3: "a use that got approved" → "a use 
 New comments in 4.1 (5): ¶1 passives → "I" frames; ¶2 roadmap without numbers (A) or two sentences (B); ¶3 conventions with a reason-first frame and a fact choice on how mixed Mandarin–English quotations were translated; ¶4 case-by-case incident types → table column (A) or two sentences by type (B); question on who "decided at the top" in Case 6 (appears in 4.1, 4.2.5, 4.5).
 
 Process: the author rewrites 4.1 in the Doc, then Claude checks it and prepares 4.2.
+
+## Ch3 tone pass toward the essay voice (2026-12-18)
+
+Request: bring Ch3 closer to the essay. Ch3 is the author's own text, so every change keeps the author's words and changes only one of: (1) reason or condition first ("Since …", "Because …", "According to …"); (2) passive → active, with varied subjects (not only "I"); (3) two short sentences joined with a colon or semicolon. No facts, citations or quotations changed.
+
+39 tracked suggestions + 1 read-first comment. Verified: the Doc text with all suggestions accepted matches the planned text exactly; no double spaces or broken punctuation.
+
+| Measure | Essay | Ch3 before | Ch3 after (all accepted) |
+|---|---|---|---|
+| Sentence length mean / SD | 21.6 / 7.9 | 17.9 / 8.3 | 18.8 / 8.6 |
+| Reason or condition first | 25% | 11% | 16% |
+| Passives per 100 words | 0.4 | 1.5 | 0.9 |
+| Sentences starting with a linker | 39% | 15% | 13% |
+| I / my per 100 words | 0.17 | 1.72 | 2.12 |
+
+Remaining gap (not changed by edits, needs the author's own sentences): linker starts and "For example" with a date or number. "I" rises because a method chapter's actor is the researcher; the essay's actor was a company.
