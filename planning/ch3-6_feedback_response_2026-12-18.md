@@ -95,3 +95,13 @@ Linker-start rate is not the issue (essay 39%, Ch3 19%, Ch4 14%). The difference
 Comments added (no text changes):
 - Ch3 (6): 3.5 criteria as subjects instead of First/Second/Third (corrects the earlier 30% comment; keep Instead, Likewise); 3.3 "Third" → "Then"; 3.3 two-item list → one sentence; 3.3 grammar "I wrote the questions were written"; 3.7 "Finally" with no list; 3.6 "For example" split.
 - Ch4 (3): 4.4 "Two further points" First/Second; 4.4 "In addition" join; 4.2 too few linkers (6%).
+
+## Round 5: check of author edits + structure detail (2026-12-18)
+
+Author edits since the last read (Ch3 only; Ch4 unchanged): 16 places, including 3.3 list → one sentence, "Then my supervisor", 3.5 active verbs, 3.4 "In short" and "In other words" removed, 3.6 bullet lists, 3.6 opener and "To sum up" removed, 3.7 "Finally" removed.
+
+Tracked suggestions (19, grammar only): 3.3 "with quotation required" → "and quotation required" + semicolon; 3.3 "based on the incident section" → "mainly because of"; 3.3 Castillo-Montoya "who participated in the actual sample…" → "who share the characteristics of the actual sample"; 3.5 "Second, I support" → "I supported", "Third, transferability" → "Transferability" (no "First" left), "I coded the text"; Temple sentences (article, verb agreement); 3.6 "It's rests", "gave agreement" → "gave their consent", bullet "separate, optional call" merge, Teams sentence, OneDrive sentence, duplicate "once the thesis is accepted" + split, "tier; cases"; 3.6 fragment "For example, a smaller sample." → full clause; 3.7 missing space, NotebookLM "corrected where wrong by me" → active.
+
+Comments (14, "[Structure – detail]"): sentence-level frames for passives in 3.6 ¶1, ¶2, ¶4, ¶5 (5 comments, incl. repeat of the Teams sentence and the "not X but Y"), 3.7 ¶1 (S1 cause-first, S2/S3 active), 3.7 ¶2 ("In contrast" join), 3.7 ¶3 (Claude/NotebookLM active), 3.4 time order (optional), bullet-list punctuation.
+
+Verified: all suggested fixes render correctly with suggestions accepted.
