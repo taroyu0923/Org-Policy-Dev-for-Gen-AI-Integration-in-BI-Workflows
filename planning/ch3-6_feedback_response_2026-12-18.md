@@ -239,3 +239,9 @@ Meaning fixes inside grammar edits: "since the accounts are retrospective, the t
 Comments (6): Netherlands added in 3.2 but Table 3.1 and Case 2 say Belgium only; "mainly in English" vs 3.3 "mix of Mandarin and English"; deleted AI-disclosure sentences (two code comments edited by the AI client in 3.4; Claude use in 3.7, which 3.6 still cross-references); the Fereday fact; the split recruiting paragraph in 3.1.
 
 Verified: the Doc text with all suggestions accepted matches the planned text exactly; no punctuation errors left.
+
+## New revise method, tested on Ch1 (2026-12-19)
+
+The author asked to change the method for the next session: Claude gives a structure summary (job of each section, logic flow, paragraph pattern, content points and sources as notes), and the author rewrites the whole chapter. Ch1 plan: `planning/ch1_structure_summary_2026-12-19.md` (also as a Google Doc), with a blank "Ch1 rewrite (Albert)" Doc that holds only the section headings, so the old draft is not in view while writing. The summary uses note fragments, not sentences, and includes the checklist from the reviewer feedback and the essay comparison, plus three consistency checks against the author's new Ch3 (BI practitioner definition in 1.4 vs 3.2; interview language; the Netherlands case).
+
+Open from the Ch3 grammar round: the author confirmed one organisation is in the Netherlands; which case it is (and the Table 3.1 change) is still to be answered.
