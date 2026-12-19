@@ -296,3 +296,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - New definitions planned in 4.1: "own incident" and "fork" (not defined anywhere so far); "use" with what each incident type means.
 - Decision D1 for Albert: themes numbered 1, 3, 2 in section order (4.3/4.4/4.5; Table 4.3; Ch5 5.2–5.4). Recommended: renumber in section order.
 - Other fixes in the plan: split 4.4 ¶5 and 4.5 ¶12 (over 200 words); fix "In these two incidents at least" (4.4); Table 4.1 column "Next time" → "Similar case later"; no First/Second/Third openers in 4.3.
+
+## Ch5 rewrite plan (2026-12-19)
+
+- New Google Doc "Ch5 rewrite (Albert)" (id 1vDaRA8yr4XPChnEOS4uhrgf6p2_wAJGJiqyquW8szxU) and `planning/ch5_structure_summary_2026-12-19.md`: same method (grey 9 pt plan + ✎ slot per paragraph).
+- 37 paragraph plans: 5.1 (3), 5.2 (8), 5.3 (7), 5.4 (6), 5.5 (5), 5.6 (8). Target prose about 3,800 words (3,425–4,065; now about 4,200). Paragraphs over 200 words split (5.2 ¶3, ¶4; 5.3 ¶2, ¶3; 5.4 ¶3; 5.5 ¶3).
+- 42 source cards with original wording + model paraphrase, from the verified Ch2 plan and earlier Ch3 drafts; ACM pages given as the page within the article. Five cards are marked "Summary, not the source's wording".
+- Decisions: D1 theme numbers (as Ch4); D2 shorten 5.1 answers (repeat of 4.6 and 6.1). Style: no First/Second/Third openers outside 5.6; no "To sum up".
