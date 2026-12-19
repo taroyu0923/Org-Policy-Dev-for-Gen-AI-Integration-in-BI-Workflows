@@ -67,7 +67,7 @@ Chapter 2 reviews the literature by following the path a rule is assumed to take
 
 This chapter traces the trajectory that the literature assumes a rule follows (Figure 2.1). It begins by examining how rules arrive (this section), then addresses cases in which practice precedes formal rules and the tension between asking and acting (Sections 2.2 and 2.3). Subsequent sections explore the role of rulings and intermediaries (Section 2.4) and whether feedback travels upward (Section 2.5), before concluding with the two analytical lenses and the research gap (Section 2.6).
 
-![Figure 2.1. The path that the literature assumes a rule takes, and the structure of Chapter 2](../chapters/figures/fig2_1_rule_path.png)
+![Figure 2.1. The path a rule is assumed to take, as followed in this chapter](../chapters/figures/fig2_1_rule_path.png)
 
 *Note.* Created by the author in Python (matplotlib). An AI assistant was used to help write the plotting code.
 
@@ -155,7 +155,7 @@ However, the typology shows what governance reaches the practitioner, not how th
 
 The first gap is the absence of the governed. Of the 36 governance sources screened for this review, 28 or 29 (78–81%) contain no account of how staff below the rule-setting level receive AI governance (Figure 2.2). The range reflects one study of information governance whose interviews with executives report users' behaviour at second hand (Section 3.7). Authors in this literature name the gap themselves. For example, @birkstedt2023themesgaps call for research on how individuals carry out AI governance. @responsibleaigovreview state that the individual's role in the organisation has been mostly overlooked, and @mantymaki2022definingaigov hold that in-depth interviews and ethnography can give this understanding. However, where fieldwork exists, it reaches staff at second hand. For example, @tallon2013informationartifact note that the interviews were with IT executives, not users. In their field study, @papagiannidis2023towardaigov selected respondents in key positions, such as managers and lead developers. Thus, their account of employees who would not use the new technologies is reported by the developers who met that resistance. Outside the 36 governance sources, the one study in this review that applies sensemaking to AI integration has the same limit. @balasooriya2026sensemaking interviewed the chief executive, top managers and middle managers of each of two manufacturers. They concede their study may have overlooked the tensions, failures or resistance that often come with digital change.
 
-![Figure 2.2. Accounts of how staff receive AI governance in the 36 screened governance sources (rule R1)](../chapters/figures/fig2_2_screening.png)
+![Figure 2.2. Governance sources by what they report about how staff below the rule-setting level receive AI governance (n = 36; screening method in Section 3.7)](../chapters/figures/fig2_2_screening.png)
 
 *Note.* Created by the author in Python (matplotlib). An AI assistant was used to help write the plotting code.
 

@@ -13,9 +13,9 @@ TITLES = {1: "Introduction", 2: "Literature review", 3: "Method",
           4: "Findings", 5: "Discussion", 6: "Conclusion"}
 # Figures are created by the author with chapters/figures/code/make_figures.py
 FIGS = {
-    "(Figure 2.1)": ("Figure 2.1. The path that the literature assumes a rule takes, and the structure of Chapter 2",
+    "(Figure 2.1)": ("Figure 2.1. The path a rule is assumed to take, as followed in this chapter",
                      "../chapters/figures/fig2_1_rule_path.png"),
-    "(Figure 2.2)": ("Figure 2.2. Accounts of how staff receive AI governance in the 36 screened governance sources (rule R1)",
+    "(Figure 2.2)": ("Figure 2.2. Governance sources by what they report about how staff below the rule-setting level receive AI governance (n = 36; screening method in Section 3.7)",
                      "../chapters/figures/fig2_2_screening.png"),
 }
 NOTE = ("*Note.* Created by the author in Python (matplotlib). "

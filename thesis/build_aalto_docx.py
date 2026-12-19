@@ -1,0 +1,159 @@
+"""Build the thesis in the Aalto Word template.
+
+Keeps the template's cover, abstract page, preface, AI statement, abbreviations,
+table of contents and appendices. Replaces Chapters 1-6 and the reference list
+with the final draft (citations rendered in APA 7 by pandoc). Uses the template's
+own styles (Title 1/2/3 (numbered), Body Text, Body text (indented), Caption,
+Description of the table) and its table formats.
+
+Run from the repository root:
+  python thesis/build_final_draft.py
+  pandoc thesis/final_draft_v1_2026-12-19.md --citeproc --bibliography literature/references.bib \
+      --csl thesis/apa.csl -t json -o thesis/final_draft.ast.json
+  python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx \
+      thesis/final_draft.ast.json thesis/final_draft_v1_2026-12-19_Aalto.docx chapters/figures
+Open the result in Word and accept "update fields" so the table of contents and page numbers refresh.
+"""
+import json, re, copy, sys, os
+import docx
+from docx.shared import Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from lxml import etree
+W='{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+TPL, AST, OUT, FIGDIR = sys.argv[1:5]
+d = docx.Document(TPL)
+ast = json.load(open(AST))
+kids = list(d.element.body.iterchildren())
+txt = lambda k: ''.join(etree._Element.xpath(k, './/text()'))
+i_intro = next(i for i,k in enumerate(kids) if txt(k)=='Introduction' and i>40)
+i_refs  = next(i for i,k in enumerate(kids) if txt(k)=='References' and i>i_intro)
+i_appA  = next(i for i,k in enumerate(kids) if txt(k).startswith('A. Interview protocol'))
+# prototype tables (by caption number) and reference paragraph format
+protos = {}
+for i in range(i_intro, i_refs):
+    m = re.match(r'Table (\d\.\d)\.', txt(kids[i]))
+    if m: protos[m.group(1)] = copy.deepcopy(kids[i+1])
+ref_pPr = copy.deepcopy(kids[i_refs+1].find(W+'pPr'))
+anchor = kids[i_refs]
+anchor_app = kids[i_appA]
+for k in kids[i_intro:i_refs] + kids[i_refs+1:i_appA]:
+    k.getparent().remove(k)
+
+def inl(xs, out, it=False, bd=False):
+    for x in xs:
+        t = x['t']; c = x.get('c')
+        if t == 'Str': out.append((c, it, bd))
+        elif t in ('Space', 'SoftBreak', 'LineBreak'): out.append((' ', it, bd))
+        elif t == 'Emph': inl(c, out, True, bd)
+        elif t == 'Strong': inl(c, out, it, True)
+        elif t == 'Quoted':
+            q = ('“','”') if c[0]['t']=='DoubleQuote' else ('‘','’')
+            out.append((q[0], it, bd)); inl(c[1], out, it, bd); out.append((q[1], it, bd))
+        elif t == 'Cite': inl(c[1], out, it, bd)
+        elif t in ('Link', 'Span'): inl(c[1], out, it, bd)
+        elif t == 'Code': out.append((c[1], it, bd))
+        elif t in ('Superscript','Subscript','SmallCaps','Underline','Strikeout'): inl(c, out, it, bd)
+        elif t == 'Note': pass
+        elif t == 'RawInline': pass
+        else: raise ValueError(t)
+    return out
+def runs_text(r): return ''.join(s for s,_,_ in r)
+def para(style, runs, before=None):
+    before = anchor if before is None else before
+    p = d.add_paragraph(style=style)
+    # merge runs with equal formatting
+    merged = []
+    for s, it, bd in runs:
+        if merged and merged[-1][1:] == (it, bd): merged[-1] = (merged[-1][0]+s, it, bd)
+        else: merged.append((s, it, bd))
+    for s, it, bd in merged:
+        r = p.add_run(s); r.italic = it or None; r.bold = bd or None
+    before.addprevious(p._p); return p
+def set_cell(cell, text):
+    ps = cell.findall(W+'p'); p = ps[0]
+    for extra in ps[1:]: cell.remove(extra)
+    rs = p.findall(W+'r'); rPr = copy.deepcopy(rs[0].find(W+'rPr')) if rs and rs[0].find(W+'rPr') is not None else None
+    for r in p.findall(W+'r') + p.findall(W+'hyperlink'): p.remove(r)
+    r = etree.SubElement(p, W+'r')
+    if rPr is not None: r.append(rPr)
+    t = etree.SubElement(r, W+'t'); t.text = text; t.set('{http://www.w3.org/XML/1998/namespace}space', 'preserve')
+def table(num, rows):
+    tb = copy.deepcopy(protos[num]); trs = tb.findall(W+'tr')
+    head, body = trs[0], trs[1] if len(trs)>1 else trs[0]
+    for tr in trs: tb.remove(tr)
+    for ri, row in enumerate(rows):
+        tr = copy.deepcopy(head if ri==0 else body); tcs = tr.findall(W+'tc')
+        assert len(tcs) == len(row), (num, len(tcs), len(row), row)
+        for tc, val in zip(tcs, row): set_cell(tc, val)
+        tb.append(tr)
+    anchor.addprevious(tb)
+def cell_text(cell): # pandoc 3 cell: [attr, align, rowspan, colspan, blocks]
+    out = []
+    for b in cell[4]: out += inl(b['c'], [])
+    return runs_text(out).strip()
+
+prev = 'head'; last_caption = None; chapter = 0
+for b in ast['blocks']:
+    t, c = b['t'], b.get('c')
+    if t == 'Header':
+        lvl, text = c[0], runs_text(inl(c[2], []))
+        if lvl == 1:
+            if text == 'References': continue
+            chapter += 1; para('Title 1 (numbered)', [(re.sub(r'^Chapter \d+ ', '', text), False, False)])
+        else:
+            para('Title %d (numbered)' % lvl, [(re.sub(r'^\d+(\.\d+)+\s+', '', text), False, False)])
+        prev = 'head'
+    elif t == 'Para':
+        r = inl(c, []); s = runs_text(r)
+        if re.match(r'^Table \d\.\d\. ', s):
+            para('Caption', r).paragraph_format.keep_with_next = True; last_caption = s.split('.')[0][6:] + '.' + s.split('.')[1]; prev = 'cap'
+        elif s.startswith('Note.'):
+            r = [('Note.', True, False)] + [(x[0][5:] if i==0 else x[0], x[1], x[2]) for i,x in enumerate(r)]
+            r = [x for x in r if x[0]]
+            para('Description of the table', r); prev = 'note'
+        else:
+            para('Body Text' if prev == 'head' else 'Body text (indented)', r); prev = 'body'
+    elif t == 'BulletList':
+        for item in c:
+            r = inl(item[0]['c'], []); s = runs_text(r)
+            if not re.match(r'^(Main question|SQ\d)', s): r = [('• ', False, False)] + r
+            para('Body Text', r)
+        prev = 'list'
+    elif t == 'Table':
+        num = re.match(r'Table (\d\.\d)', last_caption_full).group(1) if False else last_caption
+        thead = c[3][1]; tbodies = c[4]
+        rows = [[cell_text(cl) for cl in row[1]] for row in thead]
+        for tbd in tbodies:
+            rows += [[cell_text(cl) for cl in row[1]] for row in tbd[3]]
+        table(num, rows); prev = 'table'
+    elif t == 'Figure':
+        cap = runs_text(inl(c[1][1][0]['c'], [])) if c[1][1] else ''
+        img = c[2][0]['c'][0]['c'][2][0]
+        path = os.path.join(FIGDIR, os.path.basename(img))
+        p = para('Body Text', [])
+        p.paragraph_format.keep_with_next = True
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        if os.path.exists(path): p.add_run().add_picture(path, width=Cm(14))
+        else: p.add_run('[Insert ' + cap.split('.')[0] + ' here: the image that you create with chapters/figures/code/make_figures.py]').italic = True
+        para('Caption', [(cap, False, False)]); prev = 'fig'
+    elif t == 'Div':  # references
+        for entry in c[1]:
+            for blk in entry['c'][1]:
+                p = para('Body Text', inl(blk['c'], []), before=anchor_app)
+                old = p._p.find(W+'pPr'); p._p.replace(old, copy.deepcopy(ref_pPr))
+    else:
+        raise ValueError(t)
+# AI statement: one sentence on the figures, after the ATLAS.ti line
+for p in d.paragraphs:
+    if p.text.startswith('ATLAS.ti 26.2 was used with its built-in AI features turned off.'):
+        new = copy.deepcopy(p._p); p._p.addnext(new)
+        from docx.text.paragraph import Paragraph
+        np_ = Paragraph(new, p._parent)
+        for r in np_.runs[1:]: r._r.getparent().remove(r._r)
+        np_.runs[0].text = 'I created Figures 2.1 and 2.2 myself by running that Python code; no AI tool generated the figure images.'
+        break
+# ask Word to refresh the table of contents and fields on opening
+st = d.settings.element
+if st.find(W+'updateFields') is None:
+    u = etree.SubElement(st, W+'updateFields'); u.set(W+'val', 'true')
+d.save(OUT); print('saved', OUT)
