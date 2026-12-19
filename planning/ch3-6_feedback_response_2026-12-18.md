@@ -269,3 +269,21 @@ Grammar and form: verb agreement (plural verbs for multi-author keys), fragments
 Source corrections (model paraphrases from the plan had been placed under the wrong source): 2.1 ¶1 Birkstedt vs Abraham, and "whether it reaches them or not" reversed; 2.1 ¶2 corporate vs data governance (Mäntymäki); 2.3 ¶4 time-pressure finding (Rakova, not Nahar); 2.4 ¶3 ruling-meaning sentence not Weick's; 2.5 ¶1 two unquoted verbatim source phrases (Janssen p. 44; Joshi) paraphrased; 2.5 ¶2 Asatiani paragraph restored (it carried the 2025 review's and Silic's points); 2.5 ¶4 Rakova seniority point and reversed first sentence; 2.5 voice paragraph had three Dutton & Ashford points; 2.6 ¶2 sensegiving definition and Weick definition.
 
 Verified: with all suggestions accepted, all 37 paragraphs match the planned text exactly; no markdown asterisks or "'s case" left.
+
+## Supervisor citation check, Ch1–Ch6 (2026-12-19)
+
+Supervisor points: (1) unclear locators such as "p. 173:10" and pages in "see also" citations; (2) section locators such as "Section IV.D"; (3) page numbers on paraphrases; (4) 3.4 "Braun and Clarke distinguish" needs a citation.
+
+Audit of the current Google Docs (accepted view, author prose only):
+- Lu, Balogun "see also" and Joshi section locators: no longer in the author's prose of any current Doc.
+- All remaining page locators in Ch2 and Ch3 sit on direct quotes (APA requires them).
+- Ch3 3.4: "@braun2021onesize distinguish three families" – citation present.
+- Ch4 has no literature citations. Ch5 has no locators. Ch6 has no citations.
+
+Tracked fixes sent:
+- Ch1 rewrite: `@ain2019bisucces describe` → `@ain2019bisuccess [p. 1] describe` (key typo; quote needs page, p. 1 per notes). 1 comment.
+- Ch2 rewrite (prose): stickystories `secs. 3.1–3.2` → `p. 8` (quote "extra paperwork", Section 3.2, p. 8); agenticai `pp. 4, 14` → `p. 14` (only the quote takes a page); "The later review by @responsibleaigovreview define" → "defines".
+- Ch2 rewrite (grey source cards): ACM locators converted to page within article (Lu "p. 173:10" → "p. 10", Rakova "p. 7:15" → "p. 15" etc.); all Joshi "sec." locators removed (Joshi has no printed pages, so paraphrase only). 2 comments explain the rule.
+- Total: 1 + 30 suggestions, 1 + 5 comments. Verified by re-read: no "p. N:N" or "sec." locators left in Ch2.
+
+Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still contain the old locators; update them when the author approves the Docs.
