@@ -144,7 +144,7 @@ for b in ast['blocks']:
     else:
         raise ValueError(t)
 # AI statement: one sentence on the figures, after the ATLAS.ti line
-for p in d.paragraphs:
+for p in ([] if any('created Figures 2.1 and 2.2' in q.text for q in d.paragraphs) else d.paragraphs):
     if p.text.startswith('ATLAS.ti 26.2 was used with its built-in AI features turned off.'):
         new = copy.deepcopy(p._p); p._p.addnext(new)
         from docx.text.paragraph import Paragraph

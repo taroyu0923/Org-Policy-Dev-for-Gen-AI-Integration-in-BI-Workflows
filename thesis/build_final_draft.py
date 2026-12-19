@@ -18,8 +18,7 @@ FIGS = {
     "(Figure 2.2)": ("Figure 2.2. Governance sources by what they report about how staff below the rule-setting level receive AI governance (n = 36; screening method in Section 3.7)",
                      "../chapters/figures/fig2_2_screening.png"),
 }
-NOTE = ("*Note.* Created by the author in Python (matplotlib). "
-        "An AI assistant was used to help write the plotting code.")
+NOTE = "*Note.* Created by the author in Python (matplotlib)."
 
 parts = ["---",
          "title: \"Governance Seen from Below: How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI\"",

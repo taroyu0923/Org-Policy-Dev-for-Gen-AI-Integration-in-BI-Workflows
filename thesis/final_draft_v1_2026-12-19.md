@@ -69,7 +69,7 @@ This chapter traces the trajectory that the literature assumes a rule follows (F
 
 ![Figure 2.1. The path a rule is assumed to take, as followed in this chapter](../chapters/figures/fig2_1_rule_path.png)
 
-*Note.* Created by the author in Python (matplotlib). An AI assistant was used to help write the plotting code.
+*Note.* Created by the author in Python (matplotlib).
 
 This section establishes what counts as a rule for BI practitioners. The literature defines organisational AI governance as a means of regulating conduct. For example, @mantymaki2022definingaigov define it as a set of rules, practices, processes and tools that keeps an organisation's AI use in line with its strategy and values, the law and its ethical principles. They also describe its elements as ways of steering behaviour so that it stays within acceptable limits and moves in the desired direction [@mantymaki2022definingaigov]. @birkstedt2023themesgaps build their review on the same elements, and @abraham2019datagovframework describe data governance in parallel: it sets formal data policies, standards and procedures and checks that people follow them. These definitions are conceptual, but they set what the rest of the literature means by a rule. In this study, a 'rule' is any expectation about what BI practitioners may or may not do with generative AI, however it reaches them. For instance, it can be a document, a ruling on a request, a blocked tool or advice from a colleague.
 
@@ -123,9 +123,11 @@ Sections 1.2 and 2.5 noted that governance is described as changing continuously
 
 This leaves three questions for the findings.
 
-- When a practitioner asks, who answers, and is that person an intermediary or a rule-maker?
-- Does a ruling stay with the case, or does it become a working rule for later cases?
-- If the full rule document and a ruling are both available, which one does a practitioner act on?
+When a practitioner asks, who answers, and is that person an intermediary or a rule-maker?
+
+Does a ruling stay with the case, or does it become a working rule for later cases?
+
+If the full rule document and a ruling are both available, which one does a practitioner act on?
 
 These questions cannot be answered from rule documents alone, because a working rule may never be written down. They need the practitioner's own account of specific cases. Section 2.5 turns to the last part of the path, whether anything travels back up.
 
@@ -157,7 +159,7 @@ The first gap is the absence of the governed. Of the 36 governance sources scree
 
 ![Figure 2.2. Governance sources by what they report about how staff below the rule-setting level receive AI governance (n = 36; screening method in Section 3.7)](../chapters/figures/fig2_2_screening.png)
 
-*Note.* Created by the author in Python (matplotlib). An AI assistant was used to help write the plotting code.
+*Note.* Created by the author in Python (matplotlib).
 
 Who has been studied when practitioners are studied is the second gap. The closest analogue, @rakova2021practitionerperspectives, recruited interviewees whose work related to responsible AI. Of their 26 participants, 15 held official responsible AI roles and 11 volunteered time for the work, so the study sampled governance's carriers. In contrast, the non-champion study [@stickystories2025, p. 8] observed a single organisation in which mandated responsible AI templates were treated as "extra paperwork". Ordinary analysts who receive a rule restricting a tool they want to use sit between these two populations. Within this literature, they have not been studied as recipients, but research on change recipients questions the passivity that the word implies. @maitlis2014sensemaking also state that organisational members are not just passive receivers of meaning. In the restructuring case introduced in Section 2.1, @balogun2004restructuring write that recipients also create change, and that the term, which suggests passive acceptance, may be wrong.
 
@@ -239,21 +241,31 @@ The study followed Aalto University's guidance on research ethics and research i
 
 I obtained consent with my supervisor's template for interview studies, adapted to this study as one form that combined the information about the study with the consent itself. The form described:
 
-- The procedure
-- Voluntary participation
-- Confidentiality
-- The use of third-party and AI software
-- Data retention
-- Risks and benefits
+The procedure
+
+Voluntary participation
+
+Confidentiality
+
+The use of third-party and AI software
+
+Data retention
+
+Risks and benefits
 
 Participants consented either by signing the form or by replying to the email that sent it, and all seven participants gave their consent before their interview. As the student researcher, I was the controller of the personal data, and the legal basis for processing was consent. Furthermore, the form separated the conditions of taking part from six optional permissions, each answered yes or no:
 
-- Audio recording
-- Anonymised quotation
-- Viewing internal documents in a separate, optional call
-- Quoting from those documents
-- Checking a summary of the interview
-- Receiving a summary of the findings
+Audio recording
+
+Anonymised quotation
+
+Viewing internal documents in a separate, optional call
+
+Quoting from those documents
+
+Checking a summary of the interview
+
+Receiving a summary of the findings
 
 Agreeing to a document being viewed did not imply agreeing to its quotation. In addition, a personal-capacity clause stated that participants spoke for themselves rather than for their employer and could skip any question covered by an agreement with it. Participants could also withdraw up to four weeks after their interview.
 
@@ -634,11 +646,17 @@ For BI practitioners, the fork matters. When participants acted at once, the wor
 
 ## 6.4 Limits and further research
 
-The limits of the evidence are stated in Section 5.6 and are not repeated here. Five directions for further research follow from them. First, further studies could include the side of those who make the rules and several participants in each organisation. Each case here is one person’s view, and no one who set the rules was interviewed (Section 5.6). With both sides, the cascade of tiers and the role of champions, which this study could not test, could be examined (Section 5.4). In my view, this direction is the most needed, because the part of governance that stayed hidden in these cases is how structural decisions are made (Section 5.5).
+The limits of the evidence are stated in Section 5.6 and are not repeated here. Five directions for further research follow from them.
 
-Second, the order of rules and use remains open. In Cases 2 and 3 the rules came before use, while in Cases 5 and 6 use came first (Section 5.3). However, whether use that began before a rule continued as a habit could not be traced, because the probe was not asked in three cases and the other three reported no such use (Section 4.6). Third, studies over time could follow how a ruling on one request becomes a standing rule, or does not. Here, change was reported only as what participants could and could not see (Section 3.4), and the probe on standing rules was not asked in two cases (Section 5.6).
+Further studies could include the side of those who make the rules and several participants in each organisation. Each case here is one person’s view, and no one who set the rules was interviewed (Section 5.6). With both sides, the cascade of tiers and the role of champions, which this study could not test, could be examined (Section 5.4). In my view, this direction is the most needed, because the part of governance that stayed hidden in these cases is how structural decisions are made (Section 5.5).
 
-Fourth, research could examine whether analysts without managerial standing can sell issues upward, a question that Section 2.5 left open. The one request that changed practice came from a team with a precedent, which is consistent with issue selling but cannot show it (Section 5.4). Finally, the claims marked “not addressed” in Table 5.1, such as the claim that over-control drives use around the rules and the claim that governance evolves continuously, remain untested by these data, not refuted. They need designs that can reach them, for example with the view from above or with observation over time.
+The order of rules and use remains open. In Cases 2 and 3 the rules came before use, while in Cases 5 and 6 use came first (Section 5.3). However, whether use that began before a rule continued as a habit could not be traced, because the probe was not asked in three cases and the other three reported no such use (Section 4.6).
+
+Studies over time could follow how a ruling on one request becomes a standing rule, or does not. Here, change was reported only as what participants could and could not see (Section 3.4), and the probe on standing rules was not asked in two cases (Section 5.6).
+
+Research could examine whether analysts without managerial standing can sell issues upward, a question that Section 2.5 left open. The one request that changed practice came from a team with a precedent, which is consistent with issue selling but cannot show it (Section 5.4).
+
+Finally, the claims marked “not addressed” in Table 5.1, such as the claim that over-control drives use around the rules and the claim that governance evolves continuously, remain untested by these data, not refuted. They need designs that can reach them, for example with the view from above or with observation over time.
 
 In these six cases, seen from below, the governance of generative AI in BI work was mostly a matter of rules completed at the point of use. This study shows how practitioners completed them and where their requests stopped. The next step is to examine the same rules from above.
 
