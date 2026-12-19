@@ -245,3 +245,9 @@ Verified: the Doc text with all suggestions accepted matches the planned text ex
 The author asked to change the method for the next session: Claude gives a structure summary (job of each section, logic flow, paragraph pattern, content points and sources as notes), and the author rewrites the whole chapter. Ch1 plan: `planning/ch1_structure_summary_2026-12-19.md` (also as a Google Doc), with a blank "Ch1 rewrite (Albert)" Doc that holds only the section headings, so the old draft is not in view while writing. The summary uses note fragments, not sentences, and includes the checklist from the reviewer feedback and the essay comparison, plus three consistency checks against the author's new Ch3 (BI practitioner definition in 1.4 vs 3.2; interview language; the Netherlands case).
 
 Open from the Ch3 grammar round: the author confirmed one organisation is in the Netherlands; which case it is (and the Table 3.1 change) is still to be answered.
+
+## Ch2 prepared with the new method (2026-12-19)
+
+`planning/ch2_structure_summary_2026-12-19.md` and the Google Doc "Ch2 rewrite (Albert)" (https://docs.google.com/document/d/19Ym6s8r2ftcvE8l5pAWD8EhVCAs0jygrmPCL7VDNDIg/edit). 37 paragraph plans (the old 30 paragraphs, with the six long ones split), each with job, pattern, points, sources (source card), and for every direct quote the verified original with its citation plus a model paraphrase; 14 quotes marked KEEP. Coverage checked by construction: each old sentence falls in exactly one new paragraph; 119 of 119 quotes assigned. Heading 2.5 planned as "Is anything escalated?".
+
+Correction: my earlier [Check – page] comment in the Ch2 revised Doc (Tallon et al. quote "p. 165 in 2.1 vs p. 168 in 2.6") was wrong; both cite p. 168, and p. 165 belongs to the previous sentence. A correction comment was added at the same place.
