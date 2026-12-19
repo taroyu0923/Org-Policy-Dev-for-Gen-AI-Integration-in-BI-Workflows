@@ -109,7 +109,20 @@ Job: say what the study aims to add, then give the map.
 
 Only one of 1.5 ¶2 and 1.6 ¶1 should use "First / Second / Third". In the other, use a colon list.
 
-## 5. Checklist for the rewrite (from the reviewer feedback and the style comparison)
+## 5. Source cards (original argument in short)
+
+From the source notes in `literature/notes/` (E5, E6, B1, D1, G1, B9, A8, G4). The same cards are in the rewrite Doc, under each paragraph and at the end.
+
+- @ain2019bisuccess – review of 111 BI studies (2000–2019). Argues: BI research looks mostly from the organisation and system side; the user side less often; BI value depends on how end users use it; over 70% of BI projects miss expected returns.
+- @gu2024analystsverify – user study, 22 professional analysts at one large software company, AI-generated analyses. Argues: LLM assistants move analysts from writing analyses to checking them; tools give little support; even experts over-rely. Detail: analysts first check the procedure (what did the AI do?), then the data (does it make sense?).
+- @taeihagh2025govgenai – conceptual review for a special issue. Argues: governance research lags behind GenAI; GenAI risks (hallucination, sensitive information, opacity) exceed reactive regulation; calls for adaptive governance. Detail: names seven GenAI risk types.
+- @responsibleaigovreview (Papagiannidis et al., 2025) – review of 48 articles. Argues: firms have responsible AI principles but struggle to put them into practice; principles keep changing with each new AI type; offers the structural/procedural/relational typology used later.
+- @haag2017shadowit – conceptual overview. Argues: shadow IT = IT built, introduced or used without approval; use can be open or hidden; restricting it can push use into secrecy.
+- @silic2025shadowai – survey of 140 IT professionals and executives + eight executive interviews. Argues: Shadow AI inherits shadow IT risks and adds new ones; policies lag behind practice ('governance drift zone'). Detail: approval awareness 4.4 of 7; training received 3.2 vs importance 5.8.
+- @mantymaki2022definingaigov – conceptual paper. Argues: AI governance research is fragmented; defines AI governance as a system of rules, practices, processes and tools that aligns AI use with strategy, law and ethics; places it inside corporate and IT governance.
+- @weick2005organizing – conceptual essay. Argues: sensemaking is how people notice and label unclear cues and act on them; plausibility matters more than accuracy.
+
+## 6. Checklist for the rewrite (from the reviewer feedback and the style comparison)
 
 - Direct quotes: at most 4 in the chapter (Ain BI-system definition, optionally Gu "analysts' focus", optionally "a continuous state of flux", Haag shadow-IT definition). Everything else paraphrased.
 - Page numbers only after direct quotes. No page after a paraphrase.
@@ -121,6 +134,6 @@ Only one of 1.5 ¶2 and 1.6 ¶1 should use "First / Second / Third". In the othe
 - Keep the aim and the three questions word for word.
 - Cross-references stay as section numbers (2.1, 2.6, 3.2 …).
 
-## 6. After you write
+## 7. After you write
 
 Tell me when the chapter is done. I will then (1) check grammar as tracked suggestions, (2) check facts and cross-references against Ch2–Ch6, and (3) compare the chapter's style with your essay using the same measures as before.
