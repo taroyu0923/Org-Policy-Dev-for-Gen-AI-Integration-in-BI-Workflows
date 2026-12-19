@@ -287,3 +287,12 @@ Tracked fixes sent:
 - Total: 1 + 30 suggestions, 1 + 5 comments. Verified by re-read: no "p. N:N" or "sec." locators left in Ch2.
 
 Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still contain the old locators; update them when the author approves the Docs.
+
+## Ch4 rewrite plan (2026-12-19)
+
+- New Google Doc "Ch4 rewrite (Albert)" (id 19LDX9M2fGW1kwV2rkIhtctYOgPmM7se7vIyxDnuqbU0) and `planning/ch4_structure_summary_2026-12-19.md`: same method as Ch1–Ch2 (grey 9 pt plan + ✎ slot per paragraph).
+- 52 paragraph plans: 4.1 (4), 4.2 (1 + 3 per case = 19; run-in labels replaced by topic sentences), 4.3 (9), 4.4 (7), 4.5 (9), 4.6 (4). Target prose about 5,800 words (5,400–6,300; now about 6,900).
+- Quotes (11, Albert's translations): 5 KEEP, 4 shortened with "…" (verbatim pieces, checked by script), 1 paraphrase (Case 5 "fairly loose"), 1 shorten-or-paraphrase (Case 7 whitelist). Quote words about 580 (now about 830).
+- New definitions planned in 4.1: "own incident" and "fork" (not defined anywhere so far); "use" with what each incident type means.
+- Decision D1 for Albert: themes numbered 1, 3, 2 in section order (4.3/4.4/4.5; Table 4.3; Ch5 5.2–5.4). Recommended: renumber in section order.
+- Other fixes in the plan: split 4.4 ¶5 and 4.5 ¶12 (over 200 words); fix "In these two incidents at least" (4.4); Table 4.1 column "Next time" → "Similar case later"; no First/Second/Third openers in 4.3.
