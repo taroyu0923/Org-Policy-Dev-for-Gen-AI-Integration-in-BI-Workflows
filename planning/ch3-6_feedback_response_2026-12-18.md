@@ -227,3 +227,15 @@ Ch2 – 33 page numbers removed from paraphrases (footnote pages kept); heading 
 Humanizer check of Claude's own suggestions: replacements are plain ("is escalated", citation key), no new contrasts or AI verbs. Verified with suggestions accepted: no paraphrase sentence keeps a page number; heading and fixes read correctly; no broken brackets.
 
 Note for the repository update later: the 2.5 heading change affects only the title; cross-references use section numbers.
+
+## Ch3 grammar check of the author's final revision (2026-12-19)
+
+The author rewrote large parts of Ch3 and changed some facts "based on the real situation". All 39 earlier tone edits and the 7 humanizer fixes had been accepted first.
+
+79 tracked grammar suggestions (author's wording kept where possible): subject–verb agreement, fragments ("Referring to … study, which define …", "Starting from an unclear case, to a fork …", "Familiarisation being …"), comma splices, missing periods, double spaces, wrong linkers ("Alternatively" ×2 → "In addition" / "Furthermore"; "Likewise" after "However" removed; "Nevertheless" → "However"), citation form ("[@gremler2004cit, p. 76] stated" → "@gremler2004cit [p. 76] state"; "[@castillomontoya2016ipr]' s claim" → "according to @castillomontoya2016ipr"; "concept@balasooriya2026sensemaking" → named; "Citing to @braun2021onesize case, distinguish" → "@braun2021onesize distinguish", feedback point 3), and the garbled "I from six of them from a total 7 analysed cases" → "I interviewed seven people and analysed six cases".
+
+Meaning fixes inside grammar edits: "since the accounts are retrospective, the technique's originator acknowledged …" (false cause) → two sentences; Rakova reference reworded so it no longer says that excluded people "recruited people"; the 3.7 "search log" sentence restored so that "the search log" has a referent; the Fereday sentence corrected (the author re-coded, not Fereday and Muir-Cochrane).
+
+Comments (6): Netherlands added in 3.2 but Table 3.1 and Case 2 say Belgium only; "mainly in English" vs 3.3 "mix of Mandarin and English"; deleted AI-disclosure sentences (two code comments edited by the AI client in 3.4; Claude use in 3.7, which 3.6 still cross-references); the Fereday fact; the split recruiting paragraph in 3.1.
+
+Verified: the Doc text with all suggestions accepted matches the planned text exactly; no punctuation errors left.
