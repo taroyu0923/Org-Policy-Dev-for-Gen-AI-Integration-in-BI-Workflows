@@ -26,3 +26,9 @@ Run these from the repository root:
 4. **Ch1 Google Doc.** The Doc still shows the last tracked suggestions as open. The export used the accepted text. Accept them in the Doc as well, so the Doc and the repo match.
 5. **Tables from earlier drafts.** Tables 1.1, 2.1, 2.2, 3.2 and 3.3 are not in the current chapter text. Add them back only if you still want them.
 6. **Front matter.** The abstract, acknowledgements, table of contents and appendices are not part of this build.
+
+## Version 1.1 (19 December 2026)
+- `final_draft_v1.1_2026-12-19_Aalto.docx` = Albert's own Word edits of v1, plus correct page numbers in the table of contents (70 entries).
+- The page numbers come from a PDF render with the real fonts (Georgia, Arial, Times New Roman) installed. The document has 80 pages.
+- Only the cached TOC page numbers changed. The TOC links (bookmarks) are intact, so in Word, right-click the TOC → Update Field → "Update page numbers only" also works after later edits.
+- Albert's Word edits are not yet copied back into `chapters/` or `final_draft_v1_2026-12-19.md`.
