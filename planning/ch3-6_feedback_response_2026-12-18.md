@@ -251,3 +251,11 @@ Open from the Ch3 grammar round: the author confirmed one organisation is in the
 `planning/ch2_structure_summary_2026-12-19.md` and the Google Doc "Ch2 rewrite (Albert)" (https://docs.google.com/document/d/19Ym6s8r2ftcvE8l5pAWD8EhVCAs0jygrmPCL7VDNDIg/edit). 37 paragraph plans (the old 30 paragraphs, with the six long ones split), each with job, pattern, points, sources (source card), and for every direct quote the verified original with its citation plus a model paraphrase; 14 quotes marked KEEP. Coverage checked by construction: each old sentence falls in exactly one new paragraph; 119 of 119 quotes assigned. Heading 2.5 planned as "Is anything escalated?".
 
 Correction: my earlier [Check – page] comment in the Ch2 revised Doc (Tallon et al. quote "p. 165 in 2.1 vs p. 168 in 2.6") was wrong; both cite p. 168, and p. 165 belongs to the previous sentence. A correction comment was added at the same place.
+
+## Ch1 rewrite – grammar check (2026-12-19)
+
+The author finished Ch1 in "Ch1 rewrite (Albert)" and asked for a grammar check without large structural changes. 37 tracked suggestions keep the author's paragraphs and order. Besides grammar they fix: a direct quote without a page (Ain p. 1 added); paraphrases cited with pages (Taeihagh pp. 3, 4; Weick p. 409 removed); missing citations on paraphrased points (Ain, Gu); a misattribution in 1.3 ¶1 ("They describe those rules as cascading…" said Mäntymäki et al. described the cascade; it is the literature, Section 2.1); "user side has been neglected" softened to "received less attention" (Ain: "less frequently considered"); a reversed meaning in 1.1 ¶4 (the motivation sentence); "nothing goes up" / "anything goes up" → "is escalated"; literal markdown "*rule*"; two pasted plan lines deleted. 1.5 ¶1: the typology added as the first lens, because the text named a "second" lens without a first.
+
+Comments (4): keep the aim word for word (original given); RQ list typed as markdown; 1.4 vs 3.2 definition consistency; optional sample sentence for 1.5.
+
+Verified: the Doc text with all suggestions accepted matches the planned text exactly.
