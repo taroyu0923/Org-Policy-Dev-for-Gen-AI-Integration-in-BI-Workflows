@@ -309,3 +309,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Albert chose Option A: themes numbered in section order – Theme 1 = 4.3 (working rules assembled), Theme 2 = 4.4 (form of use), Theme 3 = 4.5 (requests stop, decisions hidden). Table 4.3 rows: 1; 2; 3a requests stop; 3b decisions out of view. Ch5: 5.2 Theme 1, 5.3 Theme 2, 5.4 Theme 3.
 - The "D1" notes in both rewrite Docs were replaced with this wording (replaceAllText). In the Ch4 Doc one extra occurrence was in Albert's own copy of the 4.1 ¶2 points line (normal text); it received the same wording.
 - Still to change in the chapter text when rewritten: 4.4 "third theme" → Theme 2, 4.5 "second theme" → Theme 3, Table 4.3 rows, 5.3 and 5.4 openers.
+
+## Ch4 rewrite 4.1–4.2 – grammar, academic wording and CLUESS check (2026-12-20)
+
+- Doc "Ch4 rewrite (Albert)", Albert's text for 4.1 (4 ¶) and 4.2 (1 + 18 ¶), about 3,500 words.
+- 131 tracked suggestions (word-level diff of 25 corrected paragraphs, nearby changes merged), sent in 3 batches bottom-up; verified: accepted view = corrected text in all 25 paragraphs; 3 copied plan notes deleted.
+- Main language fixes: tense and agreement; "the participant" for "participants/the account/he/she" (anonymity, 3.6); "was not visible to the participant" for "not mentioned"; British spelling; full stop after run-in headings; "(ask)" for "(ask-first)"; (II) → (ii).
+- 15 CLUESS comments: Support ×7 (Ain citation removed – no literature in Ch4; half-year goal; "about a day" and "first step in debugging" per coded data; token limit per user vs shared account – question; token report → separate space; parent group decides; Case 3 outcome (yes, tool opened) missing – Albert to add); Coherence ×2 (five tags vs three run-in headings; financial-data concern is not an example of friction); Unity ×3 (plan notes); Language ×2 (incident count wording; pronouns/anonymity, "visible", spelling); Emphasis ×1 (run-in heading format).
