@@ -329,3 +329,12 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - Albert's decision: the four short 4.6 paragraphs (answers to the main question, SQ1, SQ2; open question + Table 4.3) become one paragraph (about 190 words).
 - Ch4 rewrite Doc: 4.6 plan replaced (EDIT mode, 4.6 had no author text): new section job, one ¶ plan with points (theme numbers, linkers "Here," / "In these cases,", clear SQ2 subject) and a model paragraph built from the current 4.6 wording; one ✎ slot; the writing line reset to normal text. Plan file updated.
+
+## Ch4 rewrite 4.3–4.5 – grammar, academic wording and CLUESS check (2026-12-20)
+
+- Same method as the 4.1–4.2 redo: minimal word-level suggestions, Albert's sentence structure kept where there is no error, participant quotes untouched, every insertion set to not bold.
+- 156 tracked suggestions in 30 corrected paragraphs (66% of Albert's words kept in place), sent bottom-up in 5 batches. Verified on a fresh read: all 30 corrected paragraphs are in the accepted view.
+- Main language fixes: "Interview results stated / Analysis claimed" → "The interviews show / The analysis shows"; tense and agreement; "In this section, it discusses" → "This section discusses"; British spelling; article and preposition errors.
+- Content fixes in the suggestions (checked against the coded data): 4.4 output-quality example ("about a hundred points", Case 7 A; Case 5 C query); Case 6 separate space after the token-limit report; fork sources in 4.3; the cut-off last sentence of 4.5 completed.
+- 13 comments: [Your turn – Table 4.1] caption and note joined, table missing; [Your turn – Table 4.2] table missing; APA block-quote format; Language (show vs claim/state); Support ×7 (cost reason rests on a single case, Case 2 not escalated, manager noticed, boundary comparison, act-now sources, agent summary, 4 of 6 cases); Coherence ×2 (output-quality incidents label; cut-off sentence).
+- Note: 9 insertions at the start of a paragraph show bold in suggestion view (inherited from the line before). Each carries a "bold off" style change under the same suggestion id, so accepting the suggestion gives plain text. An EDIT-mode style change on suggested text had no effect.
