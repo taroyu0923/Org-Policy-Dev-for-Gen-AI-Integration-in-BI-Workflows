@@ -324,3 +324,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Case 6: "a token limit for the account" (Albert's answer: token limit per account; staff share an account). Comments added: [Your turn – Case 3 outcome]; Case 6 "the participant, not the company, made sure nothing was sent out".
 - Albert was reviewing batches 1–2 while batches 3–5 were sent; positions checked against fresh reads before each send (0 mismatches).
 - Sentence variety check for Ch1–Ch6: `planning/sentence_variety_check_2026-12-20.md`.
+
+## Ch4 plan: 4.6 as one paragraph (2026-12-20)
+
+- Albert's decision: the four short 4.6 paragraphs (answers to the main question, SQ1, SQ2; open question + Table 4.3) become one paragraph (about 190 words).
+- Ch4 rewrite Doc: 4.6 plan replaced (EDIT mode, 4.6 had no author text): new section job, one ¶ plan with points (theme numbers, linkers "Here," / "In these cases,", clear SQ2 subject) and a model paragraph built from the current 4.6 wording; one ✎ slot; the writing line reset to normal text. Plan file updated.

@@ -221,19 +221,11 @@ Points: 0 of 6: a participant described how a rule decision was made · Case 6: 
 
 ### 4.6 Answering the research questions
 
-Section job: answer each question in two or three sentences, name the open question, and point to Table 4.3. No new facts. About 200 words + Table 4.3.
+Section job: answer the three questions in one paragraph, name the open question, and point to Table 4.3. No new facts. About 190 words + Table 4.3. (Decided on 20 December: the four short paragraphs are combined into one.)
 
-**¶1 – Main question · Pattern: THM · old draft: 4.6 ¶1 (49 words) · target: 45–55 words**  
-Points: restate the question in short · narrow written rule; working rule assembled at the point of use from talk, rulings, set-ups and own readings of gaps and signals (4.3)  
-
-**¶2 – SQ1 · Pattern: THM · old draft: 4.6 ¶2 (45 words) · target: 45–55 words**  
-Points: the fork decided which rule was met · rules mostly narrowed, moved or bounded the use rather than stopping it (4.3, 4.4)  
-
-**¶3 – SQ2 · Pattern: THM · old draft: 4.6 ¶3 (39 words) · target: 40–50 words**  
-Points: requests stopped at the function holding the rules · no new rule came back · results of change seen, decisions not (4.5)  
-
-**¶4 – The open question; Table 4.3; hand-over to Chapter 5 · Pattern: CON · old draft: 4.6 ¶4 (57 words) · target: 55–65 words**  
-Points: open: whether use before the rules continued as a habit – probe not asked in 3 of 6, the other three reported no such use · Table 4.3: which cases support each theme and which run against it (rows: 1 working rules; 2 form of use; 3a requests stop; 3b decisions out of view) · Chapter 5 discusses the findings against the literature  
+**¶1 – Answers to the research questions, the open question and Table 4.3 (one paragraph) · Pattern: THM → CON · old draft: 4.6 ¶1–¶4 (190 words) · target: 180–200 words**  
+Points: main question – narrow written rule; working rule assembled at the point of use from talk, rulings, set-ups and own readings of gaps and signals (Theme 1, 4.3) · SQ1 – the fork decided which rule was met; rules mostly narrowed, moved or bounded the use rather than stopping it (Themes 1 and 2, 4.3 and 4.4) · SQ2 – requests and concerns stopped at the function that held the rules; no new rule came back; results of change seen, decisions not (Theme 3, 4.5) · open question – whether use before the rules continued as a habit: probe not asked in 3 of 6 cases, the other three reported no such use · Table 4.3 (rows: 1 working rules; 2 form of use; 3a requests stop; 3b decisions out of view) · hand-over to Chapter 5 · link the answers with ‘Here,’ (SQ1) and ‘In these cases,’ (SQ2); give the SQ2 sentence a clear subject (‘requests and concerns stopped’, not ‘They stopped’)  
+- Model (built from the current 4.6 wording; put it in your own words): The main question asked how BI practitioners encounter, interpret and act on their organisation’s rules for generative AI use. Participants met a narrow written rule and assembled the working rule at the point of use, from talk, rulings, set-ups and their own reading of gaps and signals (Theme 1, Section 4.3). SQ1 asked what happens when they use GenAI and how the rules shape what they do next. Here, the branch taken at the fork decided which rule they met, and rules mostly narrowed, moved or bounded the use rather than stopping it (Themes 1 and 2, Sections 4.3 and 4.4). SQ2 asked whether requests or concerns travel upward and what comes back. In these cases, requests and concerns stopped at the function that held the rules, no new rule came back, and participants saw the results of change but not the decisions (Theme 3, Section 4.5). One question stays open: whether use before the rules continued as a habit could not be traced, because the probe was not asked in 3 of 6 cases and the other three reported no such use. Table 4.3 shows which cases support each theme and which run against it, and Chapter 5 discusses these findings against the literature.
 
 ## Quote decisions (summary)
 
