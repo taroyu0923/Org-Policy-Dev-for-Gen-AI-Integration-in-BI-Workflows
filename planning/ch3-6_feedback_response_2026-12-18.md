@@ -303,3 +303,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - 37 paragraph plans: 5.1 (3), 5.2 (8), 5.3 (7), 5.4 (6), 5.5 (5), 5.6 (8). Target prose about 3,800 words (3,425–4,065; now about 4,200). Paragraphs over 200 words split (5.2 ¶3, ¶4; 5.3 ¶2, ¶3; 5.4 ¶3; 5.5 ¶3).
 - 42 source cards with original wording + model paraphrase, from the verified Ch2 plan and earlier Ch3 drafts; ACM pages given as the page within the article. Five cards are marked "Summary, not the source's wording".
 - Decisions: D1 theme numbers (as Ch4); D2 shorten 5.1 answers (repeat of 4.6 and 6.1). Style: no First/Second/Third openers outside 5.6; no "To sum up".
+
+## Theme numbers decided (2026-12-20)
+
+- Albert chose Option A: themes numbered in section order – Theme 1 = 4.3 (working rules assembled), Theme 2 = 4.4 (form of use), Theme 3 = 4.5 (requests stop, decisions hidden). Table 4.3 rows: 1; 2; 3a requests stop; 3b decisions out of view. Ch5: 5.2 Theme 1, 5.3 Theme 2, 5.4 Theme 3.
+- The "D1" notes in both rewrite Docs were replaced with this wording (replaceAllText). In the Ch4 Doc one extra occurrence was in Albert's own copy of the 4.1 ¶2 points line (normal text); it received the same wording.
+- Still to change in the chapter text when rewritten: 4.4 "third theme" → Theme 2, 4.5 "second theme" → Theme 3, Table 4.3 rows, 5.3 and 5.4 openers.

@@ -8,7 +8,7 @@ Same method as Ch1, Ch2 and Ch4 (Dec 19, 2026). Google Doc: https://docs.google.
 - Chapter job: set the findings of Chapter 4 against the claims of Chapter 2 and the two lenses of Section 2.6, one theme per section (5.2–5.4), then the lenses (5.5) and the limits (5.6). Each claim paragraph has the same logic: what Chapter 2 said → what the cases show → what that means (one hedged sentence). Target about 3,800 words (range 3,500–4,100; now about 4,200) plus Table 5.1; paragraphs 100–170 words (now up to 268).
 - Patterns: CLM claim from Chapter 2 → finding → verdict · CON contrast + evidence · CAU reason first · LST announced list · ARG own argument (‘In my view’ / ‘I argue’) · THM theme statement. Do not use the same pattern in more than two paragraphs in a row.
 - Checklist: no ‘First/Second/Third’ openers except in the announced list of 5.6 (now in almost every paragraph of 5.2–5.5) · no ‘To sum up’ (now twice) · ‘In my view’ / ‘I argue’ at most once per section · verdict words as in Table 5.1: confirmed / mixed / not addressed (never ‘refuted’) · counts in words here (‘five of the six cases’), as now · every finding with its Chapter 4 section in brackets · paraphrase only, no page numbers · no new findings that are not in Chapter 4 · reason or condition first in about one sentence in four.
-- Decision D1 (same as Ch4): theme numbers. Now 5.2 ‘first theme’, 5.3 ‘third theme’, 5.4 ‘second theme’. If you renumber in Ch4 (recommended), change the openers here to Theme 1 (5.2), Theme 2 (5.3), Theme 3 (5.4).
+- Theme numbers (decided, Option A, as in Ch4): 5.2 discusses Theme 1, 5.3 Theme 2 and 5.4 Theme 3. The old openers said ‘first’ (5.2), ‘third’ (5.3) and ‘second’ (5.4): change them.
 - Decision D2: 5.1 repeats the answers of 4.6, and 6.1 repeats them a third time. Recommended: in 5.1 keep the answers to one short paragraph that points to 4.6, and give the space to Table 5.1 (the new part of this chapter).
 
 ## Logic flow
@@ -39,10 +39,10 @@ Points: taken together: rules arrive narrow, are completed where they are used, 
 
 ### 5.2 Working rules and intermediaries
 
-Section job: discuss Theme 1 (D1) against three claims – formal channels carry rules; intermediaries stand between levels; practitioners fall back on defaults when guidance is silent – and the fork that 2.2–2.3 left open. About 850 words.
+Section job: discuss Theme 1 against three claims – formal channels carry rules; intermediaries stand between levels; practitioners fall back on defaults when guidance is silent – and the fork that 2.2–2.3 left open. About 850 words.
 
 **¶1 – What this section discusses · Pattern: LST · old draft: 5.2 ¶1 (55 words) · target: 50–60 words**  
-Points: Theme 1 (D1) speaks to three claims from Chapter 2: formal channels carry rules to staff · intermediaries stand between levels but are little studied · practitioners fall back on defaults when guidance is silent · plus the fork left open in 2.2 and 2.3 · say the order once; then no First/Second/Third/Fourth openers  
+Points: Theme 1 speaks to three claims from Chapter 2: formal channels carry rules to staff · intermediaries stand between levels but are little studied · practitioners fall back on defaults when guidance is silent · plus the fork left open in 2.2 and 2.3 · say the order once; then no First/Second/Third/Fourth openers  
 
 **¶2 – Formal channels: delivered, but not decisive · Pattern: CLM · old draft: 5.2 ¶2 (185 words) · target: 140–160 words**  
 Points: Chapter 2 (2.1): delivery as channel design – communication and training keep stakeholders aware and able to follow policies · the only fieldwork: user education as executives described it · finding: a formal channel existed in every case · but the written rule was narrow in 5 of 6, and a document was the working rule’s source in only one case, after asking IT (4.3) · Case 1: policy delivered and read, source in neither incident · so: delivery did not decide which rule was used – fits Birkstedt’s doubt about documents and training · verdict: mixed · ARG (one per section): the claim holds for delivery and fails at the step 2.1 left unexamined, from a rule delivered to a rule acted on  
@@ -91,10 +91,10 @@ Points: no ‘To sum up’ · one sentence: rules reached participants through f
 
 ### 5.3 Form of use, not bypass
 
-Section job: discuss Theme 2 (D1) against the over-control explanation (2.3) and the assumption that governance comes before use (2.1), then the form that use took. About 750 words.
+Section job: discuss Theme 2 against the over-control explanation (2.3) and the assumption that governance comes before use (2.1), then the form that use took. About 750 words.
 
 **¶1 – What this section discusses · Pattern: LST · old draft: 5.3 ¶1 (48 words) · target: 40–50 words**  
-Points: Theme 2 (D1) bears on the main explanation in 2.3 (rules that control too much drive people around them) and on the 2.1 assumption that governance comes before use · then the form that use took  
+Points: Theme 2 bears on the main explanation in 2.3 (rules that control too much drive people around them) and on the 2.1 assumption that governance comes before use · then the form that use took  
 
 **¶2 – Over-control: the claim and its basis · Pattern: CLM · old draft: 5.3 ¶2, first half (about 100 words) · target: 100–120 words**  
 Points: split the old 221-word paragraph · verdict first: not addressed by these data – not the same as refuted · basis in 2.3: executives · a security officer: too much control makes people go around the controls · the same study spoke only to executives and found no user resentment · data governance leaves the point of feeling constrained undefined · shadow IT literature names the vicious circle of restriction and secrecy as a topic for future research  
@@ -134,10 +134,10 @@ Points: announce three (the only place for an ordinal list in this section) · C
 
 ### 5.4 Upward traffic and hidden decisions
 
-Section job: discuss Theme 3 (D1) against the claims that governance has feedback loops (2.5), that champions carry upward change (2.5) and that rules cascade through tiers (2.1), and against voice and issue-selling research. About 750 words.
+Section job: discuss Theme 3 against the claims that governance has feedback loops (2.5), that champions carry upward change (2.5) and that rules cascade through tiers (2.1), and against voice and issue-selling research. About 750 words.
 
 **¶1 – What this section discusses · Pattern: LST · old draft: 5.4 ¶1 (63 words) · target: 50–60 words**  
-Points: Theme 3 (D1) answers SQ2 · claims: bidirectional governance with feedback loops (2.5) · upward change carried by champions (2.5) · the cascade of tiers (2.1) · order: the route upward → what came back → levels and people → what could be seen of change  
+Points: Theme 3 answers SQ2 · claims: bidirectional governance with feedback loops (2.5) · upward change carried by champions (2.5) · the cascade of tiers (2.1) · order: the route upward → what came back → levels and people → what could be seen of change  
 
 **¶2 – Feedback loops: a route that existed but was rarely travelled · Pattern: CLM · old draft: 5.4 ¶2 (170 words) · target: 140–160 words**  
 Points: Chapter 2 (2.5): upward route prescribed almost everywhere, observed almost nowhere · data governance: escalation process to higher authority; feedback on policy · the 2025 review: empower employees to raise concerns; but also: research lacking on rights and responsibilities for vertical decisions · finding fills part of this gap: all six knew a route · own request past a peer in four; stopped at a specialist function in three, at management in one; rule owner in none (Table 4.2) · the one confirming case (Case 3) is the counter-case of the theme: team request → risk assessment → opening (4.5) · verdict: mixed · close: the route existed but was rarely travelled to its end  

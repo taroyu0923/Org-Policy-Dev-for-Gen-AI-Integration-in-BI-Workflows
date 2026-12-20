@@ -8,7 +8,7 @@ Same method as Ch1 and Ch2 (Dec 19, 2026). Google Doc with the plan under each p
 - Chapter job: report what the six cases show, first case by case (4.2), then as three themes across the cases (4.3–4.5), and end with short answers to the research questions (4.6). No literature in this chapter: the comparison with Chapter 2 belongs to Chapter 5. Target about 5,800 words of prose (range 5,400–6,300; now about 6,900) plus tables and about 580 words of quotes (now about 830); paragraphs 100–160 words. The cut comes from shorter case portraits (three paragraphs per case) and from repeats between 4.2 and 4.3–4.5.
 - Patterns: CAS case account (context → event → outcome) · THM theme claim → count → cases → example · QTE lead-in sentence → quote → one sentence on what it shows · CON contrast + evidence · LST announced list · DEF definition. Do not use the same pattern in more than two paragraphs in a row (4.2 is the exception).
 - Checklist: counts as “5 of 6 cases” (digits) and “4 of 12 incidents”, always naming the cases in brackets · ‘escalated’, never ‘went up’ · a ‘use’, ‘own incident’, ‘fork’, ‘working rule’, ‘ruling’ and ‘intermediary’ as defined in 1.4/2.4/3.3/4.1 · First/Second/Third only where a sentence announces the list · ‘rather than’ and ‘not X but Y’ at most once per paragraph · reason or condition first in about one sentence in four · active ‘I’ where you did something (‘I counted’, ‘I report’) · no interpretation against the literature (that is Chapter 5) · Case 4 appears only in 4.1.
-- Decision D1 (before writing): the themes are numbered 1, 3, 2 in the order of the sections (4.3 ‘first theme’, 4.4 ‘third theme’, 4.5 ‘second theme’; Table 4.3 rows 1, 2a/2b, 3; Chapter 5 uses the same numbers). Recommended: number the themes in section order (4.3 = Theme 1, 4.4 = Theme 2, 4.5 = Theme 3) and change Table 4.3 and the openings of 5.2–5.4 to match.
+- Theme numbers (decided, Option A): the themes are numbered in section order – Theme 1 = working rules are assembled at the point of use (4.3), Theme 2 = rules shape the form of use (4.4), Theme 3 = requests stop and decisions stay out of view (4.5). The old text said ‘first’ (4.3), ‘third’ (4.4) and ‘second’ (4.5): change these openers, the rows of Table 4.3 (1; 2; 3a requests stop; 3b decisions out of view) and the openings of 5.2–5.4.
 
 ## Logic flow
 
@@ -31,7 +31,7 @@ Section job: say which cases are analysed, how the chapter is built, how to read
 Points: seven interviews, six analysed cases: Cases 1, 2, 3, 5, 6, 7 (Table 3.1) · reason first: because the role was not fully BI work and did not meet the inclusion criterion (3.2), Case 4 was interviewed but not analysed · case numbers kept; Case 4 does not appear again · active voice: ‘I interviewed… I analysed…’  
 
 **¶2 – How the chapter is built · Pattern: LST · old draft: 4.1 ¶2 (85 words) · target: 70–80 words**  
-Points: three parts: 4.2 each case on its own (rule → response, in a fixed order) · 4.3–4.5 one theme each across the six cases · 4.6 short answers to the research questions · the themes are results of the analysis, not interview sections · ordered by the question each mainly answers: main question and SQ1 (4.3), SQ1 (4.4), SQ2 (4.5) · state the theme numbers here as decided in D1  
+Points: three parts: 4.2 each case on its own (rule → response, in a fixed order) · 4.3–4.5 one theme each across the six cases · 4.6 short answers to the research questions · the themes are results of the analysis, not interview sections · ordered by the question each mainly answers: main question and SQ1 (4.3), SQ1 (4.4), SQ2 (4.5) · name the themes with their numbers: Theme 1 (4.3), Theme 2 (4.4), Theme 3 (4.5)  
 
 **¶3 – How to read counts and quotes · Pattern: CAU / LST · old draft: 4.1 ¶3 (75 words) · target: 70–90 words**  
 Points: reason first: since case research cannot answer ‘how many’ questions (3.1), counts show spread across the six cases, not frequency in a population · counts of cases as ‘n of 6’; counts of incidents named as such · quotes = my English translations of the participants’ words, with the case number (3.5) · square brackets = words I replaced or added (tools, teams) · “…” = words I left out · [Your check] say how mixed Mandarin–English passages were translated (already a 4.1 comment)  
@@ -150,7 +150,7 @@ Points: 0 of 6 cases: a tool block the source of the working rule · tool and ac
 
 ### 4.4 Rules shape the form of use rather than stop it
 
-Section job: report Theme 2 (D1) – when a rule met a use, the use was narrowed, moved to an approved route or kept inside a boundary, not stopped. Mainly answers SQ1. 5 of 6 cases; Case 6 is the counter-case. About 1,050 words.
+Section job: report Theme 2 – when a rule met a use, the use was narrowed, moved to an approved route or kept inside a boundary, not stopped. Mainly answers SQ1. 5 of 6 cases; Case 6 is the counter-case. About 1,050 words.
 
 **¶1 – The theme in one paragraph · Pattern: THM · old draft: 4.4 ¶1 (112 words) · target: 90–110 words**  
 Points: claim: narrowed, moved to an approved route or kept inside a boundary · openings one case at a time · no use continued against a ruling the participant knew · central idea holds in 5 of 6 (1, 2, 3, 5, 7); Case 6 counter-case · answers SQ1 · announce: the pattern, where the boundaries lay, variation by incident type, counter-cases, what the data cannot show  
@@ -182,7 +182,7 @@ Points: 0 of 12 incidents: use continued against a ruling the participant knew �
 
 ### 4.5 Requests stop at the function that holds the rules, and decisions stay out of view
 
-Section job: report Theme 3 (D1) in two parts – requests stop at the function that holds the rules and an existing rule comes back (5 of 6; Case 3 counter-case), and participants see results of change but not decisions (6 of 6). Mainly answers SQ2. About 1,200 words + Table 4.2.
+Section job: report Theme 3 in two parts – requests stop at the function that holds the rules and an existing rule comes back (5 of 6; Case 3 counter-case), and participants see results of change but not decisions (6 of 6). Mainly answers SQ2. About 1,200 words + Table 4.2.
 
 **¶1 – The theme in one paragraph · Pattern: THM · old draft: 4.5 ¶1 (110 words) · target: 90–110 words**  
 Points: two parts, two counts: decisions out of view 6 of 6 · requests stop and return an existing rule 5 of 6; Case 3 counter-case · answers SQ2 · announce: requests upward → what came back → what could be seen of change  
@@ -233,7 +233,7 @@ Points: the fork decided which rule was met · rules mostly narrowed, moved or b
 Points: requests stopped at the function holding the rules · no new rule came back · results of change seen, decisions not (4.5)  
 
 **¶4 – The open question; Table 4.3; hand-over to Chapter 5 · Pattern: CON · old draft: 4.6 ¶4 (57 words) · target: 55–65 words**  
-Points: open: whether use before the rules continued as a habit – probe not asked in 3 of 6, the other three reported no such use · Table 4.3: which cases support each theme and which run against it (renumber rows per D1) · Chapter 5 discusses the findings against the literature  
+Points: open: whether use before the rules continued as a habit – probe not asked in 3 of 6, the other three reported no such use · Table 4.3: which cases support each theme and which run against it (rows: 1 working rules; 2 form of use; 3a requests stop; 3b decisions out of view) · Chapter 5 discusses the findings against the literature  
 
 ## Quote decisions (summary)
 
