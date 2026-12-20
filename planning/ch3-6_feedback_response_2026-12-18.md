@@ -327,7 +327,7 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 ## Ch4 plan: 4.6 as one paragraph (2026-12-20)
 
-- Albert's decision: the four short 4.6 paragraphs (answers to the main question, SQ1, SQ2; open question + Table 4.3) become one paragraph (about 190 words).
+- Albert's decision: the four short 4.6 paragraphs (answers to the main question, SQ1, SQ2; open question + Table 4.3) become one paragraph.
 - Ch4 rewrite Doc: 4.6 plan replaced (EDIT mode, 4.6 had no author text): new section job, one ¶ plan with points (theme numbers, linkers "Here," / "In these cases,", clear SQ2 subject) and a model paragraph built from the current 4.6 wording; one ✎ slot; the writing line reset to normal text. Plan file updated.
 
 ## Ch4 rewrite 4.3–4.5 – grammar, academic wording and CLUESS check (2026-12-20)
@@ -338,3 +338,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Content fixes in the suggestions (checked against the coded data): 4.4 output-quality example ("about a hundred points", Case 7 A; Case 5 C query); Case 6 separate space after the token-limit report; fork sources in 4.3; the cut-off last sentence of 4.5 completed.
 - 13 comments: [Your turn – Table 4.1] caption and note joined, table missing; [Your turn – Table 4.2] table missing; APA block-quote format; Language (show vs claim/state); Support ×7 (cost reason rests on a single case, Case 2 not escalated, manager noticed, boundary comparison, act-now sources, agent summary, 4 of 6 cases); Coherence ×2 (output-quality incidents label; cut-off sentence).
 - Note: 9 insertions at the start of a paragraph show bold in suggestion view (inherited from the line before). Each carries a "bold off" style change under the same suggestion id, so accepting the suggestion gives plain text. An EDIT-mode style change on suggested text had no effect.
+
+## Word targets removed from the Ch4 and Ch5 writing plans (2026-12-20)
+
+- Albert: the word counts in the plans were Claude's suggestions, not his opinion; the paragraphs have no word limit.
+- Removed in both plan files and in the grey plan lines of both rewrite Docs (EDIT mode, plan lines only; Albert's text not touched): every "· target: … words", the old-draft word counts, "About … words" in the section jobs (now "Includes Table x.x" where a table is named), the chapter word targets and the "Planned prose" lines. "Split the old N-word paragraph" → "split the old paragraph (optional)"; "Shortened" quotes → "Optional shorter version". New line under "Chapter job": no word limits; the length is the author's choice.
+- Check on fresh reads: 0 word targets left in the 130 (Ch4) and 180 (Ch5) plan paragraphs.
