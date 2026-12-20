@@ -316,3 +316,11 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - 131 tracked suggestions (word-level diff of 25 corrected paragraphs, nearby changes merged), sent in 3 batches bottom-up; verified: accepted view = corrected text in all 25 paragraphs; 3 copied plan notes deleted.
 - Main language fixes: tense and agreement; "the participant" for "participants/the account/he/she" (anonymity, 3.6); "was not visible to the participant" for "not mentioned"; British spelling; full stop after run-in headings; "(ask)" for "(ask-first)"; (II) → (ii).
 - 15 CLUESS comments: Support ×7 (Ain citation removed – no literature in Ch4; half-year goal; "about a day" and "first step in debugging" per coded data; token limit per user vs shared account – question; token report → separate space; parent group decides; Case 3 outcome (yes, tool opened) missing – Albert to add); Coherence ×2 (five tags vs three run-in headings; financial-data concern is not an example of friction); Unity ×3 (plan notes); Language ×2 (incident count wording; pronouns/anonymity, "visible", spelling); Emphasis ×1 (run-in heading format).
+
+## Ch4 4.1–4.2 – redo after Albert's feedback (2026-12-20)
+
+- Albert: the run-in titles ("Role and how the rules arrived", "Incidents, the fork and the working rule", "Escalation and what could be seen") must not be edited, and bold must not extend; keep his sentence structure unless there is a real error.
+- First set (131 suggestions) rejected by Albert. New set: 187 minimal suggestions (76% of Albert's words kept in place); 18 titles untouched (script check: no edit range touches a title; titles identical to the original); every insertion set to not bold (one insertion after a title with a bold trailing space was fixed in EDIT mode). Verified: all 23 corrected paragraphs match in the accepted view; 3 plan notes deleted.
+- Case 6: "a token limit for the account" (Albert's answer: token limit per account; staff share an account). Comments added: [Your turn – Case 3 outcome]; Case 6 "the participant, not the company, made sure nothing was sent out".
+- Albert was reviewing batches 1–2 while batches 3–5 were sent; positions checked against fresh reads before each send (0 mismatches).
+- Sentence variety check for Ch1–Ch6: `planning/sentence_variety_check_2026-12-20.md`.
