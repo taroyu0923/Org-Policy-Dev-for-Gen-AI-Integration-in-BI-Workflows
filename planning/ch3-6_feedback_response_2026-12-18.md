@@ -430,3 +430,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Albert: the counts in 5.2 are incidents, not cases. My two pending suggestions now read "in four incidents" and "in three incidents" (tracked, SUGGEST mode). The other grammar fixes in those sentences stay. Ch4 4.3 counts the same point as "4 of 6 cases (Cases 2, 3, 5, 7)"; Albert may align the two.
 - Non-business subscription point: Albert confirmed it is Case 6 (SEO analyst). Comment "[Your turn – Case 6]" added in the Ch4 Doc at 4.3 ("4 of 6 cases (Cases 2, 3, 5, 7) mentioned this"). Data note: the Case 6 summary (analysis/orchestration_package_2026-12-16.md) says staff share an account with a token limit (likely personal or non-business tier); the plan type is uncertain and not coded (Q5). Ch4 in the repository changes only after Albert accepts and I sync.
 - Comment doco.Eylm0Mou50a2z5Qr0WIHfw (Ch5) is settled. The Docs API cannot resolve comments, so a "[Decided – 21 Dec]" comment marks it; Albert closes both by hand.
+
+### Ch5 5.1–5.2 voice fix (21 Dec 2026)
+
+- Albert: my Ch5 suggestions used many passive forms, which is not his tone. A count over the correction list showed that my suggestions added 12 passive forms where his sentences had none.
+- Changed 10 of my pending suggestions to the active voice (tracked, SUGGEST mode, inside my own suggestion text): "limits arose from potential harm"; "participants saw the results of change"; "participants only complete them … what participants learn"; "I discuss these verdicts"; "only one case had a document as the source of its working rule"; "the participant received and read the policy"; "participants did not escalate two act-now incidents"; "answers that shaped the working rules"; "a place for forming the working rule" (his wording); "participants read a technical enablement as allowing use".
+- Left: the Table 5.1 sentence (it uses the verdict labels, and his original also had "was not addressed"). Albert's own correct passives are given as active options in chat only.
+- Skill rule added: a grammar fix must not add a passive form (`.claude/skills/thesis-editing/SKILL.md`, rule 2).
