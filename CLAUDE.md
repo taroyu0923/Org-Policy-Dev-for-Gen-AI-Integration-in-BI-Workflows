@@ -1,0 +1,7 @@
+# Working rules for this thesis repository
+
+- Participant quotes are the author's own translations: never change them.
+- Keep the author's sentence structure unless there is a real language or content error.
+- Do not edit the run-in case titles in Chapter 4 and do not extend bold to other text.
+- Word targets may stay in the rewrite plans, but a word limit is never a reason to edit the author's paragraphs (no cutting, adding or changing words for length).
+- Grammar: tracked suggestions. Structure: comments. British spelling; APA 7 (page numbers only for direct quotes); "the participant", not he/she.

@@ -339,8 +339,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - 13 comments: [Your turn – Table 4.1] caption and note joined, table missing; [Your turn – Table 4.2] table missing; APA block-quote format; Language (show vs claim/state); Support ×7 (cost reason rests on a single case, Case 2 not escalated, manager noticed, boundary comparison, act-now sources, agent summary, 4 of 6 cases); Coherence ×2 (output-quality incidents label; cut-off sentence).
 - Note: 9 insertions at the start of a paragraph show bold in suggestion view (inherited from the line before). Each carries a "bold off" style change under the same suggestion id, so accepting the suggestion gives plain text. An EDIT-mode style change on suggested text had no effect.
 
-## Word targets removed from the Ch4 and Ch5 writing plans (2026-12-20)
+## Word targets in the writing plans: kept; new editing rule (2026-12-21)
 
-- Albert: the word counts in the plans were Claude's suggestions, not his opinion; the paragraphs have no word limit.
-- Removed in both plan files and in the grey plan lines of both rewrite Docs (EDIT mode, plan lines only; Albert's text not touched): every "· target: … words", the old-draft word counts, "About … words" in the section jobs (now "Includes Table x.x" where a table is named), the chapter word targets and the "Planned prose" lines. "Split the old N-word paragraph" → "split the old paragraph (optional)"; "Shortened" quotes → "Optional shorter version". New line under "Chapter job": no word limits; the length is the author's choice.
-- Check on fresh reads: 0 word targets left in the 130 (Ch4) and 180 (Ch5) plan paragraphs.
+- A first reading of Albert's message removed the word targets from the Ch4 and Ch5 plans. Albert corrected this: the word targets can stay in the rewrite plans.
+- Undone: both plan files restored from git; in both rewrite Docs the grey plan lines were restored exactly (check on fresh reads: text, bold and font size identical to the state before the removal). Albert's own text was not touched at any point.
+- Standing rule from Albert: when Claude edits Albert's paragraphs (grammar, wording, CLUESS), a word limit or word target is never a reason to cut, add or change words. Edits are made only for language errors, academic wording, accuracy against the data, and coherence. Length can be named in a comment only if Albert asks for it.
