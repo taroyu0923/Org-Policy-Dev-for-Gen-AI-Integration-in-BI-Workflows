@@ -33,3 +33,10 @@ Ch6 has no citations. These sentences paraphrase a source and give only a sectio
 | 6.2 | "an account of governance from the receiving end, which the literature names as missing" | [@birkstedt2023themesgaps] |
 | 6.3 | "Voice research suggests that an explanation makes later voice more likely …" | [@morrison2023voicesilence] |
 | 6.4 | "consistent with issue selling but cannot show it" | [@dutton1993issueselling] |
+
+## 4. Applied (2026-12-21, Albert: "Apply citation fixes")
+
+- Section 2: fixes 1 (Silic), 2 (Abraham/Tallon; the following clause now starts "In addition, the shadow IT literature …") and 4 (Asatiani) applied as suggested.
+- Fix 3 (Gremler) not changed: it needs the PDF. A hidden reminder (`<!-- CHECK … -->`, not shown in the built document) sits after the sentence in 5.6.
+- Section 3: all six Ch6 citations added.
+- Checked with pandoc + citeproc (APA): all new citations render, e.g. "(Abraham et al., 2019; Papagiannidis et al., 2025)", "(Dutton & Ashford, 1993)".
