@@ -437,3 +437,12 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Changed 10 of my pending suggestions to the active voice (tracked, SUGGEST mode, inside my own suggestion text): "limits arose from potential harm"; "participants saw the results of change"; "participants only complete them … what participants learn"; "I discuss these verdicts"; "only one case had a document as the source of its working rule"; "the participant received and read the policy"; "participants did not escalate two act-now incidents"; "answers that shaped the working rules"; "a place for forming the working rule" (his wording); "participants read a technical enablement as allowing use".
 - Left: the Table 5.1 sentence (it uses the verdict labels, and his original also had "was not addressed"). Albert's own correct passives are given as active options in chat only.
 - Skill rule added: a grammar fix must not add a passive form (`.claude/skills/thesis-editing/SKILL.md`, rule 2).
+
+### Ch1–Ch4 passive-voice check (21 Dec 2026)
+
+- Albert asked to check Ch1–Ch4 for the same issue. Method: every (original → my edit) pair kept from the earlier rounds (pairs13.json, the redo lists, the Ch4 batches) and Albert's original Ch4 text (4.1–4.5) were compared with the current chapters; each passive in the current text was traced to its source sentence.
+- Rule (Albert, 21 Dec): change only passives that I added where his sentence was active (or had "went up", which the term rule turned into "was escalated"). His own passives, including reduced ones that only needed "was/were", stay as they are, with no active option in the Doc or in chat.
+- Sent 38 tracked suggestions (SUGGEST mode): Ch1 3, Ch2 5, Ch3 9, Ch4 21. Verified on a fresh read: all 38 active versions are in the accepted view, and no inserted run is bold. The Ch4 run-in titles are not touched.
+- Table 4.2 note (my early draft, repository only): "A route upward was known in 6 of 6 cases." → "Participants knew a route upward in 6 of 6 cases."
+- Skill rule 2 updated (active voice; no active option for his own passives; "escalated" is no reason for a passive; count passives before sending). CLAUDE.md line added.
+- Sync: chapters/ch1–ch4 change only after Albert accepts or rejects the suggestions.
