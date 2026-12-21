@@ -344,3 +344,15 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - A first reading of Albert's message removed the word targets from the Ch4 and Ch5 plans. Albert corrected this: the word targets can stay in the rewrite plans.
 - Undone: both plan files restored from git; in both rewrite Docs the grey plan lines were restored exactly (check on fresh reads: text, bold and font size identical to the state before the removal). Albert's own text was not touched at any point.
 - Standing rule from Albert: when Claude edits Albert's paragraphs (grammar, wording, CLUESS), a word limit or word target is never a reason to cut, add or change words. Edits are made only for language errors, academic wording, accuracy against the data, and coherence. Length can be named in a comment only if Albert asks for it.
+
+## Ch4 – review of edits that shortened Albert's wording (2026-12-21)
+
+- Checked every corrected paragraph in both rounds (4.1–4.2 and 4.3–4.5) for edits that dropped 3+ of Albert's words. No edit was made for a word target; overall, the edits added words (4.1–4.2: 3,331 → 3,481; 4.3–4.5: 3,034 → 3,240).
+- Six edits compressed Albert's wording more than the error required. As Albert asked, his original wording was restored and edited again, with only the error fixed (tracked suggestions):
+  - 4.3 ¶1: "Also, the first part of SQ1 has been answered by these findings from the interviews." (was accepted earlier in the shortened form)
+  - 4.3 ¶5: "in Case 3, the team asked together at team scope and requested the use from the management level;" (was accepted earlier)
+  - 4.4 ¶6: "It fits only the two boundary points (…), since no limitation or adjustment was applied to its use scope."
+  - 4.5 ¶5: "The analysis shows that participants' own concerns rarely appeared in the escalation route." and "The interviews also show situations that were not counted as requests."
+  - 4.5 ¶8: "The refutations of the theme's claims come from three different cases."
+- Verified on a fresh read: all six in the accepted view, the shortened forms gone, no bold insertions.
+- Sentence variety and tone table: `planning/sentence_variety_and_tone_by_chapter_2026-12-21.md`.
