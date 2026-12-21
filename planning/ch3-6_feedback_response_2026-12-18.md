@@ -372,3 +372,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Checks passed: Ch1–3 page numbers only with direct quotes; all citation keys valid; Ch4 run-in titles 18/18 intact, no bold beyond titles; no he/she for participants.
 - Ch4: 13 tracked suggestions (Case 3 sentence tense; 4.6 grammar – Theme 1 (Section 4.3), "synthesise", "Themes 1 and 2", fragment on the fork → "decides which rule", articles, "Table 4.3", "Chapter 5"; three "we can see" → "I can see") and 2 comments (meaning of "a limitation at escalation probes"; Tables 4.1–4.3 missing from the Doc).
 - Ch5–6 citation check: `planning/ch5-6_citation_check_2026-12-21.md`.
+
+## Ch4 – final check and sync to the repository (2026-12-21)
+
+- Final check of "Ch4 rewrite (Albert)": all suggestions resolved; Albert rewrote two of the "we can see" sentences himself ("In the quote, advice was …", "A related situation can be found …"); one missing article found ("In the quote, the advice was …"): tracked suggestion in the Doc and applied in the repository. No other language or citation issues; run-in titles 18/18 intact.
+- Synced to `chapters/ch4/4.1–4.6`: 77 paragraphs, checked verbatim against the Doc (only double spaces normalised and the outer quotation marks of the 11 block quotes removed, as in v1 and APA). Run-in titles in bold. Tables 4.1 and 4.2 kept from v1 (they match the new text); Table 4.3 rows renumbered and reordered to the decided themes (1; 2 form of use; 3a requests stop; 3b decisions out of view). The Table 4.1 caption and note come from the Doc. README updated (status, word counts).
+- Pandoc check: 12 headings, 71 paragraphs, 3 tables, 18 bold run-in titles.

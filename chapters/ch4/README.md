@@ -1,20 +1,20 @@
 # Chapter 4: Findings (drafts)
 
-**Status:** Draft v1.1, Dec 16, 2026 (orchestration review: nine fixes approved by Albert, see change log). Paragraph plan approved by Albert Dec 16 (Gate 1, Q1–Q4). Drafted from `planning/ch4_plan_2026-12-16.md` (approved), `analysis/orchestration_package_2026-12-16.md` and the project doc "Quote list – Ch4" (11 quotes, Albert's English). Awaiting Albert's review.
+**Status:** Final draft v2, Dec 21, 2026: Albert's rewrite, exported from the Google Doc "Ch4 rewrite (Albert)" (accepted view, all suggestions resolved). Tables 4.1–4.3 kept from v1; Table 4.3 rows renumbered to the decided themes (1; 2; 3a; 3b). Block quotes as plain paragraphs without quotation marks (APA), ending "(Case n)"; run-in case titles in bold.
 
 | § | File | Words (prose; excl. tables, block quotes, comments) | Target (±10%) |
 |---|---|---|---|
-| 4.1 | `4.1_introducing_the_cases.md` | 333 | 300 (270–330) |
-| 4.2 | `4.2_case_portraits.md` | 2,469 | 2,700 (2,430–2,970) |
-| 4.3 | `4.3_working_rules_assembled.md` + Table 4.1 | 1,223 | 1,350 (1,215–1,485) |
-| 4.4 | `4.4_rules_shape_form.md` | 1,003 | 1,100 (990–1,210) |
-| 4.5 | `4.5_requests_stop.md` + Table 4.2 | 1,127 | 1,250 (1,125–1,375) |
-| 4.6 | `4.6_answering_the_questions.md` + Table 4.3 | 190 | 200 (180–220) |
-| | **Total** | **6,345** (+ about 1,250 in block quotes) | 6,900 |
+| 4.1 | `4.1_introducing_the_cases.md` | 497 | 300 (270–330) |
+| 4.2 | `4.2_case_portraits.md` | 3,003 | 2,700 (2,430–2,970) |
+| 4.3 | `4.3_working_rules_assembled.md` + Table 4.1 | 1,168 | 1,350 (1,215–1,485) |
+| 4.4 | `4.4_rules_shape_form.md` | 874 | 1,100 (990–1,210) |
+| 4.5 | `4.5_requests_stop.md` + Table 4.2 | 1,061 | 1,250 (1,125–1,375) |
+| 4.6 | `4.6_answering_the_questions.md` + Table 4.3 | 242 | 200 (180–220) |
+| | **Total** | **6,845** (+ about 960 in block quotes) | 6,900 |
 
 ## Open items
 
-- **4.1 length:** 333 words, 3 over the ±10% ceiling (330); accepted by Albert Dec 16.
+- Word counts are for information only; a word target is never a reason to edit Albert's paragraphs (see CLAUDE.md).
 - **Quotes final (Albert, Gate 3, Dec 16):** bracketed timestamps removed from quotes #6, #7 and #10 (approved difference from the list). Quote #2: em dash replaced by a comma (approved difference). Otherwise all 11 quotes match the list character for character.
 - **[CHECK] decisions approved** by Albert (Gate 3, Dec 16).
 - No `[CHECK]`, `[PENDING]` or `[FILL]` markers in the prose. [CHECK] claims are hedged or left out (list in each file's version comment).
