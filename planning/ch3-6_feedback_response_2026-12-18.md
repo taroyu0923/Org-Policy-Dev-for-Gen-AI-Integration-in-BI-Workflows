@@ -446,3 +446,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Table 4.2 note (my early draft, repository only): "A route upward was known in 6 of 6 cases." → "Participants knew a route upward in 6 of 6 cases."
 - Skill rule 2 updated (active voice; no active option for his own passives; "escalated" is no reason for a passive; count passives before sending). CLAUDE.md line added.
 - Sync: chapters/ch1–ch4 change only after Albert accepts or rejects the suggestions.
+
+### Ch5 5.1–5.2 re-check against the new voice rule (21 Dec 2026)
+
+- The earlier voice fix (10 suggestions) came before Albert's rule "keep his own passive, give no active option". Five of the ten changed a passive that was his own, so they go back to the passive (tracked, inside my own suggestions): "the results of change were seen"; "These verdicts are discussed in Sections 5.2 to 5.4"; "the policy was delivered and read by the participant"; "two act-now incidents were not escalated"; "a technical enablement was read as allowing use".
+- The other five stay active, because his sentence was active there: "limits arose from potential harm"; "participants only complete them … what participants learn"; "only one case had a document as the source of its working rule"; "answers that shaped the working rules"; "a place for forming the working rule".
+- The active options I gave in chat for his own Ch5 passives are withdrawn. Verified on a fresh read (10/10).
