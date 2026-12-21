@@ -156,4 +156,13 @@ for p in ([] if any('created Figures 2.1 and 2.2' in q.text for q in d.paragraph
 st = d.settings.element
 if st.find(W+'updateFields') is None:
     u = etree.SubElement(st, W+'updateFields'); u.set(W+'val', 'true')
+# one blank line (12 pt) before and after every title and subtitle (Albert, 21 Dec 2026)
+from docx.shared import Pt
+for s in d.styles:
+    if s.type == 1 and s.name.startswith('Title '):
+        s.paragraph_format.space_before = Pt(12); s.paragraph_format.space_after = Pt(12)
+        s.paragraph_format.keep_with_next = True
+for p in d.paragraphs:
+    if p.style.name.startswith('Title '):
+        p.paragraph_format.space_before = None; p.paragraph_format.space_after = None
 d.save(OUT); print('saved', OUT)
