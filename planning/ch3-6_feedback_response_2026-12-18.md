@@ -404,3 +404,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Ordinal openers removed in 5.2, 5.3, 5.4, 5.5, 6.3 and 6.4; each paragraph now opens with its claim (e.g. "The claim that formal channels carry rules receives mixed support.", "These data do not address the over-control explanation, which is not the same as refuting it.", "Rather than stopping use, the rules shaped its form.", "No request brought back a new rule.", "Of the claims in Chapter 2, only the claim about intermediaries is confirmed in all six cases."). 5.2 ¶ on defaults now opens with its verdict. Ordinals kept only where a list is announced: 5.6 (seven limits) and 6.2 (three intended contributions). "To sum up" replaced ("Thus,", "In short,").
 - Merged (no words cut): 5.1 answers to the three questions → one paragraph (as decided in the Ch5 plan, D2); section closings of 5.2, 5.3, 5.4 joined to the last paragraph; 5.5 intro + typology; 5.6 announcement + first limit; 6.2 intro + first contribution; 6.4 intro + "Further studies …"; 6.4 "Studies over time …" + "Research could examine …".
 - Final draft v2 rebuilt (TOC updated).
+
+## Editing process stored; Ch5 plan structure; final draft v3 (2026-12-21)
+
+- Editing process stored as a project skill: `.claude/skills/thesis-editing/SKILL.md` (rules, CGPS, academic wording, CLUESS, citation check, paragraph patterns, sentence and paragraph variety, APA format in the Word file, build and sync; no edits for word counts). `CLAUDE.md` points to it.
+- Ch5 rewrite plan (file and grey plan lines in the Doc): checklist now "open each paragraph with a topic sentence or critical point · First/Second/Third only for an announced list (5.6; 6.2)"; 5.2 ¶8, 5.5 ¶1 and 5.6 ¶1 marked as merged (21 Dec). Ch6 has no rewrite plan in the repository.
+- Final draft v3 built from the current chapters (v2 restored to its state before the Ch5–Ch6 changes).

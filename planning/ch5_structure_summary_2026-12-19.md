@@ -7,7 +7,7 @@ Same method as Ch1, Ch2 and Ch4 (Dec 19, 2026). Google Doc: https://docs.google.
 - How to use: each paragraph below has a plan in grey (job, pattern, points, sources with the original wording and a model paraphrase). Write your paragraph under the bold ✎ line, then delete the grey lines. Originals are for reference: in this chapter, paraphrase them (no quote marks, no page number). Paraphrase models are models only: put them in your own words.
 - Chapter job: set the findings of Chapter 4 against the claims of Chapter 2 and the two lenses of Section 2.6, one theme per section (5.2–5.4), then the lenses (5.5) and the limits (5.6). Each claim paragraph has the same logic: what Chapter 2 said → what the cases show → what that means (one hedged sentence). Target about 3,800 words (range 3,500–4,100; now about 4,200) plus Table 5.1; paragraphs 100–170 words (now up to 268).
 - Patterns: CLM claim from Chapter 2 → finding → verdict · CON contrast + evidence · CAU reason first · LST announced list · ARG own argument (‘In my view’ / ‘I argue’) · THM theme statement. Do not use the same pattern in more than two paragraphs in a row.
-- Checklist: no ‘First/Second/Third’ openers except in the announced list of 5.6 (now in almost every paragraph of 5.2–5.5) · no ‘To sum up’ (now twice) · ‘In my view’ / ‘I argue’ at most once per section · verdict words as in Table 5.1: confirmed / mixed / not addressed (never ‘refuted’) · counts in words here (‘five of the six cases’), as now · every finding with its Chapter 4 section in brackets · paraphrase only, no page numbers · no new findings that are not in Chapter 4 · reason or condition first in about one sentence in four.
+- Checklist: open each paragraph with a topic sentence or critical point, as in Ch4 · ‘First/Second/Third’ only where a sentence announces the list (5.6; in Ch6, 6.2) – done in the repository text on 21 Dec, keep it in your rewrite · no ‘To sum up’ (now twice) · ‘In my view’ / ‘I argue’ at most once per section · verdict words as in Table 5.1: confirmed / mixed / not addressed (never ‘refuted’) · counts in words here (‘five of the six cases’), as now · every finding with its Chapter 4 section in brackets · paraphrase only, no page numbers · no new findings that are not in Chapter 4 · reason or condition first in about one sentence in four.
 - Theme numbers (decided, Option A, as in Ch4): 5.2 discusses Theme 1, 5.3 Theme 2 and 5.4 Theme 3. Done in the repository text on 21 Dec: the openers now read ‘Theme 1’ (5.2), ‘Theme 2’ (5.3) and ‘Theme 3’ (5.4); keep these in your rewrite.
 - Decision D2: 5.1 repeats the answers of 4.6, and 6.1 repeats them a third time. Recommended: in 5.1 keep the answers to one short paragraph that points to 4.6, and give the space to Table 5.1 (the new part of this chapter).
 
@@ -86,7 +86,7 @@ Points: Chapter 2 (2.2): two defaults – assume no concern when guidance names 
 - Source @rakova2021practitionerperspectives – Original: “doing ad hoc work based on their own values and personal assessment of relative importance” (p. 15)
 - Paraphrase (model): practitioners worked ad hoc, guided by their own values and their own sense of what mattered
 
-**¶8 – Close and hand-over · Pattern: THM · old draft: 5.2 ¶6 (50 words) · target: 35–50 words**  
+**¶8 – Close and hand-over → merged on 21 Dec: write it as the last sentences of ¶7, not as its own paragraph · Pattern: THM · old draft: 5.2 ¶6 (50 words) · target: 35–50 words**  
 Points: no ‘To sum up’ · one sentence: rules reached participants through formal channels, but the rule they acted on was put together where the work happened, mostly by intermediaries, peers and their own readings · → 5.3: what the rules did to the use itself  
 
 ### 5.3 Form of use, not bypass
@@ -180,7 +180,7 @@ Points: in all six cases: could see an opening, a new limit, a notice or advice,
 
 Section job: say what each lens of 2.6 adds to the three themes, and where both reach their limit. About 480 words. (Option: the Word template had a Table 5.2 ‘What the two lenses made visible from the receiving end’; bring it back only if you refer to it in the text.)
 
-**¶1 – What this section does · Pattern: LST · old draft: 5.5 ¶1 (33 words) · target: 30–40 words**  
+**¶1 – What this section does → merged on 21 Dec: open ¶2 with it, not as its own paragraph · Pattern: LST · old draft: 5.5 ¶1 (33 words) · target: 30–40 words**  
 Points: the two lenses from 2.6: the typology (structural, procedural, relational) and sensemaking · what each adds; where both stop  
 
 **¶2 – The typology: procedural and relational visible, structural only in part · Pattern: CLM → ARG · old draft: 5.5 ¶2 (194 words) · target: 150–170 words**  
@@ -217,7 +217,7 @@ Points: together: where a rule is decided, how it reaches and is read by the pra
 
 Section job: state each limit of the evidence and what it means for the claims above. About 650 words. Here an announced, numbered list is right: keep First … Sixth, Finally, because the opening sentence announces seven limits.
 
-**¶1 – Announce the seven limits · Pattern: LST · old draft: 5.6 ¶1 (21 words) · target: 20–30 words**  
+**¶1 – Announce the seven limits → merged on 21 Dec: open ¶2 with the announcement, not as its own paragraph · Pattern: LST · old draft: 5.6 ¶1 (21 words) · target: 20–30 words**  
 Points: the limits of the evidence and what each means for the claims · seven limits follow  
 
 **¶2 – (1) Case-level claims, not frequency · Pattern: CAU · old draft: 5.6 ¶2 (121 words) · target: 100–120 words**  

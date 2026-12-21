@@ -1,6 +1,6 @@
 # Thesis final draft
 
-**Current version:** `final_draft_v2_2026-12-21_Aalto.docx` – the final draft in the Aalto Word template (21 December 2026), with correct page numbers in the table of contents. Also: `final_draft_v2_2026-12-21.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December).
+**Current version:** `final_draft_v3_2026-12-21_Aalto.docx` – the final draft in the Aalto Word template (21 December 2026). Also: `final_draft_v3_2026-12-21.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December), v2 (21 December).
 
 ## What it contains
 - Chapters 1–6 from `chapters/ch1`–`ch6`. Those section files hold the accepted text of the six Google Docs ("Ch1 rewrite (Albert)", "Ch2 rewrite (Albert)", "Ch3 revised" … "Ch6 revised") after the supervisor citation check and the academic wording pass. Grey plan lines, "✎ Write" markers and source cards are left out.
@@ -16,7 +16,7 @@
 ## How to rebuild
 Run these from the repository root:
 1. `python thesis/build_final_draft.py`
-2. `pandoc thesis/final_draft_v2_2026-12-21.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl --resource-path thesis -o thesis/final_draft_v2_2026-12-21.docx`
+2. `pandoc thesis/final_draft_v3_2026-12-21.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl --resource-path thesis -o thesis/final_draft_v3_2026-12-21.docx`
 
 ## Open items before submission
 0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, and the preface is dated 08.12.2026. The LibreOffice render of the new file has 90 pages in total, so the number may need to change. Check that it follows the Aalto counting rule. Check the abstract against the final text.
@@ -38,3 +38,9 @@ Run these from the repository root:
 - Changes since v1.1: Ch4 = Albert's rewrite (Google Doc "Ch4 rewrite (Albert)"), Tables 4.1–4.3 kept, Table 4.3 rows renumbered to the decided themes (1; 2; 3a; 3b); Ch5 openers "Theme 1/2/3"; Ch5–6 citation fixes (Silic, Abraham/Tallon, Asatiani; six Ch6 citations; Gremler citation removed); Ch1–Ch3 redo edits that Albert accepted in the Docs (Ch1 16, Ch2 4, Ch3 14).
 - Titles and subtitles: one line (12 pt) before and after; table captions 12 pt before; Ch4 quotes of 40+ words as APA block quotations (style "Block quotation": whole block indented 1.27 cm, no quotation marks, 6 pt before and after); paragraphs that continue the point after a quote start without indent (`::: noindent` in the chapter files). Bulleted lists (3.6 consent form topics and permissions; Ch1 research questions) with a hanging indent: bullet at 0.63 cm, text at 1.27 cm, lowercase phrase items (APA 7, 6.52). All set in `build_aalto_docx.py`. The TOC page numbers were checked against a fresh render: all 70 entries point to the page of their heading. Each built heading carries the `_Toc` bookmark that its TOC entry refers to (47 added by the build; the front matter and appendices keep the template's), so "Update Table" in Word now gives the real pages; Word is no longer asked to refresh fields on opening. 81 pages (LibreOffice render with the real fonts). Table of contents: 70 entries, page numbers taken from that render; 12 entries changed (for example 1.5 → 12, 4.3 → 44, 5.6 → 62). In Word, "Update page numbers only" keeps them in step after later edits.
 - Rebuild: `python thesis/build_final_draft.py`, then pandoc to `-t json`, then `build_aalto_docx.py` with the template, as above but with the v2 file names; then `python thesis/update_toc_pages.py <built>.docx thesis/final_draft_v2_2026-12-21_Aalto.docx` for the TOC page numbers.
+
+## Version 3 (21 December 2026)
+- `final_draft_v3_2026-12-21_Aalto.docx` = v2 plus the Ch5–Ch6 structure changes: paragraphs open with a topic sentence or critical point; "First/Second/…" only in announced lists (5.6, 6.2); no "To sum up"; ten short paragraphs merged (5.1 answers; closings of 5.2–5.4; 5.5 intro; 5.6 announcement; 6.2 intro; 6.4 intro and "Studies over time" + "Research could examine").
+- Also in v3: TOC bookmarks on every heading (Word "Update Table" works), APA block quotes, bulleted lists in 3.6, heading and caption spacing. 81 pages; TOC page numbers from a render, checked 70/70.
+- `final_draft_v2_2026-12-21_Aalto.docx` is kept as it was before these Ch5–Ch6 changes.
+- The editing process is stored as a project skill: `.claude/skills/thesis-editing/SKILL.md`.
