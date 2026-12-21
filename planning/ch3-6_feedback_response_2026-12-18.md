@@ -385,3 +385,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Ch5 rewrite plan (file and grey plan lines in the "Ch5 rewrite (Albert)" Doc, EDIT mode): theme note marked done; Silic point and model paraphrase (IT professionals and executives, middle of the scale); Abraham/Tallon point plus a new Tallon card (p. 168); Asatiani point plus a new card (threshold, p. 273); Gremler card replaced (citation removed, own statement).
 - Ch1–Ch3 repository files synced with the redo edits Albert accepted in the Docs (Ch1 16 incl. "However, the value of BI", Ch2 4, Ch3 14). Check: every sentence of the three Docs is now in the repository text (Ch2 questions as plain paragraphs, as in v1.1).
 - Final draft v2 built: `thesis/final_draft_v2_2026-12-21_Aalto.docx` (+ .md, plain .docx); content checks passed (new texts present, old ones absent, 18 bold run-in titles, Tables 4.1–4.3, no raw citation keys); TOC page numbers updated from a LibreOffice render (80 pages, 70 entries, 12 changed).
+
+## Thesis format: heading spacing and APA quotations (2026-12-21)
+
+- Albert: one line before and after each title and subtitle → all "Title …" styles 12 pt before and after (direct overrides removed), in `build_aalto_docx.py`; table captions 12 pt before (Albert: yes).
+- Ch4 quotes (plan approved by Albert): the 10 quotes of 40+ words marked as Markdown block quotes (`> `) and rendered in the new style "Block quotation" (APA 7: whole block indented 0.5 in, no quotation marks, citation after the final punctuation, same font and spacing); the paragraph after a quote starts without indent where it continues the point (after the Case 1 quote in 4.3, Case 2 and Case 5 DB quotes in 4.4, Case 3 quote in 4.5), otherwise indented. Quote wording unchanged.
+- The 19-word Case 3 quote (4.3): run-in proposed as a tracked suggestion in the Ch4 Doc (“… in Case 3: “Customer data … your own judgement” (Case 3).”), with an APA comment; the repository keeps the separate paragraph until Albert accepts.
+- `thesis/update_toc_pages.py` added; final draft v2 rebuilt (81 pages, 70 TOC entries). Preview: `planning/preview_ch4_block_quotes_p47.png`.

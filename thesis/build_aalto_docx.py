@@ -92,6 +92,16 @@ def cell_text(cell): # pandoc 3 cell: [attr, align, rowspan, colspan, blocks]
     for b in cell[4]: out += inl(b['c'], [])
     return runs_text(out).strip()
 
+# APA 7 block quotation (40+ words): whole block indented 0.5 in, no quotation marks,
+# same font and spacing as the text (Albert, 21 Dec 2026)
+from docx.shared import Pt
+from docx.enum.style import WD_STYLE_TYPE
+if 'Block quotation' not in [s.name for s in d.styles]:
+    bq = d.styles.add_style('Block quotation', WD_STYLE_TYPE.PARAGRAPH)
+    bq.base_style = d.styles['Body Text']
+    bq.paragraph_format.left_indent = Cm(1.27); bq.paragraph_format.first_line_indent = Cm(0)
+    bq.paragraph_format.space_before = Pt(6); bq.paragraph_format.space_after = Pt(6)
+noindent_next = False
 prev = 'head'; last_caption = None; chapter = 0
 for b in ast['blocks']:
     t, c = b['t'], b.get('c')
@@ -106,13 +116,21 @@ for b in ast['blocks']:
     elif t == 'Para':
         r = inl(c, []); s = runs_text(r)
         if re.match(r'^Table \d\.\d\. ', s):
-            para('Caption', r).paragraph_format.keep_with_next = True; last_caption = s.split('.')[0][6:] + '.' + s.split('.')[1]; prev = 'cap'
+            cp = para('Caption', r); cp.paragraph_format.keep_with_next = True; cp.paragraph_format.space_before = Pt(12); last_caption = s.split('.')[0][6:] + '.' + s.split('.')[1]; prev = 'cap'
         elif s.startswith('Note.'):
             r = [('Note.', True, False)] + [(x[0][5:] if i==0 else x[0], x[1], x[2]) for i,x in enumerate(r)]
             r = [x for x in r if x[0]]
             para('Description of the table', r); prev = 'note'
         else:
-            para('Body Text' if prev == 'head' else 'Body text (indented)', r); prev = 'body'
+            para('Body Text' if prev == 'head' or noindent_next else 'Body text (indented)', r); prev = 'body'; noindent_next = False
+    elif t == 'BlockQuote':
+        for qb in c:
+            if qb['t'] == 'Para': para('Block quotation', inl(qb['c'], []))
+        prev = 'quote'
+    elif t == 'Div' and 'noindent' in c[0][1]:
+        for qb in c[1]:
+            if qb['t'] == 'Para': para('Body Text', inl(qb['c'], []))
+        prev = 'body'
     elif t == 'BulletList':
         for item in c:
             r = inl(item[0]['c'], []); s = runs_text(r)
