@@ -351,9 +351,7 @@ This section follows each analysed case in the same order: rules, incident and f
 
 According to the interviews (which included talk, rulings on single cases, technical set-ups, own readings of gaps, and signals), I claim that the working rule was assembled and developed at the point of use, and that the written rule only applied in a narrow scope. This claim holds in 6 of 6 cases and answers the main question: how do practitioners encounter and interpret the rules? Also, the first part of SQ1 has been answered by these findings from the interviews. In this section, I discuss four perspectives: the written rule, the source of the working rule, the fork, and the reading of gaps and signals.
 
-In the interviews, 5 of 6 participants (Cases 1, 2, 3, 6, 7) stated that their organisation had written or formal rules. For instance, these were tool lists (Cases 1, 7), learning or training material (Cases 2, 6), and a single rule on customer data (Case 3).
-
-Customer data, this is stated in writing, there are reminders everywhere, but other things, it’s, it’s your own judgement. (Case 3)
+In the interviews, 5 of 6 participants (Cases 1, 2, 3, 6, 7) stated that their organisation had written or formal rules. For instance, these were tool lists (Cases 1, 7), learning or training material (Cases 2, 6), and a single rule on customer data in Case 3: “Customer data, this is stated in writing, there are reminders everywhere, but other things, it’s, it’s your own judgement” (Case 3).
 
 However, many incidents happened in an early stage or a period with no rules. For example, in Case 5, there was no rule at the first incident, and the model limit was added only in a later period. Hence, most of the uses described in the interviews are outside the scope of the written rule.
 
