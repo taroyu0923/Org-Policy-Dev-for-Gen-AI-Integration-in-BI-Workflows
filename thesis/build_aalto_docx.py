@@ -132,10 +132,15 @@ for b in ast['blocks']:
             if qb['t'] == 'Para': para('Body Text', inl(qb['c'], []))
         prev = 'body'
     elif t == 'BulletList':
-        for item in c:
+        # APA 7 bulleted list: bullet at 0.63 cm, text at 1.27 cm (hanging), same font and spacing
+        for k, item in enumerate(c):
             r = inl(item[0]['c'], []); s = runs_text(r)
-            if not re.match(r'^(Main question|SQ\d)', s): r = [('• ', False, False)] + r
-            para('Body Text', r)
+            rq = re.match(r'^(Main question|SQ\d)', s)
+            p = para('Body Text', r if rq else [('•\t', False, False)] + r)
+            pf = p.paragraph_format
+            pf.left_indent = Cm(1.27); pf.first_line_indent = Cm(0 if rq else -0.63)
+            if not rq: pf.tab_stops.add_tab_stop(Cm(1.27))
+            pf.space_before = Pt(6) if k == 0 else Pt(0); pf.space_after = Pt(6) if k == len(c) - 1 else Pt(0)
         prev = 'list'
     elif t == 'Table':
         num = re.match(r'Table (\d\.\d)', last_caption_full).group(1) if False else last_caption

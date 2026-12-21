@@ -233,39 +233,29 @@ This research has its reliability supported by a double check, and its limitatio
 
 As a speaker of Mandarin and English, I conducted all seven interviews myself. For each de-identified transcript, an AI tool produced a full draft English translation where the transcript included Mandarin, which served only as a reading aid. I coded the text in the language in which each passage was spoken. According to @temple2004translation, a translator is never in a neutral position, so the translation reflects the characteristics of the researcher's society and culture. Thus, where a quotation was translated from Mandarin, its English wording is my interpretation.
 
-Participants were personal contacts, several of them former colleagues, and I share their background in BI and analytics work. Being an insider can make participants more willing to talk [@dwyer2009insider]. However, it also brings assumptions about how rules work in organisations like theirs. @dwyer2009insider state that researchers are never fully insiders or outsiders and recommend "disciplined bracketing" [-@dwyer2009insider, p. 59]. In this study, my bracketing device was a memo written before each interview (Section 3.4).
+Participants were personal contacts, several of them former colleagues, and I share their background in BI and analytics work. Being an insider can make participants more willing to talk [@dwyer2009insider]. However, it also brings assumptions about how rules work in organisations like theirs. @dwyer2009insider state that researchers are never fully insiders or outsiders and recommend "disciplined bracketing" (p. 59). In this study, my bracketing device was a memo written before each interview (Section 3.4).
 
 ## 3.6 Research ethics and research integrity
 
 The study followed Aalto University's guidance on research ethics and research integrity. It rests on the Finnish code of conduct for research integrity drawn up by the Finnish National Board on Research Integrity (TENK) with the Finnish research community [@tenk2023ri]. The code states that its good research practices also apply to bachelor's and master's studies and theses [@tenk2023ri]. At Aalto, the Research Ethics Committee reviews non-medical research with human participants on request, and I assessed the study against Aalto's criteria for when review is needed. Since participation was voluntary, all participants were adults, no special categories of personal data were collected and there was no intervention of any kind, none of the criteria applied. At a supervision meeting on 6 October 2026, my supervisor confirmed that this master's thesis required neither ethical review nor prior approval, and that interviews could begin once each participant had given informed consent.
 
-I obtained consent with my supervisor's template for interview studies, adapted to this study as one form that combined the information about the study with the consent itself. The form described:
+I obtained consent with my supervisor's template for interview studies, adapted to this study as one form that combined the information about the study with the consent itself. The form described the following:
 
-The procedure
-
-Voluntary participation
-
-Confidentiality
-
-The use of third-party and AI software
-
-Data retention
-
-Risks and benefits
+- the procedure
+- voluntary participation
+- confidentiality
+- the use of third-party and AI software
+- data retention
+- risks and benefits
 
 Participants consented either by signing the form or by replying to the email that sent it, and all seven participants gave their consent before their interview. As the student researcher, I was the controller of the personal data, and the legal basis for processing was consent. Furthermore, the form separated the conditions of taking part from six optional permissions, each answered yes or no:
 
-Audio recording
-
-Anonymised quotation
-
-Viewing internal documents in a separate, optional call
-
-Quoting from those documents
-
-Checking a summary of the interview
-
-Receiving a summary of the findings
+- audio recording
+- anonymised quotation
+- viewing internal documents in a separate, optional call
+- quoting from those documents
+- checking a summary of the interview
+- receiving a summary of the findings
 
 Agreeing to a document being viewed did not imply agreeing to its quotation. In addition, a personal-capacity clause stated that participants spoke for themselves rather than for their employer and could skip any question covered by an agreement with it. Participants could also withdraw up to four weeks after their interview.
 
