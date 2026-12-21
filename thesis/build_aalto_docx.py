@@ -175,10 +175,42 @@ for p in ([] if any('created Figures 2.1 and 2.2' in q.text for q in d.paragraph
         for r in np_.runs[1:]: r._r.getparent().remove(r._r)
         np_.runs[0].text = 'I created Figures 2.1 and 2.2 myself by running that Python code; no AI tool generated the figure images.'
         break
-# ask Word to refresh the table of contents and fields on opening
+# Do not ask Word to refresh fields on opening: the cached TOC page numbers are written by
+# update_toc_pages.py from a render; refreshing in Word stays possible (Update Field).
 st = d.settings.element
-if st.find(W+'updateFields') is None:
-    u = etree.SubElement(st, W+'updateFields'); u.set(W+'val', 'true')
+for u in st.findall(W+'updateFields'): st.remove(u)
+# Give every built heading the _Toc bookmark that the template's TOC entry points to,
+# so that Word can find the page when the TOC is updated (Albert, 21 Dec 2026).
+body = d.element.body
+def ptext(p): return ''.join(p.itertext())
+norm = lambda s: re.sub(r'\s+', ' ', re.sub(r'^(?:[A-Z]\.\s+|\d+(?:\.\d+)*\s+)', '', re.sub(r'\s+', ' ', s).strip())).strip().lower()
+toc = [s for s in body.iter(W+'sdt') if 'PAGEREF' in ''.join(s.itertext()) or any('PAGEREF' in (i.text or '') for i in s.iter(W+'instrText'))][0]
+have = {b.get(W+'name') for b in body.iter(W+'bookmarkStart')}
+entries = []
+for p in toc.iter(W+'p'):
+    ins = [i.text for i in p.iter(W+'instrText') if i.text and 'PAGEREF' in i.text]
+    if not ins: continue
+    name = re.search(r'PAGEREF (\S+)', ins[0]).group(1)
+    # entry title = text before the page-number field result
+    t_before = ''
+    for el in p.iter():
+        if el.tag == W+'instrText' and el.text and 'PAGEREF' in el.text: break
+        if el.tag == W+'t': t_before += el.text or ''
+        if el.tag == W+'tab': t_before += ' '
+    entries.append((name, norm(t_before)))
+heads = [p._p for p in d.paragraphs if p.style.name.startswith('Title')]
+bid = max([int(b.get(W+'id')) for b in body.iter(W+'bookmarkStart')] + [0]) + 1
+hi = 0; added = 0; missing = []
+for name, title in entries:
+    if name in have: continue
+    k = hi
+    while k < len(heads) and norm(ptext(heads[k])) != title and not norm(ptext(heads[k])).startswith(title[:30]): k += 1
+    if k == len(heads): missing.append(title); continue
+    p = heads[k]; hi = k + 1
+    bs = etree.Element(W+'bookmarkStart'); bs.set(W+'id', str(bid)); bs.set(W+'name', name)
+    be = etree.Element(W+'bookmarkEnd'); be.set(W+'id', str(bid)); bid += 1
+    ppr = p.find(W+'pPr'); (ppr.addnext(bs) if ppr is not None else p.insert(0, bs)); p.append(be); added += 1
+print('TOC bookmarks added:', added, '| not matched:', missing)
 # one blank line (12 pt) before and after every title and subtitle (Albert, 21 Dec 2026)
 from docx.shared import Pt
 for s in d.styles:
