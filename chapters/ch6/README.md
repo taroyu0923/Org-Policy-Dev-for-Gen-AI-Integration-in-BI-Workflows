@@ -1,5 +1,7 @@
 # Chapter 6 — Conclusion (drafts)
 
+**Rewrite plan:** `planning/ch6_structure_summary_2026-12-21.md` and the Google Doc "Ch6 rewrite (Albert)" (21 Dec 2026).
+
 **Status:** Draft v1.1, Dec 16, 2026 (orchestration review: fixes A, B, D approved by Albert; see change log). Draft v1 (Gate 2). Drafted from `planning/ch6_plan_2026-12-16.md` (approved by Albert Dec 16; Q1 heading, Q2 yes, Q3 title). Gate 3 checks pending. Awaiting Albert's review.
 
 | § | File | Words (prose; excl. headings and comments) | Target (±10%) |
@@ -14,7 +16,7 @@ Words: prose only (no headings, comments). No bracketed citations in Ch6, so "ex
 
 ## Conventions
 
-- No literature cited, no quotes (literature reaches Ch6 only through pointers to Ch2 and Ch5 sections). No new findings, counts or claims; every count is in Ch4 or Ch5 (list in each version comment).
+- No quotes. Since 21 Dec 2026, sources are cited each time they are paraphrased (APA), not only through pointers to Ch2 and Ch5 sections: Abraham et al., the 2025 review, Tallon et al., Weick et al., Birkstedt et al., Morrison, Dutton and Ashford. No new findings, counts or claims; every count is in Ch4 or Ch5 (list in each version comment).
 - No organisation names, participant numbers or quotation IDs. 0 em dashes.
 - "Not addressed" = untested, never "refuted" or "contradicted". 1.6 point 3 = partly supported (fixed wording, 5.5 ¶2).
 - Advice only in 6.3, kept modest ("may", "could"), framed as implications of six case-level accounts (5.6 ¶1).

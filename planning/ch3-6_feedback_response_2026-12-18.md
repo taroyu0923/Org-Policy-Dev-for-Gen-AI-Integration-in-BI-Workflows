@@ -410,3 +410,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Editing process stored as a project skill: `.claude/skills/thesis-editing/SKILL.md` (rules, CGPS, academic wording, CLUESS, citation check, paragraph patterns, sentence and paragraph variety, APA format in the Word file, build and sync; no edits for word counts). `CLAUDE.md` points to it.
 - Ch5 rewrite plan (file and grey plan lines in the Doc): checklist now "open each paragraph with a topic sentence or critical point · First/Second/Third only for an announced list (5.6; 6.2)"; 5.2 ¶8, 5.5 ¶1 and 5.6 ¶1 marked as merged (21 Dec). Ch6 has no rewrite plan in the repository.
 - Final draft v3 built from the current chapters (v2 restored to its state before the Ch5–Ch6 changes).
+
+## Ch6 rewrite plan (2026-12-21)
+
+- `planning/ch6_structure_summary_2026-12-21.md` and Google Doc "Ch6 rewrite (Albert)" (https://docs.google.com/document/d/1lRpuUCRfoPT8VLbDAk4uaiwJf9FDW7gxY-gMLNVUAEg/edit): same method as Ch4/Ch5, built from the v3 text (structure changes of 21 Dec already in it). 4 sections, 14 paragraph plans (job, pattern, points, old-draft reference, target as guidance only), 7 source cards with original wording (Abraham p. 430, review p. 14, Tallon p. 142, Weick p. 412, Birkstedt p. 158, Morrison p. 90 reporting King et al., Dutton p. 410).
+- Checklist: topic-sentence openers; ordinals only in 6.2's announced list; no "To sum up"; "In my view"/"I argue" once per section (6.2 has both: keep one); advice modest in 6.3; cite on each paraphrase. Open decision D1: 6.1 ¶2 restates the answers a third time (Option A keep as one path / Option B shorten and point to 4.6 and 5.1).
+- Ch6 README: citation convention updated (sources now cited in Ch6).
