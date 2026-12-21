@@ -2,13 +2,13 @@
 
 Run from the repository root:  python thesis/build_final_draft.py
 Then (optional) make a Word file with APA 7 references:
-  pandoc thesis/final_draft_v1_2026-12-19.md --citeproc \
+  pandoc thesis/final_draft_v2_2026-12-21.md --citeproc \
     --bibliography literature/references.bib --csl thesis/apa.csl \
-    --resource-path thesis -o thesis/final_draft_v1_2026-12-19.docx
+    --resource-path thesis -o thesis/final_draft_v2_2026-12-21.docx
 """
 import glob, re, os
 
-OUT = "thesis/final_draft_v1_2026-12-19.md"
+OUT = "thesis/final_draft_v2_2026-12-21.md"
 TITLES = {1: "Introduction", 2: "Literature review", 3: "Method",
           4: "Findings", 5: "Discussion", 6: "Conclusion"}
 # Figures are created by the author with chapters/figures/code/make_figures.py

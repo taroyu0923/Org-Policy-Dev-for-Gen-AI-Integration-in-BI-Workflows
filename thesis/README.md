@@ -1,6 +1,6 @@
 # Thesis final draft
 
-**Current version:** `final_draft_v1_2026-12-19_Aalto.docx` – the final draft in the Aalto Word template (19 December 2026). Also: `final_draft_v1_2026-12-19.md` (source) and a plain pandoc `.docx`.
+**Current version:** `final_draft_v2_2026-12-21_Aalto.docx` – the final draft in the Aalto Word template (21 December 2026), with correct page numbers in the table of contents. Also: `final_draft_v2_2026-12-21.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December).
 
 ## What it contains
 - Chapters 1–6 from `chapters/ch1`–`ch6`. Those section files hold the accepted text of the six Google Docs ("Ch1 rewrite (Albert)", "Ch2 rewrite (Albert)", "Ch3 revised" … "Ch6 revised") after the supervisor citation check and the academic wording pass. Grey plan lines, "✎ Write" markers and source cards are left out.
@@ -16,7 +16,7 @@
 ## How to rebuild
 Run these from the repository root:
 1. `python thesis/build_final_draft.py`
-2. `pandoc thesis/final_draft_v1_2026-12-19.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl --resource-path thesis -o thesis/final_draft_v1_2026-12-19.docx`
+2. `pandoc thesis/final_draft_v2_2026-12-21.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl --resource-path thesis -o thesis/final_draft_v2_2026-12-21.docx`
 
 ## Open items before submission
 0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, and the preface is dated 08.12.2026. The LibreOffice render of the new file has 90 pages in total, so the number may need to change. Check that it follows the Aalto counting rule. Check the abstract against the final text.
@@ -32,3 +32,9 @@ Run these from the repository root:
 - The page numbers come from a PDF render with the real fonts (Georgia, Arial, Times New Roman) installed. The document has 80 pages.
 - Only the cached TOC page numbers changed. The TOC links (bookmarks) are intact, so in Word, right-click the TOC → Update Field → "Update page numbers only" also works after later edits.
 - Synced to the repo on 19 December 2026: 2.4 and 3.6 lists as plain paragraphs; 6.4 split into paragraphs without "First/Second/Third/Fourth"; figure note shortened to "Created by the author in Python (matplotlib)."; Albert's figure images saved as `chapters/figures/fig2_1_rule_path.png` and `fig2_2_screening.png`; the v1.1 file (with Albert's edited AI statement) is now the template copy used by `build_aalto_docx.py`. A rebuild reproduces v1.1 text; layout differences: the Figure 2.2 note is a separate line, and the first paragraph after the 6.4 opening uses the indented style.
+
+## Version 2 (21 December 2026)
+- `final_draft_v2_2026-12-21_Aalto.docx`, built from the template (= v1.1 with Albert's Word edits) and the current `chapters/`.
+- Changes since v1.1: Ch4 = Albert's rewrite (Google Doc "Ch4 rewrite (Albert)"), Tables 4.1–4.3 kept, Table 4.3 rows renumbered to the decided themes (1; 2; 3a; 3b); Ch5 openers "Theme 1/2/3"; Ch5–6 citation fixes (Silic, Abraham/Tallon, Asatiani; six Ch6 citations; Gremler citation removed); Ch1–Ch3 redo edits that Albert accepted in the Docs (Ch1 16, Ch2 4, Ch3 14).
+- 80 pages (LibreOffice render with the real fonts). Table of contents: 70 entries, page numbers taken from that render; 12 entries changed (for example 1.5 → 12, 4.3 → 44, 5.6 → 62). In Word, "Update page numbers only" keeps them in step after later edits.
+- Rebuild: `python thesis/build_final_draft.py`, then pandoc to `-t json`, then `build_aalto_docx.py` with the template, as above but with the v2 file names.
