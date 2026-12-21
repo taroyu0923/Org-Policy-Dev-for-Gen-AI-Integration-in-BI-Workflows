@@ -40,3 +40,4 @@ Ch6 has no citations. These sentences paraphrase a source and give only a sectio
 - Fix 3 (Gremler) not changed: it needs the PDF. A hidden reminder (`<!-- CHECK … -->`, not shown in the built document) sits after the sentence in 5.6.
 - Section 3: all six Ch6 citations added.
 - Checked with pandoc + citeproc (APA): all new citations render, e.g. "(Abraham et al., 2019; Papagiannidis et al., 2025)", "(Dutton & Ashford, 1993)".
+- Fix 3 (Gremler), Albert's decision: citation removed. Without a source, "has been criticised" would attribute the view to unnamed critics, so the sentence now states the point as the author's own: "The critical incident technique relies on recall, so it is open to recall bias." The hidden reminder was removed. Gremler (2004) stays in the reference list (cited in 3.3).
