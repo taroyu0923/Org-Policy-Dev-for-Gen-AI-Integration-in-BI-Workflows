@@ -452,3 +452,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - The earlier voice fix (10 suggestions) came before Albert's rule "keep his own passive, give no active option". Five of the ten changed a passive that was his own, so they go back to the passive (tracked, inside my own suggestions): "the results of change were seen"; "These verdicts are discussed in Sections 5.2 to 5.4"; "the policy was delivered and read by the participant"; "two act-now incidents were not escalated"; "a technical enablement was read as allowing use".
 - The other five stay active, because his sentence was active there: "limits arose from potential harm"; "participants only complete them … what participants learn"; "only one case had a document as the source of its working rule"; "answers that shaped the working rules"; "a place for forming the working rule".
 - The active options I gave in chat for his own Ch5 passives are withdrawn. Verified on a fresh read (10/10).
+
+### Ch5 5.1–5.2: second round prepared (21 Dec 2026)
+
+- Albert will reject all pending suggestions in 5.1–5.2 (the Docs API cannot reject suggestions). I then edit again from his original text.
+- New list: `planning/archive/ch5_5.1-5.2_corrections_v2_2026-12-21.py` (55 sentences). Rules: smallest fix, his structure, no passive added where he wrote active, his own passives kept (a missing "was/is" is added only), "incidents" kept, content and citation fixes only where an existing comment explains them.
+- Suggestions he already accepted stay as they are; at send time I check them against the same rules.
