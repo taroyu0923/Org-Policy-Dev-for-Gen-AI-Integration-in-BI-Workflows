@@ -121,3 +121,18 @@ E=[
 ("Rules reached participants through formal channels, but it usually formed as working ruling with actual cases in each participant’s daily procedure, which was constructed by intermediaries, peers, and their own judgement.",
  "Rules reached participants through formal channels, but they usually formed as working rules with actual cases in each participant’s daily procedure, which were constructed by intermediaries, peers and their own judgement."),
 ]
+# Sentences Albert rewrote or accepted before this round (current Doc text -> fix)
+E+=[
+("and the two lenses discussed in Section 2.6.",
+ "and the two lenses that I discussed in Section 2.6."),
+("In previously literature, communication and training keep stakeholders aware and able to follow policies (@abraham2019datagovframework) For instance, @tallon2013informationartifact’s fieldwork stated that users would not play down, avoid or ignore the rules when executives explained the reasons behind policies.",
+ "In the previous literature, communication and training keep stakeholders aware and able to follow policies [@abraham2019datagovframework]. For instance, the fieldwork by @tallon2013informationartifact stated that executives explained the reasons behind policies so that users would not play down, avoid or ignore the rules."),
+("However, the research results fill the gap for this statement.",
+ "However, the research results fill the gap that this statement names."),
+("My study significantly indicated the importance of Intermediaries.",
+ "My study clearly indicated the importance of intermediaries."),
+("I often find participants discuss rules over with peers, engineers and data teams, some of them fit in the intermediaries role (Case 1, 2, 3, 5).",
+ "I often find that participants talk rules over with peers, engineers and data teams, some of whom fit the intermediary role (Cases 1, 2, 3, 5)."),
+("In Section 2.2, I mentioned two default assumptions: unwarranted or personal judgement when guidance was not clear for participants @stickystories2025, @rakova2021practitionerperspectives.",
+ "In Section 2.2, I mentioned two default assumptions: no concern or personal judgement, when guidance was not clear for participants [@stickystories2025; @rakova2021practitionerperspectives]."),
+]

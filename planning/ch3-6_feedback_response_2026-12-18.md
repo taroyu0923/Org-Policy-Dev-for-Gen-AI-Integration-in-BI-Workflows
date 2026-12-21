@@ -458,3 +458,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Albert will reject all pending suggestions in 5.1–5.2 (the Docs API cannot reject suggestions). I then edit again from his original text.
 - New list: `planning/archive/ch5_5.1-5.2_corrections_v2_2026-12-21.py` (55 sentences). Rules: smallest fix, his structure, no passive added where he wrote active, his own passives kept (a missing "was/is" is added only), "incidents" kept, content and citation fixes only where an existing comment explains them.
 - Suggestions he already accepted stay as they are; at send time I check them against the same rules.
+
+### Ch5 5.1–5.2: second round sent (21 Dec 2026)
+
+- Albert rejected all earlier suggestions. Fresh read: 0 pending suggestions.
+- Sent 50 tracked suggestions from `planning/archive/ch5_5.1-5.2_corrections_v2_2026-12-21.py`: 44 on his original sentences, 6 on sentences he rewrote or accepted earlier (Tallon sentence with his citation fix, "fill the gap", "significantly indicated", Case list 1, 2, 3, 5, "unwarranted" without quotes, and "the two lenses discussed" → "that I discussed", a passive from my earlier edit).
+- The six 5.1 sentences he accepted earlier already meet the rules and were not changed.
+- Verified on a fresh read: 50/50 corrected sentences in the accepted view, no bold inserts. The open comments stay as they were.
