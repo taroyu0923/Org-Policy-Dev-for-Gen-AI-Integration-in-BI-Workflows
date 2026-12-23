@@ -465,3 +465,12 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Sent 50 tracked suggestions from `planning/archive/ch5_5.1-5.2_corrections_v2_2026-12-21.py`: 44 on his original sentences, 6 on sentences he rewrote or accepted earlier (Tallon sentence with his citation fix, "fill the gap", "significantly indicated", Case list 1, 2, 3, 5, "unwarranted" without quotes, and "the two lenses discussed" → "that I discussed", a passive from my earlier edit).
 - The six 5.1 sentences he accepted earlier already meet the rules and were not changed.
 - Verified on a fresh read: 50/50 corrected sentences in the accepted view, no bold inserts. The open comments stay as they were.
+
+### Ch5 5.3–5.6: first full edit (23 Dec 2026)
+
+- Albert finished the rewrite of the whole of Ch5. 5.1–5.2: 0 pending suggestions; the wording he settled there is not changed (one citation format only: two bare keys → one bracketed citation).
+- Sent 159 tracked suggestions (46 passages) from `planning/archive/ch5_5.3-5.6_corrections_2026-12-23.py`: grammar, British spelling, APA citation form, the smallest fix. No sentence of his went from active to passive; his own passives, including reduced ones that only needed "was/are", stay.
+- Content fixes in the suggestions, each with a comment: Tallon does not use the term shadow IT; Abraham (both effects follow from too much governance); issue selling is about middle managers, not senior managers (2.5); "Procedural" → "Relational" (5.5); a sentence copied from Tallon p. 142 paraphrased; route upward known in every case (4.5) and requests went beyond a peer; the review's research gap cited; B3a and Section E "not asked" (3.3); cascade "tested", not "supported"; Gremler citation removed again (his decision of 21 Dec); the AI-drafting sentence follows Section 3.4.
+- Sent 17 comments. Comment only, text not changed: Case 1 incidents "not covered by its AI policy" (5.2 against 4.2.1); "four/six of the incidents" against the case counts in 4.4; information security and data governance as examples of a responsible AI role (not in 3.2); the mixed verdict next to the habit question; the long paragraph in 5.3; "similar point" in 5.4; seven limits in six paragraphs (5.6).
+- Verified on a fresh read: 46/46 passages in the accepted view; the rejected view equals his original text; one inserted run ("Limitations also come") shows bold but carries a suggested reset, so it is plain once accepted.
+- Open before the sync: his review; Table 5.1 is still not in the Doc; the older open comments in 5.1–5.2.
