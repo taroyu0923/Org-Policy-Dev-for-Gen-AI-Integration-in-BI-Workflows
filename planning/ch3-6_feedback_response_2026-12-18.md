@@ -474,3 +474,12 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Sent 17 comments. Comment only, text not changed: Case 1 incidents "not covered by its AI policy" (5.2 against 4.2.1); "four/six of the incidents" against the case counts in 4.4; information security and data governance as examples of a responsible AI role (not in 3.2); the mixed verdict next to the habit question; the long paragraph in 5.3; "similar point" in 5.4; seven limits in six paragraphs (5.6).
 - Verified on a fresh read: 46/46 passages in the accepted view; the rejected view equals his original text; one inserted run ("Limitations also come") shows bold but carries a suggested reset, so it is plain once accepted.
 - Open before the sync: his review; Table 5.1 is still not in the Doc; the older open comments in 5.1–5.2.
+
+### Ch5: suggestions accepted, CLUESS comments added back (23 Dec 2026)
+
+- Albert accepted all suggestions in 5.3–5.6 (46/46 passages); 0 pending. Accepting removed the text under several comments, so these comments left the page.
+- Sent 18 comments on the current text, each with a proposed wording ("Revise: …"); no text changed. Four are added back (fork paragraph, Silic twice, the mixed verdict); 14 are new from a second CLUESS pass. Comments whose point the accepted edits settled were not added back (Tallon/shadow IT, Tallon p. 142, middle managers, relational, route in every case, champions, Gremler, B3a, Balogun, meaning of the observation sentence).
+- Still open from the earlier round on unchanged text: Case 1 policy, incidents/cases count, responsible AI examples, "similar point", seven limits, long 5.3 paragraph, AI drafting, Table 5.1.
+- AI drafting: Albert said "Section 3.4 is wrong"; memo 11 point 8 agrees with 3.4. He has since accepted the 5.6 sentence that follows 3.4. Not confirmed in words yet; 3.4 not changed.
+- Ch4 4.3 now lists Cases 2, 3, 5, 6, 7 but still says "4 of 6 cases": reported to Albert, not changed.
+- New comparison file: `planning/sentence_variety_and_tone_by_chapter_2026-12-23.md`.
