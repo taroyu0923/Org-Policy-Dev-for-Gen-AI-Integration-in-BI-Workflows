@@ -483,3 +483,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - AI drafting: Albert said "Section 3.4 is wrong"; memo 11 point 8 agrees with 3.4. He has since accepted the 5.6 sentence that follows 3.4. Not confirmed in words yet; 3.4 not changed.
 - Ch4 4.3 now lists Cases 2, 3, 5, 6, 7 but still says "4 of 6 cases": reported to Albert, not changed.
 - New comparison file: `planning/sentence_variety_and_tone_by_chapter_2026-12-23.md`.
+
+### Ch6: first full edit (25 Dec 2026)
+
+- Albert finished the Ch6 rewrite in the Doc. Sent 80 tracked suggestions (35 passages) and 7 new CLUESS comments; list: `planning/archive/ch6_corrections_2026-12-25.py`. Four comments of 24 Dec (closing point in 6.3, "fills the gap", "huge effect", view from above) are still open; their anchor text was not edited.
+- Factual fix in 6.4: the probe on use before the rules was not asked in Cases 1, 5 and 6 (not only 5 and 6), and the other three cases reported **no** such usage (Table 5.1, orchestration package P2).
+- Other content fixes: the source is on each half of the escalation claim (6.2); the requests, not the participants, did not reach the rule owner; Dutton and Ashford cited in 6.4; section references for the counts.
+- Waiting: Albert accepts or rejects; then sync Ch1–Ch6 and rebuild the Word file.
