@@ -490,3 +490,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Factual fix in 6.4: the probe on use before the rules was not asked in Cases 1, 5 and 6 (not only 5 and 6), and the other three cases reported **no** such usage (Table 5.1, orchestration package P2).
 - Other content fixes: the source is on each half of the escalation claim (6.2); the requests, not the participants, did not reach the rule owner; Dutton and Ashford cited in 6.4; section references for the counts.
 - Waiting: Albert accepts or rejects; then sync Ch1–Ch6 and rebuild the Word file.
+
+### Ch2: structure comments (26 Dec 2026)
+
+- Albert asked for a structure check of the Ch2 rewrite. 19 [Structure – …] comments sent to the Doc, no text changed: 4 combine (2.1 ¶2+¶3 duplicate definition; 2.2 ¶1+¶2; 2.3 ¶1+¶2 optional; 2.4 ¶4+¶5), 7 split (2.1 ¶8, 2.3 ¶5, 2.4 ¶1 and ¶3, 2.5 ¶1 and ¶2, 2.6 ¶3), 1 move (Silic reaction story, 2.3 ¶3 → ¶5), 2 repetition (Tallon executives, sensegiving), 5 links (2.4 forward reference to 2.5, lists announced in 2.5 and 2.6, hand-overs at the end of 2.5 and 2.6).
+- Section order and numbers stay, so cross-references from other chapters are not affected. Waiting for Albert's changes, then a language check of the changed paragraphs.
