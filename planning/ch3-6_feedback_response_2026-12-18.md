@@ -495,3 +495,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - Albert asked for a structure check of the Ch2 rewrite. 19 [Structure – …] comments sent to the Doc, no text changed: 4 combine (2.1 ¶2+¶3 duplicate definition; 2.2 ¶1+¶2; 2.3 ¶1+¶2 optional; 2.4 ¶4+¶5), 7 split (2.1 ¶8, 2.3 ¶5, 2.4 ¶1 and ¶3, 2.5 ¶1 and ¶2, 2.6 ¶3), 1 move (Silic reaction story, 2.3 ¶3 → ¶5), 2 repetition (Tallon executives, sensegiving), 5 links (2.4 forward reference to 2.5, lists announced in 2.5 and 2.6, hand-overs at the end of 2.5 and 2.6).
 - Section order and numbers stay, so cross-references from other chapters are not affected. Waiting for Albert's changes, then a language check of the changed paragraphs.
+
+### Ch1 and Ch3: structure comments (26 Dec 2026)
+
+- Same check as Ch2; comments only, no text changed. Ch1: 8 comments (1.1 ¶1–¶2 overlap, 1.4 ¶5+¶7, second set of questions in 1.5 ¶3, list of contributions in 1.6 ¶1, "recommendations" in 1.6 ¶2). Ch3: 17 comments (8 splits, 2 moves, 2 repetitions, opening, "depth case", 3 checks).
+- Checks in Ch3 to settle: 3.2 ¶6 "I asked all of them how they had used GenAI before the rules" against C1a not asked in 3 of 6 (3.3, 4.6, 5.6); 3.4 "to memos only" against the approved exception of 2026-12-11 (AI edited two code comments, orchestration package line 197); AI task lists in 3.4 and 3.6 differ.
