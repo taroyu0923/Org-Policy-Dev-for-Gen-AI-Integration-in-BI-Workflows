@@ -505,5 +505,6 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - Albert reported all edits finished; no pending suggestions in any Doc at the start of the check. Citation keys all resolve. Ch6: no corrections needed. Ch4 text unchanged since the last check.
 - 38 small tracked suggestions sent (list: `planning/archive/final_check_corrections_2026-12-27.py`): Ch1 1, Ch2 20, Ch3 5, Ch4 3, Ch5 9. Content points: 2.1 definition of "rule"; 2.1 Tallon reason; 2.3 "it" after the moved Silic sentences; 3.1 "instead" after the removed theoretical sampling sentence; 3.4 AI exception (two code comments, 2026-12-11); 3.6 duplicated task list; 4.3 5 of 6 cases; 5.1 results of change; 5.4 order of the Asatiani sentences.
-- Open for Albert: "tables tables" inside the Case 5 quote in 4.4 (his translation, not changed). Tables 4.1-4.3 and 5.1 are not in the Docs but are in the repository chapters.
-- Next: Albert accepts or rejects, then sync Ch1-Ch6 and rebuild the Word file.
+- "tables tables" in the Case 5 quote (4.4): Albert confirmed a typing error (27 Dec); corrected to "what tables we have" in the Doc and `chapters/ch4`. Tables 4.1-4.3 and 5.1 are not in the Docs but are in the repository chapters.
+- Tables 4.1-4.3 and 5.1: Albert agreed (27 Dec) that they are added from the repository chapters at the build.
+- State: Ch2 and Ch6 have no pending suggestions; 18 are open (Ch1 1, Ch3 5, Ch4 3, Ch5 9). When they are resolved: sync Ch1-Ch6 and rebuild the Word file.
