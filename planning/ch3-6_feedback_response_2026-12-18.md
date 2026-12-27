@@ -514,3 +514,4 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - All suggestions resolved; Ch1–Ch6 synced from the Docs to `chapters/` and built as `thesis/final_draft_v4_2026-12-27_Aalto.docx` (81 pages).
 - Albert rejected two Ch3 suggestions, so the Doc text is kept: 3.4 "wrote its proposals to memos only" (records show one approved exception, 2026-12-11) and 3.6 "write proposals to memos, including set up the project, …" (task list twice in one sentence). Reported again.
 - For Albert: employer names in the preface against the anonymity promise; date and page number on the abstract page; Figure 2.1 says "Does anything go up?" while 2.5 is now "Is anything escalated?".
+- v4.1 (27 Dec 2026): Albert corrected the task list in 3.6 in the Doc; synced and rebuilt (`thesis/final_draft_v4.1_2026-12-27_Aalto.docx`). One missing space sent to the Doc as a tracked suggestion. 3.4 "to memos only" kept by Albert.
