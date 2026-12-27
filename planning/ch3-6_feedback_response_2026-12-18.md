@@ -500,3 +500,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - Same check as Ch2; comments only, no text changed. Ch1: 8 comments (1.1 ¶1–¶2 overlap, 1.4 ¶5+¶7, second set of questions in 1.5 ¶3, list of contributions in 1.6 ¶1, "recommendations" in 1.6 ¶2). Ch3: 17 comments (8 splits, 2 moves, 2 repetitions, opening, "depth case", 3 checks).
 - Checks in Ch3 to settle: 3.2 ¶6 "I asked all of them how they had used GenAI before the rules" against C1a not asked in 3 of 6 (3.3, 4.6, 5.6); 3.4 "to memos only" against the approved exception of 2026-12-11 (AI edited two code comments, orchestration package line 197); AI task lists in 3.4 and 3.6 differ.
+
+### Final check of all six Docs (27 Dec 2026)
+
+- Albert reported all edits finished; no pending suggestions in any Doc at the start of the check. Citation keys all resolve. Ch6: no corrections needed. Ch4 text unchanged since the last check.
+- 38 small tracked suggestions sent (list: `planning/archive/final_check_corrections_2026-12-27.py`): Ch1 1, Ch2 20, Ch3 5, Ch4 3, Ch5 9. Content points: 2.1 definition of "rule"; 2.1 Tallon reason; 2.3 "it" after the moved Silic sentences; 3.1 "instead" after the removed theoretical sampling sentence; 3.4 AI exception (two code comments, 2026-12-11); 3.6 duplicated task list; 4.3 5 of 6 cases; 5.1 results of change; 5.4 order of the Asatiani sentences.
+- Open for Albert: "tables tables" inside the Case 5 quote in 4.4 (his translation, not changed). Tables 4.1-4.3 and 5.1 are not in the Docs but are in the repository chapters.
+- Next: Albert accepts or rejects, then sync Ch1-Ch6 and rebuild the Word file.
