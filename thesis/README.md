@@ -1,6 +1,6 @@
 # Thesis final draft
 
-**Current version:** `final_draft_v3_2026-12-21_Aalto.docx` – the final draft in the Aalto Word template (21 December 2026). Also: `final_draft_v3_2026-12-21.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December), v2 (21 December).
+**Current version:** `final_draft_v4_2026-12-27_Aalto.docx` – the final draft in the Aalto Word template (27 December 2026). Also: `final_draft_v4_2026-12-27.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December), v2 and v3 (21 December).
 
 ## What it contains
 - Chapters 1–6 from `chapters/ch1`–`ch6`. Those section files hold the accepted text of the six Google Docs ("Ch1 rewrite (Albert)", "Ch2 rewrite (Albert)", "Ch3 revised" … "Ch6 revised") after the supervisor citation check and the academic wording pass. Grey plan lines, "✎ Write" markers and source cards are left out.
@@ -16,10 +16,14 @@
 ## How to rebuild
 Run these from the repository root:
 1. `python thesis/build_final_draft.py`
-2. `pandoc thesis/final_draft_v3_2026-12-21.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl --resource-path thesis -o thesis/final_draft_v3_2026-12-21.docx`
+2. `pandoc thesis/final_draft_v4_2026-12-27.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl -t json -o draft.ast.json`
+3. `python thesis/apa_narrative_and.py draft.ast.json draft.ast.json` ("and" instead of "&" in narrative citations, APA 7)
+4. `python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx draft.ast.json built.docx chapters/figures`
+5. `python thesis/update_toc_pages.py built.docx thesis/final_draft_v4_2026-12-27_Aalto.docx`
 
 ## Open items before submission
-0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, and the preface is dated 08.12.2026. The LibreOffice render of the new file has 90 pages in total, so the number may need to change. Check that it follows the Aalto counting rule. Check the abstract against the final text.
+0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, the preface is dated 08.12.2026 and the AI statement gives access dates until 08.12.2026. v4 has 81 pages in a LibreOffice render. Check that the page number follows the Aalto counting rule.
+0b. **Anonymity.** The preface names four former employers and says that colleagues took part as interviewees. Section 3.6 promises that organisations stay anonymous. The author decides.
 1. **Figures.** Run `chapters/figures/code/make_figures.py` yourself, put the two PNG files in `chapters/figures/`, then rebuild. Until then the Word file shows only the figure captions.
 2. **Figure captions.** The captions for Figures 2.1 and 2.2 in `build_final_draft.py` are short placeholders. Check them and change them to your own wording.
 3. **AI disclosure (Aalto).** Section 3.7 has the sentence on the figure code. It does not yet have the general sentence on how Claude was used (planning, language editing, verification). Add it in your own words, in the Doc and in `chapters/ch3/3.7_literature_review_method.md`.
@@ -44,3 +48,8 @@ Run these from the repository root:
 - Also in v3: TOC bookmarks on every heading (Word "Update Table" works), APA block quotes, bulleted lists in 3.6, heading and caption spacing. 81 pages; TOC page numbers from a render, checked 70/70.
 - `final_draft_v2_2026-12-21_Aalto.docx` is kept as it was before these Ch5–Ch6 changes.
 - The editing process is stored as a project skill: `.claude/skills/thesis-editing/SKILL.md`.
+
+## Version 4 (27 December 2026)
+- `final_draft_v4_2026-12-27_Aalto.docx`: Chapters 1–6 synced from the six Google Docs (all suggestions resolved; every Doc paragraph checked verbatim against `chapters/`). Ch5 and Ch6 are now the author's own rewrites. Tables 3.1, 4.1–4.3 and 5.1 included.
+- Build changes: narrative citations use "and" (32 places); table rows stay on one page, header rows repeat.
+- 81 pages (LibreOffice render); 70 table of contents entries updated from that render, the 44 numbered headings checked.

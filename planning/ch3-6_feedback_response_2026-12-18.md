@@ -508,3 +508,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - "tables tables" in the Case 5 quote (4.4): Albert confirmed a typing error (27 Dec); corrected to "what tables we have" in the Doc and `chapters/ch4`. Tables 4.1-4.3 and 5.1 are not in the Docs but are in the repository chapters.
 - Tables 4.1-4.3 and 5.1: Albert agreed (27 Dec) that they are added from the repository chapters at the build.
 - State: Ch2 and Ch6 have no pending suggestions; 18 are open (Ch1 1, Ch3 5, Ch4 3, Ch5 9). When they are resolved: sync Ch1-Ch6 and rebuild the Word file.
+
+### Sync and final draft v4 (27 Dec 2026)
+
+- All suggestions resolved; Ch1–Ch6 synced from the Docs to `chapters/` and built as `thesis/final_draft_v4_2026-12-27_Aalto.docx` (81 pages).
+- Albert rejected two Ch3 suggestions, so the Doc text is kept: 3.4 "wrote its proposals to memos only" (records show one approved exception, 2026-12-11) and 3.6 "write proposals to memos, including set up the project, …" (task list twice in one sentence). Reported again.
+- For Albert: employer names in the preface against the anonymity promise; date and page number on the abstract page; Figure 2.1 says "Does anything go up?" while 2.5 is now "Is anything escalated?".

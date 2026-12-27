@@ -8,10 +8,11 @@ Description of the table) and its table formats.
 
 Run from the repository root:
   python thesis/build_final_draft.py
-  pandoc thesis/final_draft_v3_2026-12-21.md --citeproc --bibliography literature/references.bib \
+  pandoc thesis/final_draft_v4_2026-12-27.md --citeproc --bibliography literature/references.bib \
       --csl thesis/apa.csl -t json -o thesis/final_draft.ast.json
+  python thesis/apa_narrative_and.py thesis/final_draft.ast.json thesis/final_draft.ast.json
   python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx \
-      thesis/final_draft.ast.json thesis/final_draft_v3_2026-12-21_Aalto.docx chapters/figures
+      thesis/final_draft.ast.json thesis/final_draft_v4_2026-12-27_Aalto.docx chapters/figures
 Open the result in Word and accept "update fields" so the table of contents and page numbers refresh.
 """
 import json, re, copy, sys, os
@@ -86,6 +87,20 @@ def table(num, rows):
         assert len(tcs) == len(row), (num, len(tcs), len(row), row)
         for tc, val in zip(tcs, row): set_cell(tc, val)
         tb.append(tr)
+        # keep each row on one page, repeat the header row, and keep the first rows with the caption (27 Dec 2026)
+        pr = tr.find(W+'trPr')
+        if pr is None:
+            pr = etree.Element(W+'trPr'); ex = tr.find(W+'tblPrEx')
+            ex.addnext(pr) if ex is not None else tr.insert(0, pr)
+        for tag in ['cantSplit'] + (['tblHeader'] if ri == 0 else []):
+            if pr.find(W+tag) is None: etree.SubElement(pr, W+tag)
+        if ri < 3:
+            for pp in tr.iter(W+'p'):
+                ppr = pp.find(W+'pPr')
+                if ppr is None: ppr = etree.Element(W+'pPr'); pp.insert(0, ppr)
+                if ppr.find(W+'keepNext') is None:
+                    st_ = ppr.find(W+'pStyle'); kn = etree.Element(W+'keepNext')
+                    st_.addnext(kn) if st_ is not None else ppr.insert(0, kn)
     anchor.addprevious(tb)
 def cell_text(cell): # pandoc 3 cell: [attr, align, rowspan, colspan, blocks]
     out = []
