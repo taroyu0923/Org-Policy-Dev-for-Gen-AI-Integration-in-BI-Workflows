@@ -566,4 +566,4 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 ### Ch3 Doc: plan template added (28 Dec 2026)
 
-- At Albert's request, the Ch3 Doc has the same grey plan as the other chapters: chapter lines, 7 section jobs and 39 paragraph plans (job, pattern, points, sources with original wording and model paraphrase, ✎ line). Content in `planning/archive/ch3_plan_template_2026-12-28.py`; originals from `literature/notes`. Written from the current text; Albert's text was not changed. Section titles are now real headings.
+- At Albert's request, the Ch3 Doc has the same grey plan as the other chapters: chapter lines, 7 section jobs and 40 paragraph plans (job, pattern, points, sources with original wording and model paraphrase, ✎ line). Content in `planning/archive/ch3_plan_template_2026-12-28.py`; originals from `literature/notes`. Written from the current text; Albert's text was not changed. Section titles are now real headings.
