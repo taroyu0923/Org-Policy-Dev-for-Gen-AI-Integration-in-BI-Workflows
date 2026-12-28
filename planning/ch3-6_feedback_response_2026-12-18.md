@@ -563,3 +563,7 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - The 56 earlier suggestions were accepted. New text by Albert: 2.6 par. 1, 2 and 4. Sent 28 tracked suggestions in 3 passages (`planning/archive/ch2_language_check_2026-12-28d.py`).
 - Attribution corrected: the three definitions and the call for informal channels come from Papagiannidis et al. (2025), not the 2023 study or this study's interviews; "ordinary analysts sit between these two cases" is Albert's own point, not from the non-champion study; "sensemaking" and "sensegiving" were swapped; "extra paperwork" quoted again with p. 8.
+
+### Ch3 Doc: plan template added (28 Dec 2026)
+
+- At Albert's request, the Ch3 Doc has the same grey plan as the other chapters: chapter lines, 7 section jobs and 39 paragraph plans (job, pattern, points, sources with original wording and model paraphrase, ✎ line). Content in `planning/archive/ch3_plan_template_2026-12-28.py`; originals from `literature/notes`. Written from the current text; Albert's text was not changed. Section titles are now real headings.
