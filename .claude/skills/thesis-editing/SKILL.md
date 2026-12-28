@@ -20,6 +20,8 @@ Agreed with Albert between 18 and 21 December 2026. The working log is `planning
 7. **Plan before action** for format or structure changes that affect many places. Ask before reversing an earlier decision of Albert's.
 8. **AI cannot be an author** (Aalto policy). Disclose AI use. Figures are made by Albert's own run of the Python code.
 
+9. **Author's tone (28 December 2026).** Take Ch4–Ch6 as the reference. Complex sentences are fine, but do not put several "that", "what", "how", "whose" or "whether" clauses in one sentence (three or more is too heavy: split it, or use a noun). Do not balance or restructure his lists with "and". Keep academic wording.
+
 ## 2. Edit order for a section
 
 1. Read the Doc and take Albert's text only: exclude 9 pt plan lines, ✎ lines and suggested deletions.

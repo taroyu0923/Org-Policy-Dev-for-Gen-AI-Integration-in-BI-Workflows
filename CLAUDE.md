@@ -8,3 +8,4 @@
 - Grammar: tracked suggestions. Structure: comments. British spelling; APA 7 (page numbers only for direct quotes); "the participant", not he/she.
 - Full editing process (CGPS, CLUESS, paragraph patterns, sentence variety, APA format, build and sync): `.claude/skills/thesis-editing/SKILL.md`.
 - Open each paragraph with a topic sentence or critical point; "First/Second/Third" only where a sentence announces the list; no "To sum up".
+- Author's tone (28 Dec 2026): complex sentences are fine, but not several "that/what/how/whose/whether" clauses in one sentence; do not balance or restructure his "and" lists; use Ch4–Ch6 as the tone reference; keep academic wording.

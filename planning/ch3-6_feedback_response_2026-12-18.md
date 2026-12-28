@@ -515,3 +515,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Albert rejected two Ch3 suggestions, so the Doc text is kept: 3.4 "wrote its proposals to memos only" (records show one approved exception, 2026-12-11) and 3.6 "write proposals to memos, including set up the project, …" (task list twice in one sentence). Reported again.
 - For Albert: employer names in the preface against the anonymity promise; date and page number on the abstract page; Figure 2.1 says "Does anything go up?" while 2.5 is now "Is anything escalated?".
 - v4.1 (27 Dec 2026): Albert corrected the task list in 3.6 in the Doc; synced and rebuilt (`thesis/final_draft_v4.1_2026-12-27_Aalto.docx`). One missing space sent to the Doc as a tracked suggestion. 3.4 "to memos only" kept by Albert.
+
+### Ch2: author's tone edit, language check (28 Dec 2026)
+
+- Albert rewrote about 57 places in Ch2 in Albert's own tone (Ch4–Ch6 style). Sent 142 small tracked suggestions in 76 passages (`planning/archive/ch2_tone_corrections_2026-12-28.py`) and 1 comment (2.5: the removed Morrison sentence on safety and efficacy).
+- Types: grammar and articles; about 20 plain-text citations back to @keys (otherwise they drop out of the reference list); verbs after "et al." plural; duplicated sentences removed (Rakova time pressure in 2.3, governance champions in 2.5); six heavy sentences simplified.
+- Meaning corrected against the source: Morrison (people hold back disruptive ideas); "Outside" for "Except for" (2.1, 2.6); intermediary = between rule-maker and practitioner; executives' reports against the data-access case (2.2).
+- Tone rule added to CLAUDE.md and the thesis-editing skill. Chapter files and v4.1 not changed yet: sync after Albert accepts or rejects.
