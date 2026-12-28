@@ -558,3 +558,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - The 38 earlier suggestions were accepted. New text by Albert: 2.2 last paragraph; 2.3 par. 2 and 4; 2.4 par. 5; 2.5 par. 3 (two paragraphs joined) and issue selling. Sent 56 tracked suggestions in 7 passages (`planning/archive/ch2_language_check_2026-12-28c.py`).
 - Meaning corrected against the notes: 2.2 practice before rules is reported by executives, not authorised by managers; 2.3 bypass is known by executives, not practitioners; 2.5 Asatiani (thresholds and the team leader's view); Dutton and Ashford: precursor to action, not to a loop; page number p. 398 for the direct quote.
+
+### Ch2: fourth edit by Albert, language check (28 Dec 2026)
+
+- The 56 earlier suggestions were accepted. New text by Albert: 2.6 par. 1, 2 and 4. Sent 28 tracked suggestions in 3 passages (`planning/archive/ch2_language_check_2026-12-28d.py`).
+- Attribution corrected: the three definitions and the call for informal channels come from Papagiannidis et al. (2025), not the 2023 study or this study's interviews; "ordinary analysts sit between these two cases" is Albert's own point, not from the non-champion study; "sensemaking" and "sensegiving" were swapped; "extra paperwork" quoted again with p. 8.
