@@ -553,3 +553,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Meaning corrected against the notes: Silic survey (5.8 = importance of training, 3.2 = training received; not awareness of shadow IT); Papagiannidis 2023 (one firm, past case); over-control explanation "asserted, not observed"; Weinberg named once.
 - Figure 2.1 still says "shaped by regulation" in the top box; no jurisdiction paragraph supports it now. Reported to Albert.
 - Figure 2.1 code (28 Dec 2026): "(shaped by regulation)" removed from the top box, as Albert agreed. Albert still has to run the code; the image in `chapters/figures/` is the old one.
+
+### Ch2: third edit by Albert, language check (28 Dec 2026)
+
+- The 38 earlier suggestions were accepted. New text by Albert: 2.2 last paragraph; 2.3 par. 2 and 4; 2.4 par. 5; 2.5 par. 3 (two paragraphs joined) and issue selling. Sent 56 tracked suggestions in 7 passages (`planning/archive/ch2_language_check_2026-12-28c.py`).
+- Meaning corrected against the notes: 2.2 practice before rules is reported by executives, not authorised by managers; 2.3 bypass is known by executives, not practitioners; 2.5 Asatiani (thresholds and the team leader's view); Dutton and Ashford: precursor to action, not to a loop; page number p. 398 for the direct quote.
