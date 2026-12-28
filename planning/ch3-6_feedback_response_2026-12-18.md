@@ -536,3 +536,4 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - All suggestions in the six Docs resolved. Ch1–Ch3 synced to `chapters/`; Ch4–Ch6 unchanged. Built `thesis/final_draft_v5_2026-12-28_Aalto.docx` (80 pages).
 - Kept as in the Doc, reported to Albert: 2.1 "Except for AI" (meaning: outside AI); 2.4 "an expectation for the subsequent" (word missing); 2.5 "If the upward change has been observed"; 3.4 "to memos only".
 - Still old in the template front matter: dates, 79 pages, employer names in the preface, "my own paragraph plans"; Figure 2.1 label for 2.5.
+- Appendix C (28 Dec 2026): 36 governance sources in Table C.1; built as v5.1 (84 pages). Mention of Appendix C in 3.7 sent to the Ch3 Doc as a tracked suggestion and used in the build. Figure 2.2 counts (2 partial, 5 substantive) differ from the final log (4 and 3): reported to Albert, figure not changed. Appendices A and B are not mentioned in the chapter text: reported.

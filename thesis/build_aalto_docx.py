@@ -8,11 +8,11 @@ Description of the table) and its table formats.
 
 Run from the repository root:
   python thesis/build_final_draft.py
-  pandoc thesis/final_draft_v5_2026-12-28.md --citeproc --bibliography literature/references.bib \
+  pandoc thesis/final_draft_v5.1_2026-12-28.md --citeproc --bibliography literature/references.bib \
       --csl thesis/apa.csl -t json -o thesis/final_draft.ast.json
   python thesis/apa_narrative_and.py thesis/final_draft.ast.json thesis/final_draft.ast.json
   python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx \
-      thesis/final_draft.ast.json thesis/final_draft_v5_2026-12-28_Aalto.docx chapters/figures
+      thesis/final_draft.ast.json thesis/final_draft_v5.1_2026-12-28_Aalto.docx chapters/figures
 Open the result in Word and accept "update fields" so the table of contents and page numbers refresh.
 """
 import json, re, copy, sys, os
@@ -117,20 +117,36 @@ if 'Block quotation' not in [s.name for s in d.styles]:
     bq.paragraph_format.left_indent = Cm(1.27); bq.paragraph_format.first_line_indent = Cm(0)
     bq.paragraph_format.space_before = Pt(6); bq.paragraph_format.space_after = Pt(6)
 noindent_next = False
-prev = 'head'; last_caption = None; chapter = 0
+prev = 'head'; last_caption = None; chapter = 0; in_app = False
 for b in ast['blocks']:
     t, c = b['t'], b.get('c')
     if t == 'Header':
         lvl, text = c[0], runs_text(inl(c[2], []))
         if lvl == 1:
             if text == 'References': continue
+            if re.match(r'^[C-Z]\. ', text):  # new appendix after the template's A and B
+                anchor = d.element.body.find(W+'sectPr'); in_app = True
+                h = next(p for p in d.paragraphs if p.text.startswith('B. Consent form') and p.style.name.startswith('Title'))
+                p = para('Title 1 (letters)', [(text, False, False)])
+                p._p.replace(p._p.find(W+'pPr'), copy.deepcopy(h._p.find(W+'pPr')))
+                # table of contents: copy the entry of Appendix B to the end
+                sdt = [s_ for s_ in d.element.body.iter(W+'sdt') if any('PAGEREF' in (i.text or '') for i in s_.iter(W+'instrText'))][0]
+                ent = [q for q in sdt.iter(W+'p') if any('PAGEREF' in (i.text or '') for i in q.iter(W+'instrText'))]
+                new = copy.deepcopy(next(q for q in ent if ''.join(t_.text or '' for t_ in q.iter(W+'t')).startswith('B. Consent form')))
+                name = '_TocAppendix' + text[0]
+                for hl in new.iter(W+'hyperlink'): hl.set(W+'anchor', name)
+                for it_ in new.iter(W+'instrText'): it_.text = ' PAGEREF %s \\h ' % name
+                ts = [t_ for t_ in new.iter(W+'t')]; ts[0].text = text
+                ent[-1].addnext(new); prev = 'head'; continue
             chapter += 1; para('Title 1 (numbered)', [(re.sub(r'^Chapter \d+ ', '', text), False, False)])
         else:
             para('Title %d (numbered)' % lvl, [(re.sub(r'^\d+(\.\d+)+\s+', '', text), False, False)])
         prev = 'head'
     elif t == 'Para':
         r = inl(c, []); s = runs_text(r)
-        if re.match(r'^Table \d\.\d\. ', s):
+        if in_app and re.match(r'^Table [C-Z]\.\d\. ', s):
+            cp = para('Caption', r); cp.paragraph_format.keep_with_next = True; cp.paragraph_format.space_before = Pt(12); last_caption = 'app'; prev = 'cap'
+        elif re.match(r'^Table \d\.\d\. ', s):
             cp = para('Caption', r); cp.paragraph_format.keep_with_next = True; cp.paragraph_format.space_before = Pt(12); last_caption = s.split('.')[0][6:] + '.' + s.split('.')[1]; prev = 'cap'
         elif s.startswith('Note.'):
             r = [('Note.', True, False)] + [(x[0][5:] if i==0 else x[0], x[1], x[2]) for i,x in enumerate(r)]
@@ -163,7 +179,15 @@ for b in ast['blocks']:
         rows = [[cell_text(cl) for cl in row[1]] for row in thead]
         for tbd in tbodies:
             rows += [[cell_text(cl) for cl in row[1]] for row in tbd[3]]
-        table(num, rows); prev = 'table'
+        if num == 'app':  # five columns, same format as Table 4.1, own widths
+            table('4.1', rows); tb = anchor.getprevious(); w = [520, 2150, 2050, 2050, 1280]
+            for g, v in zip(tb.find(W+'tblGrid').findall(W+'gridCol'), w): g.set(W+'w', str(v))
+            for tr in tb.findall(W+'tr'):
+                for tc, v in zip(tr.findall(W+'tc'), w):
+                    tw = tc.find(W+'tcPr/'+W+'tcW')
+                    if tw is not None: tw.set(W+'w', str(v)); tw.set(W+'type', 'dxa')
+        else: table(num, rows)
+        prev = 'table'
     elif t == 'Figure':
         cap = runs_text(inl(c[1][1][0]['c'], [])) if c[1][1] else ''
         img = c[2][0]['c'][0]['c'][2][0]
