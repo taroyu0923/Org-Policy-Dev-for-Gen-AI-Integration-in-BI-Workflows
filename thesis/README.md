@@ -1,6 +1,6 @@
 # Thesis final draft
 
-**Current version:** `final_draft_v4.1_2026-12-27_Aalto.docx` – the final draft in the Aalto Word template (27 December 2026). Also: `final_draft_v4.1_2026-12-27.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December), v2 and v3 (21 December), v4 (27 December).
+**Current version:** `final_draft_v5_2026-12-28_Aalto.docx` – the final draft in the Aalto Word template (28 December 2026). Also: `final_draft_v5_2026-12-28.md` (source) and a plain pandoc `.docx`. Earlier versions: v1 and v1.1 (19 December), v2 and v3 (21 December), v4 and v4.1 (27 December).
 
 ## What it contains
 - Chapters 1–6 from `chapters/ch1`–`ch6`. Those section files hold the accepted text of the six Google Docs ("Ch1 rewrite (Albert)", "Ch2 rewrite (Albert)", "Ch3 revised" … "Ch6 revised") after the supervisor citation check and the academic wording pass. Grey plan lines, "✎ Write" markers and source cards are left out.
@@ -16,13 +16,13 @@
 ## How to rebuild
 Run these from the repository root:
 1. `python thesis/build_final_draft.py`
-2. `pandoc thesis/final_draft_v4.1_2026-12-27.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl -t json -o draft.ast.json`
+2. `pandoc thesis/final_draft_v5_2026-12-28.md --citeproc --bibliography literature/references.bib --csl thesis/apa.csl -t json -o draft.ast.json`
 3. `python thesis/apa_narrative_and.py draft.ast.json draft.ast.json` ("and" instead of "&" in narrative citations, APA 7)
 4. `python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx draft.ast.json built.docx chapters/figures`
-5. `python thesis/update_toc_pages.py built.docx thesis/final_draft_v4.1_2026-12-27_Aalto.docx`
+5. `python thesis/update_toc_pages.py built.docx thesis/final_draft_v5_2026-12-28_Aalto.docx`
 
 ## Open items before submission
-0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, the preface is dated 08.12.2026 and the AI statement gives access dates until 08.12.2026. v4 has 81 pages in a LibreOffice render. Check that the page number follows the Aalto counting rule.
+0. **Front matter dates and counts.** The abstract page still says Date 08.12.2026 and 79 pages, the preface is dated 08.12.2026 and the AI statement gives access dates until 08.12.2026. v5 has 80 pages in a LibreOffice render. Check that the page number follows the Aalto counting rule.
 0b. **Anonymity.** The preface names four former employers and says that colleagues took part as interviewees. Section 3.6 promises that organisations stay anonymous. The author decides.
 1. **Figures.** Run `chapters/figures/code/make_figures.py` yourself, put the two PNG files in `chapters/figures/`, then rebuild. Until then the Word file shows only the figure captions.
 2. **Figure captions.** The captions for Figures 2.1 and 2.2 in `build_final_draft.py` are short placeholders. Check them and change them to your own wording.
@@ -56,3 +56,6 @@ Run these from the repository root:
 
 ## Version 4.1 (27 December 2026)
 - `final_draft_v4.1_2026-12-27_Aalto.docx` = v4 plus the corrected sentence on the AI tasks in Section 3.6 (author's edit). No other text change; 81 pages.
+
+## Version 5 (28 December 2026)
+- `final_draft_v5_2026-12-28_Aalto.docx`: Chapters 1–3 synced again after the author's tone edit and the language check; Chapters 4–6 unchanged since v4.1. All Doc paragraphs checked verbatim against `chapters/`; 47 references, none lost; 80 pages; table of contents updated.

@@ -530,3 +530,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Source points in Ch1: Gu et al. now carries only its own claim (data analyses feed high-impact decisions), the missed-error point is the author's; Taeihagh (two sentences), the 2025 review ("state of flux") and Silic et al. moved further from the source wording. Weick definition in 1.5 now matches the new wording suggested for 2.6.
 - Ch1 (28 Dec 2026, later): Albert rewrote about 25 places in Ch1; language check sent as 62 tracked suggestions in 30 passages (`planning/archive/ch1_language_check_2026-12-28.py`). Facts corrected: incidents were chosen in the interview, not before it (4.1); "largely absent" (28–29 of 36 sources, not all); use is "often" already under way (rules came first in Cases 2 and 3); citation of Gu et al. back on two paraphrases.
 - Ch1 (28 Dec 2026, second check): all suggestions accepted, no factual or citation problems; 2 last small suggestions in 1.1 (`planning/archive/ch1_last_two_2026-12-28.py`). Ch1 is ready to sync after these.
+
+### Sync and final draft v5 (28 Dec 2026)
+
+- All suggestions in the six Docs resolved. Ch1–Ch3 synced to `chapters/`; Ch4–Ch6 unchanged. Built `thesis/final_draft_v5_2026-12-28_Aalto.docx` (80 pages).
+- Kept as in the Doc, reported to Albert: 2.1 "Except for AI" (meaning: outside AI); 2.4 "an expectation for the subsequent" (word missing); 2.5 "If the upward change has been observed"; 3.4 "to memos only".
+- Still old in the template front matter: dates, 79 pages, employer names in the preface, "my own paragraph plans"; Figure 2.1 label for 2.5.
