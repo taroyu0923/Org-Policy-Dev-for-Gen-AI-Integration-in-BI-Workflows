@@ -552,3 +552,4 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Changed by Albert: end of 2.1 (jurisdiction paragraph removed, "governance comes first" rewritten), 2.2 opening split into three paragraphs, last paragraph of 2.3. The rest of Ch2 is unchanged. Sent 38 tracked suggestions in 7 passages (`planning/archive/ch2_language_check_2026-12-28b.py`).
 - Meaning corrected against the notes: Silic survey (5.8 = importance of training, 3.2 = training received; not awareness of shadow IT); Papagiannidis 2023 (one firm, past case); over-control explanation "asserted, not observed"; Weinberg named once.
 - Figure 2.1 still says "shaped by regulation" in the top box; no jurisdiction paragraph supports it now. Reported to Albert.
+- Figure 2.1 code (28 Dec 2026): "(shaped by regulation)" removed from the top box, as Albert agreed. Albert still has to run the code; the image in `chapters/figures/` is the old one.

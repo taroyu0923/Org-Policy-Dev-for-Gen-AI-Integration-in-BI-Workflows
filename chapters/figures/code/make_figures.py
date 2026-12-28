@@ -71,7 +71,7 @@ def figure_2_1():
     # Top box: the people who set the rules
     box(ax, 0.2, 4.0, 9.6, 0.5, GREY, LIGHT_GREY)
     ax.text(5.0, 4.25,
-            "Rule-setters: the organisation's GenAI rules (shaped by regulation)",
+            "Rule-setters: the organisation's GenAI rules",
             ha="center", va="center", fontsize=12, weight="bold")
 
     # The five step boxes in one row
