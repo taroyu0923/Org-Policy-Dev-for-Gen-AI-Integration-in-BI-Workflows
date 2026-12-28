@@ -523,3 +523,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Meaning corrected against the source: Morrison (people hold back disruptive ideas); "Outside" for "Except for" (2.1, 2.6); intermediary = between rule-maker and practitioner; executives' reports against the data-access case (2.2).
 - Tone rule added to CLAUDE.md and the thesis-editing skill. Chapter files and v4.1 not changed yet: sync after Albert accepts or rejects.
 - Paraphrase check (28 Dec 2026): all paraphrased citations in Ch2 read for too complex structure; 31 simplified and checked against the source wording (`planning/archive/ch2_paraphrase_simplified_2026-12-28.py`). One earlier suggestion of mine (Dutton and Ashford, issue selling) was too close to the source's words and was replaced.
+
+### Ch1 and Ch3: heavy sentences and paraphrases simplified (28 Dec 2026)
+
+- Same check as Ch2. Ch1: 14 passages; Ch3: 26 passages (`planning/archive/ch1_ch3_simplified_2026-12-28.py`), tracked suggestions. Not touched: aim, research questions, definition of BI practitioners, direct quotes.
+- Source points in Ch1: Gu et al. now carries only its own claim (data analyses feed high-impact decisions), the missed-error point is the author's; Taeihagh (two sentences), the 2025 review ("state of flux") and Silic et al. moved further from the source wording. Weick definition in 1.5 now matches the new wording suggested for 2.6.
