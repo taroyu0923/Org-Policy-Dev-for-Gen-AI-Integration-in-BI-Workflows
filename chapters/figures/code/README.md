@@ -26,11 +26,11 @@ top of each function and run the script again.
 | Category | Count | Sources |
 |---|---|---|
 | Documented absence | 28 | – |
-| Contested (information governance, executive-reported) | 1 | A12 |
-| Partial data | 2 | A9, C10 |
-| Substantive or positive data | 5 | B6, B9, D4, D5, D7 |
+| Borderline (information governance, executive-reported) | 1 | A12 |
+| Partial data | 4 | A9, B6, C10, D5 |
+| Substantive data | 3 | B9, D4, D7 |
 
-"No account of staff reception" = 28 (absence) or 29 (absence + contested) = 78–81%.
+"No account of staff reception" = 28 (absence) or 29 (absence + borderline) = 78–81%.
 
 ## Suggested note under each figure in the thesis
 

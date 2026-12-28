@@ -60,7 +60,7 @@ def figure_2_1():
         ("2.2", "Practice may\ncome first", "use already under way;\nthe rule may be unclear"),
         ("2.3", "Ask or\nact now?", "the fork at an\nunclear case"),
         ("2.4", "Ruling or\nintermediary", "a working rule\ntakes shape"),
-        ("2.5", "Does anything\ngo up?", "and what\ncomes back?"),
+        ("2.5", "Is anything\nescalated?", "and what\ncomes back?"),
     ]
 
     fig, ax = plt.subplots(figsize=(10, 4.8))
@@ -108,7 +108,7 @@ def figure_2_1():
         "Typology: what governance reaches the practitioner "
         "(structural, procedural, relational).\n"
         "Sensemaking: how the practitioner reads it and acts on it; "
-        "sensegiving: what goes back up.\n"
+        "sensegiving: what is sent back up.\n"
         "The gap: the literature prescribes each step but has rarely asked "
         "the people at the receiving end.")
     ax.text(0.4, 0.55, lens_text, fontsize=9, color=GREY, va="center",
@@ -124,15 +124,15 @@ def figure_2_1():
 # Figure 2.2 - screening of 36 governance sources (Section 3.7, rule R1)
 # ---------------------------------------------------------------------
 def figure_2_2():
-    # Counts from my screening of 36 sources (rule R1).
+    # Counts from my screening of 36 sources (rule R1); same as Table C.1.
     # Order: from top to bottom in the chart.
     labels = [
         "Documented absence",
-        "Contested (information governance,\nexecutive-reported)",
+        "Borderline (information governance,\nexecutive-reported)",
         "Partial data",
-        "Substantive or positive data",
+        "Substantive data",
     ]
-    counts = [28, 1, 2, 5]
+    counts = [28, 1, 4, 3]
     assert sum(counts) == 36, "The counts must add up to 36 sources."
 
     fig, ax = plt.subplots(figsize=(9, 3.2))

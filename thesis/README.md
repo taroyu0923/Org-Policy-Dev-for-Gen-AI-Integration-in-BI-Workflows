@@ -57,7 +57,7 @@ Run from the repository root: `sh thesis/build_all.sh` (Markdown, citations, Aal
 
 ## Version 5.1 (28 December 2026)
 - Appendix C added: `chapters/appendices/C_governance_sources.md`, Table C.1 with the 36 governance sources and their verdicts (from `planning/s3_section11_spotcheck_2026-10-01.md`, section 7). Section 3.7 refers to it. 14 sources are new in the reference list (47 → 61).
-- Open: Figure 2.2 shows 2 partial and 5 substantive sources; the final screening log says 4 and 3 (Lee et al. and Ackerman are partial). Change `counts` in `make_figures.py` and run it again.
+- Figure 2.2: the code now has the counts of the final screening log (4 partial, 3 substantive); the image changes when the author runs the code again.
 
 ## Version 6 (28 December 2026)
 - `final_draft_v6_2026-12-28_Aalto.docx`: Chapter 3 = the author's own rewrite (Google Doc, all suggestions resolved); the other chapters are unchanged since v5.1. Appendices A, B and C are now mentioned in the text (3.3, 3.6, 3.7). 60 references (Braun and Clarke 2006 is no longer cited); 84 pages.
