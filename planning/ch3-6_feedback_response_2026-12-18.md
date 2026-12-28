@@ -546,3 +546,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Final draft v6 (28 Dec 2026): Ch3 synced (all 120 suggestions accepted) and built, 84 pages, 60 references. Still open for Albert: Figure 2.2 counts, Figure 2.1 label for 2.5, front matter (dates, page number, employer names, "my own paragraph plans").
 - Figure code corrected (28 Dec 2026): Figure 2.2 counts 28/1/4/3, labels "Borderline" and "Substantive data" as in Appendix C; Figure 2.1 "Is anything escalated?" and "sent back up". Tested in a temporary folder only; the images in `chapters/figures/` are still the old ones until Albert runs the code.
 - Statistics on v6 (28 Dec 2026): `planning/paragraph_statistics_2026-12-28.md` (198 paragraphs, chapter comparison with 27 Dec).
+
+### Ch2: second edit by Albert, language check (28 Dec 2026)
+
+- Changed by Albert: end of 2.1 (jurisdiction paragraph removed, "governance comes first" rewritten), 2.2 opening split into three paragraphs, last paragraph of 2.3. The rest of Ch2 is unchanged. Sent 38 tracked suggestions in 7 passages (`planning/archive/ch2_language_check_2026-12-28b.py`).
+- Meaning corrected against the notes: Silic survey (5.8 = importance of training, 3.2 = training received; not awareness of shadow IT); Papagiannidis 2023 (one firm, past case); over-control explanation "asserted, not observed"; Weinberg named once.
+- Figure 2.1 still says "shaped by regulation" in the top box; no jurisdiction paragraph supports it now. Reported to Albert.
