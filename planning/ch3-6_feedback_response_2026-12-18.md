@@ -590,3 +590,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - At Albert's request, each of the 40 paragraph plans has extra grey lines: details from the project records, what the source argues, optional additions, and "⚠ Check" where text and records disagree. Content: `planning/archive/ch3_plan_details_2026-12-29.py`. Albert's own text was not changed.
 - Open for Albert (checks): 3.2 "mainly in English" and "in different phases"; 3.3 section on change missing in the list, pilot "with people", number of document calls; 3.4 "announcement" missing in the source list, two code comments edited by the AI client; 3.5 re-coding one or two weeks (memo 11); 3.6 form says 60–75 minutes, internal team name found in de-identified material, preface and anonymity; 3.7 five passes against S1–S7 in the log, 14 of 15 against 15 in the result table, AI use.
+
+### Ch3: nine paragraphs rewritten by Albert (29 Dec 2026)
+
+- 3.1 par. 2 and 4; 3.2 par. 3 and 4; 3.3 par. 1, 2, 5, 6, 7. Tracked suggestions in all nine (`planning/archive/ch3_language_check_2026-12-29b.py`). Two content fixes in 3.3 par. 6: separate permission is for quoting documents, and the section is 3.6.
+- To confirm with Albert: 3.2 "reorganisation" (records and v7: two participants had left their previous organisation); 3.3 deleted sentence that the pilot participant later took part in a separate interview.
+- Still open from the checks: 3.2 par. 2 language; 3.4 "announcement" and the two code comments; 3.5 re-coding interval; 3.6 interview length in the form, team name, preface; 3.7 passes, 14 or 15, AI use.
