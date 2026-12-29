@@ -596,3 +596,7 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - 3.1 par. 2 and 4; 3.2 par. 3 and 4; 3.3 par. 1, 2, 5, 6, 7. Tracked suggestions in all nine (`planning/archive/ch3_language_check_2026-12-29b.py`). Two content fixes in 3.3 par. 6: separate permission is for quoting documents, and the section is 3.6.
 - To confirm with Albert: 3.2 "reorganisation" (records and v7: two participants had left their previous organisation); 3.3 deleted sentence that the pilot participant later took part in a separate interview.
 - Still open from the checks: 3.2 par. 2 language; 3.4 "announcement" and the two code comments; 3.5 re-coding interval; 3.6 interview length in the form, team name, preface; 3.7 passes, 14 or 15, AI use.
+
+### Ch3: suggestions of the nine paragraphs redone, grammar only (29 Dec 2026)
+
+- Albert rejected all 73 suggestions: too much rewriting. New rule in CLAUDE.md and the skill (light edits only). New round: `planning/archive/ch3_grammar_only_2026-12-29.py`; content questions asked in chat, not edited (3.1 "sequence loop", 3.3 par. 6 "account" and Section 3.4, 3.3 par. 7 "It depends", 3.2 "reorganisation", pilot participant).
