@@ -574,3 +574,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Ch3, new text by Albert: 3.1 par. 2, 4, 5 and 3.3 par. 1. Fact corrected in 3.1: the design changed from several participants per organisation to one per case (short fieldwork, two participants had left, 3.2); the exclusion of Case 4 is a separate point. 3.3: the interview covered more than the incident.
 - Content points elsewhere: 5.2 the two defaults named as in 2.2; 2.5 "their study" (Dutton and Ashford), not this study; 1.6 "implications", as in 6.3; 4.3 list moved to the working rule.
 - Not touched: participant quotes, case titles, and three places in Ch2 that Albert chose to keep on 28 Dec ("Except for AI", "for the subsequent", "If the upward change").
+
+### Final check and final draft v7 (29 Dec 2026)
+
+- All 78 suggestions accepted, no new edits. Checks passed: citation keys, section and table references, spelling, spacing, counts in text against Tables 4.1, 4.2 and 5.1. Built v7 (82 pages, 60 references).
+- Open for Albert: two figure images; front matter.
