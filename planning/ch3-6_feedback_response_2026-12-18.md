@@ -606,3 +606,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Answers: 3.2 par. 3 some participants had a reorganisation and left; 3.3 par. 1 the 60–75 minutes in the consent form include buffer time, actual 45–60; 3.3 par. 5 mainly English, Mandarin as support; 3.3 par. 6 quote documents, Section 3.6; 3.3 par. 7 "it" = why the probe was not asked; 3.1 "sequence", no loop; 3.5 re-coding after one week (memo 11 was corrected on 16 Dec, all chapters agree).
 - Tracked suggestions for these, plus two in 3.4 ("announcement"; the exception for two code comments, from the record). Pilot point added as a note in the grey plan of 3.3 par. 2.
 - Open: (1) language. "Mainly in English" does not agree with the records (transcripts and coding in Mandarin) or with 4.1 par. 3, 5.6 par. 6 and Table 3.1 ("Mandarin and English"); nothing changed there until Albert confirms. (2) Internal team name in one Case 2 transcript passage (3.6 says only de-identified transcripts). (3) 3.7 passes and kept sources.
+
+### Over-editing and tone check, all chapters (29 Dec 2026)
+
+- Method: my earlier correction lists against the current text (317 corrections still in the text), and current sentences against the first draft of 19 Dec.
+- Sentences at least 85% the same as the first draft: Ch4–Ch6 0–7% per section; 2.4 64%, 1.4 50%, 1.6 46%, 2.1 45%, 3.7 41%, 3.5 40%, 2.6 39%. Those sections carry the draft's tone, not Albert's.
+- Tracked suggestions that bring back Albert's wording: Ch1 1, Ch2 4, Ch3 2, Ch5 4, Ch6 5 passages (`planning/archive/restore_author_wording_2026-12-29.py`).
+- Ch3 corrections from Albert's answers: interviews in a mix of English and Mandarin (3.2, 3.3); seven search passes, all 15 snowball targets kept (3.7; search log and reference list corrected). Internal team name removed from the Case 2 transcript (Albert).

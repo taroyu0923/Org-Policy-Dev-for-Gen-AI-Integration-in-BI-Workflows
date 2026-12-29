@@ -36,7 +36,7 @@
 
 > ✅ **Interview-design group verified (Sep 30, 2026): 14 of 14.** 8 peer-reviewed with DOI, 5 arXiv preprints, 1 grey instrument. Two metadata corrections (I9 was a published 2023 article, not a 2024 preprint; I14 changed title in arXiv v2) and two published versions found for sources held only as arXiv PDFs (I7, I10 — page numbers differ). **4 entries remain TODO-verify**, all governance-side (`algoopacity`, `algoacccrosscultural2026`, `algoaccliability2025`, `responsibleaistartups`); none is used in Chapters 2–3.
 >
-> **S3 gap-fill (Sep 11, 2026).** 15 frequency-ranked snowball targets from `literature/search_log.md` were resolved: 14 kept (all DOI- or PDF+venue-verified, no grey-tier flags), 1 excluded. See the per-cluster sections below for the new A8–A12, B8, C7–C10, D6–D7, E2–E4 entries, and the note under Cluster E on the E-slot renumbering.
+> **S3 gap-fill (Sep 11, 2026).** 15 frequency-ranked snowball targets from `literature/search_log.md` were resolved: 15 kept (corrected 29 Dec 2026, was "14 kept, 1 excluded"; the excluded source `algobiasbianalytics2025` was not one of the 15 targets) (all DOI- or PDF+venue-verified, no grey-tier flags). See the per-cluster sections below for the new A8–A12, B8, C7–C10, D6–D7, E2–E4 entries, and the note under Cluster E on the E-slot renumbering.
 
 > **S6 add-reference pass (Oct 2, 2026) — 7 sensemaking sources PDF-verified and compiled (G4–G10).** Supervisor-suggested sensemaking sources plus Balasooriya & Sedera's reference list, all v2.4-T (no §11); governance corpus unchanged at 36. Quotes, limitations and pages were checked against the PDFs (G7 by OCR). Crossref was not reachable, so no DOI was taken from outside the PDF: G6 and G9 print none and carry none; G10's DOI is a watermark only. NotebookLM errors found in all seven (see `search_log.md` §S6). Bib total **84**.
 
@@ -297,4 +297,4 @@
 4. **Verify or exclude C4–C6.** `algoaccliability2025` is ResearchGate-only and a likely exclusion candidate.
 5. **Add DOIs where open:** Luna (AIES proceedings), Joshi (ISTAS proceedings), Batool A1 (journal version), Castillo-Montoya.
 6. **Title-line spot-check across all 21 compiled notes** against their PDFs — triggered by the Mitchell metadata failure (amendment A2).
-7. **~~Run search pass S3~~ DONE Sep 11, 2026** (14 of 15 frequency-ranked snowball targets kept; `algobiasbianalytics2025` excluded). **S4 (methods foundation) DONE Sep 30, 2026** — 11 of 11 compiled (see Cluster M and `search_log.md`).
+7. **~~Run search pass S3~~ DONE Sep 11, 2026** (all 15 frequency-ranked snowball targets kept; `algobiasbianalytics2025`, not a target, excluded). **S4 (methods foundation) DONE Sep 30, 2026** — 11 of 11 compiled (see Cluster M and `search_log.md`).

@@ -77,7 +77,7 @@ Required by amendment A1 (`claude/LitReview_Process_v2.md`). **No reference ente
 
 ### S3 outcome (Sep 11, 2026)
 
-All 15 target-list items were resolved via NotebookLM notebook_query (Q1+Q2 protocol) against the source PDF and assigned cluster IDs. **14 kept, notes compiled and committed to `literature/notes/`; raw Q1+Q2 harvest merged into `literature/_raw/<ID>.md`.** `references.bib` updated with all 14 entries (quality tier: all peer-reviewed journal/conference, no grey-tier flags — a marked improvement over S1/S2 corpus quality).
+All 15 target-list items were resolved via NotebookLM notebook_query (Q1+Q2 protocol) against the source PDF and assigned cluster IDs. **15 kept (corrected 29 Dec 2026, was "14"; the table below and the notes show all 15), notes compiled and committed to `literature/notes/`; raw Q1+Q2 harvest merged into `literature/_raw/<ID>.md`.** `references.bib` updated with all 14 entries (quality tier: all peer-reviewed journal/conference, no grey-tier flags — a marked improvement over S1/S2 corpus quality).
 
 | ID | Bib key | Source | Kept? |
 |---|---|---|---|
