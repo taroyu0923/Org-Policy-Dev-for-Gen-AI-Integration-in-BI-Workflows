@@ -600,3 +600,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 ### Ch3: suggestions of the nine paragraphs redone, grammar only (29 Dec 2026)
 
 - Albert rejected all 73 suggestions: too much rewriting. New rule in CLAUDE.md and the skill (light edits only). New round: `planning/archive/ch3_grammar_only_2026-12-29.py`; content questions asked in chat, not edited (3.1 "sequence loop", 3.3 par. 6 "account" and Section 3.4, 3.3 par. 7 "It depends", 3.2 "reorganisation", pilot participant).
+
+### Ch3: Albert's answers and follow-up (29 Dec 2026)
+
+- Answers: 3.2 par. 3 some participants had a reorganisation and left; 3.3 par. 1 the 60–75 minutes in the consent form include buffer time, actual 45–60; 3.3 par. 5 mainly English, Mandarin as support; 3.3 par. 6 quote documents, Section 3.6; 3.3 par. 7 "it" = why the probe was not asked; 3.1 "sequence", no loop; 3.5 re-coding after one week (memo 11 was corrected on 16 Dec, all chapters agree).
+- Tracked suggestions for these, plus two in 3.4 ("announcement"; the exception for two code comments, from the record). Pilot point added as a note in the grey plan of 3.3 par. 2.
+- Open: (1) language. "Mainly in English" does not agree with the records (transcripts and coding in Mandarin) or with 4.1 par. 3, 5.6 par. 6 and Table 3.1 ("Mandarin and English"); nothing changed there until Albert confirms. (2) Internal team name in one Case 2 transcript passage (3.6 says only de-identified transcripts). (3) 3.7 passes and kept sources.
