@@ -618,3 +618,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - Scan of all chapters for informal or unclear phrases; Albert approved the list ("Add wording changes"). 14 phrases as tracked suggestions (`planning/archive/academic_words_2026-12-29.py`): Ch1 1, Ch2 2, Ch3 2, Ch4 2, Ch5 5, Ch6 2. Only the phrase changes.
 - Recommended to reject: 6.2 "similar part"/"different part" (restored earlier the same day; less academic).
+
+### Final draft v8 (29 Dec 2026)
+
+- All Docs without open suggestions; chapters synced; v8 built (83 pages, 60 references).
+- Two sentences to fix in the Docs: 1.1 par. 2 "At its root, I can find that BI use…" (one of two linked suggestions accepted); 3.2 par. 3 "a recommendation about schedule limit after fieldwork for reducing the scope in this study".
+- Still open: two figure images; front matter.
