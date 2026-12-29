@@ -567,3 +567,10 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 ### Ch3 Doc: plan template added (28 Dec 2026)
 
 - At Albert's request, the Ch3 Doc has the same grey plan as the other chapters: chapter lines, 7 section jobs and 40 paragraph plans (job, pattern, points, sources with original wording and model paraphrase, ✎ line). Content in `planning/archive/ch3_plan_template_2026-12-28.py`; originals from `literature/notes`. Written from the current text; Albert's text was not changed. Section titles are now real headings.
+
+### Whole-thesis check: grammar and academic wording (29 Dec 2026)
+
+- All six Docs read in full. Tracked suggestions in 53 passages (`planning/archive/full_check_2026-12-29.py`). Ch2: Albert accepted the 28 earlier suggestions.
+- Ch3, new text by Albert: 3.1 par. 2, 4, 5 and 3.3 par. 1. Fact corrected in 3.1: the design changed from several participants per organisation to one per case (short fieldwork, two participants had left, 3.2); the exclusion of Case 4 is a separate point. 3.3: the interview covered more than the incident.
+- Content points elsewhere: 5.2 the two defaults named as in 2.2; 2.5 "their study" (Dutton and Ashford), not this study; 1.6 "implications", as in 6.3; 4.3 list moved to the working rule.
+- Not touched: participant quotes, case titles, and three places in Ch2 that Albert chose to keep on 28 Dec ("Except for AI", "for the subsequent", "If the upward change").
