@@ -613,3 +613,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Sentences at least 85% the same as the first draft: Ch4–Ch6 0–7% per section; 2.4 64%, 1.4 50%, 1.6 46%, 2.1 45%, 3.7 41%, 3.5 40%, 2.6 39%. Those sections carry the draft's tone, not Albert's.
 - Tracked suggestions that bring back Albert's wording: Ch1 1, Ch2 4, Ch3 2, Ch5 4, Ch6 5 passages (`planning/archive/restore_author_wording_2026-12-29.py`).
 - Ch3 corrections from Albert's answers: interviews in a mix of English and Mandarin (3.2, 3.3); seven search passes, all 15 snowball targets kept (3.7; search log and reference list corrected). Internal team name removed from the Case 2 transcript (Albert).
+
+### Academic wording of Albert's own phrases (29 Dec 2026)
+
+- Scan of all chapters for informal or unclear phrases; Albert approved the list ("Add wording changes"). 14 phrases as tracked suggestions (`planning/archive/academic_words_2026-12-29.py`): Ch1 1, Ch2 2, Ch3 2, Ch4 2, Ch5 5, Ch6 2. Only the phrase changes.
+- Recommended to reject: 6.2 "similar part"/"different part" (restored earlier the same day; less academic).
