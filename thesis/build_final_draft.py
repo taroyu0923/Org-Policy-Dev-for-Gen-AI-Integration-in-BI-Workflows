@@ -2,13 +2,13 @@
 
 Run from the repository root:  python thesis/build_final_draft.py
 Then (optional) make a Word file with APA 7 references:
-  pandoc thesis/final_draft_v8_2026-12-29.md --citeproc \
+  pandoc thesis/final_draft_v8.1_2026-12-29.md --citeproc \
     --bibliography literature/references.bib --csl thesis/apa.csl \
-    --resource-path thesis -o thesis/final_draft_v8_2026-12-29.docx
+    --resource-path thesis -o thesis/final_draft_v8.1_2026-12-29.docx
 """
 import glob, re, os
 
-OUT = "thesis/final_draft_v8_2026-12-29.md"
+OUT = "thesis/final_draft_v8.1_2026-12-29.md"
 TITLES = {1: "Introduction", 2: "Literature review", 3: "Method",
           4: "Findings", 5: "Discussion", 6: "Conclusion"}
 # Figures are created by the author with chapters/figures/code/make_figures.py
@@ -23,7 +23,7 @@ NOTE = "*Note.* Created by the author in Python (matplotlib)."
 parts = ["---",
          "title: \"Governance Seen from Below: How BI Practitioners Encounter, Interpret and Act on Their Organisations' Rules for Generative AI\"",
          "author: \"Yu-Shu (Albert) Liu\"",
-         "subtitle: \"Master's thesis, MSc Business Analytics, Aalto University – Final draft v8 (29 December 2026)\"",
+         "subtitle: \"Master's thesis, MSc Business Analytics, Aalto University – Final draft v8.1 (29 December 2026)\"",
          "lang: en-GB",
          "---", ""]
 for ch in range(1, 7):

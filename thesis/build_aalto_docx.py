@@ -8,11 +8,11 @@ Description of the table) and its table formats.
 
 Run from the repository root:
   python thesis/build_final_draft.py
-  pandoc thesis/final_draft_v8_2026-12-29.md --citeproc --bibliography literature/references.bib \
+  pandoc thesis/final_draft_v8.1_2026-12-29.md --citeproc --bibliography literature/references.bib \
       --csl thesis/apa.csl -t json -o thesis/final_draft.ast.json
   python thesis/apa_narrative_and.py thesis/final_draft.ast.json thesis/final_draft.ast.json
   python thesis/build_aalto_docx.py thesis/template/Governance_Seen_from_Below_Aalto_template.docx \
-      thesis/final_draft.ast.json thesis/final_draft_v8_2026-12-29_Aalto.docx chapters/figures
+      thesis/final_draft.ast.json thesis/final_draft_v8.1_2026-12-29_Aalto.docx chapters/figures
 Open the result in Word and accept "update fields" so the table of contents and page numbers refresh.
 """
 import json, re, copy, sys, os

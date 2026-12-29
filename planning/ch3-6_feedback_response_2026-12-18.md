@@ -624,3 +624,5 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - All Docs without open suggestions; chapters synced; v8 built (83 pages, 60 references).
 - Two sentences to fix in the Docs: 1.1 par. 2 "At its root, I can find that BI use…" (one of two linked suggestions accepted); 3.2 par. 3 "a recommendation about schedule limit after fieldwork for reducing the scope in this study".
 - Still open: two figure images; front matter.
+
+- v8.1 (29 Dec): the two sentences in 1.1 and 3.2 corrected by Albert in the Docs, synced and built (83 pages). Only these two paragraphs differ from v8.
