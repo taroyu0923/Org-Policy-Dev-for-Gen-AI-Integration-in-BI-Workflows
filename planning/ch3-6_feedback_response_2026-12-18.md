@@ -585,3 +585,8 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 - Only change in Ch2 since v7: the first paragraph of 2.3 rewritten and split in two. 13 tracked suggestions (`planning/archive/ch2_section_2.3_check_2026-12-29.py`).
 - Source corrected: the CISO example is from Tallon et al. (2013, p. 167), not Haag and Eckhardt. Joshi (2025) is a framework, not a study with staff data. Two sentences moved away from the source wording.
 - v7 in the repository still has the earlier version of this paragraph; sync after Albert accepts.
+
+### Ch3 Doc: more detail in the paragraph plans (29 Dec 2026)
+
+- At Albert's request, each of the 40 paragraph plans has extra grey lines: details from the project records, what the source argues, optional additions, and "⚠ Check" where text and records disagree. Content: `planning/archive/ch3_plan_details_2026-12-29.py`. Albert's own text was not changed.
+- Open for Albert (checks): 3.2 "mainly in English" and "in different phases"; 3.3 section on change missing in the list, pilot "with people", number of document calls; 3.4 "announcement" missing in the source list, two code comments edited by the AI client; 3.5 re-coding one or two weeks (memo 11); 3.6 form says 60–75 minutes, internal team name found in de-identified material, preface and anonymity; 3.7 five passes against S1–S7 in the log, 14 of 15 against 15 in the result table, AI use.
