@@ -579,3 +579,9 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - All 78 suggestions accepted, no new edits. Checks passed: citation keys, section and table references, spelling, spacing, counts in text against Tables 4.1, 4.2 and 5.1. Built v7 (82 pages, 60 references).
 - Open for Albert: two figure images; front matter.
+
+### Ch2, 2.3 first paragraph rewritten by Albert (29 Dec 2026)
+
+- Only change in Ch2 since v7: the first paragraph of 2.3 rewritten and split in two. 13 tracked suggestions (`planning/archive/ch2_section_2.3_check_2026-12-29.py`).
+- Source corrected: the CISO example is from Tallon et al. (2013, p. 167), not Haag and Eckhardt. Joshi (2025) is a framework, not a study with staff data. Two sentences moved away from the source wording.
+- v7 in the repository still has the earlier version of this paragraph; sync after Albert accepts.
