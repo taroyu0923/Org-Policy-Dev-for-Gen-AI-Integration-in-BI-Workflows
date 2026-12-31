@@ -631,3 +631,4 @@ Still to do: the repo chapter files (`chapters/ch*/`) are old drafts and still c
 
 - 1.3 par. 3 rewritten: grammar-only suggestions (`planning/archive/ch1_grammar_only_2026-12-31.py`) and one comment ("available": "effective"?). 1.4 par. 6: two sentences deleted; no information lost (the rule definition is pointed to in 1.2, the clauses in 3.2).
 - Asked in chat: "lens from below" ("lens" means the typology and sensemaking in 1.5, 1.6 and 2.6). v8.1 does not have these edits yet.
+- Follow-up: Albert confirmed all three meanings and added "How a rule is applied, and whether it is effective, …" himself; one suggestion left: "lens from below" to "view from below".
